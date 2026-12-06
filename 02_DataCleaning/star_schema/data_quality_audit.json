@@ -1,0 +1,40 @@
+{
+  "raw_rows": 119390,
+  "raw_cols": 32,
+  "duplicates_removed": 31994,
+  "deduplicated_rows": 87396,
+  "duplicate_rate_pct": 26.8,
+  "raw_missing_by_col": {
+    "children": 4,
+    "country": 488,
+    "agent": 16340,
+    "company": 112593
+  },
+  "dedup_missing_by_col": {
+    "children": 4,
+    "country": 452,
+    "agent": 12193,
+    "company": 82137
+  },
+  "negative_adr_converted_to_nan": 1,
+  "extreme_adr_over_500_flagged": 3,
+  "zero_night_bookings": 651,
+  "zero_guest_bookings": 166,
+  "final_clean_rows": 87396,
+  "eda_clean_cols": 33,
+  "fact_table_cols": 28,
+  "arrival_date_min": "2015-07-01",
+  "arrival_date_max": "2017-08-31",
+  "status_date_min": "2014-10-17",
+  "status_date_max": "2017-09-14",
+  "star_schema_tables": {
+    "fact_hotel_bookings": 87396,
+    "dim_hotel": 2,
+    "dim_date": 793,
+    "dim_market_channel": 1254,
+    "dim_customer_profile": 1897,
+    "dim_room": 75,
+    "dim_reservation_status": 3
+  },
+  "fk_integrity_ok": true
+}

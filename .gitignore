@@ -1,0 +1,29 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Intermediate Cleaning Artifacts & Legacy Static Exports
+# (Core dataset 01_Dataset/hotel_bookings.csv, cleaned 02_DataCleaning/hotel_bookings_eda.csv,
+#  and 02_DataCleaning/star_schema/ remain tracked for instant dashboard execution.)
+02_DataCleaning/hotel_bookings_deduplicated.csv
+02_DataCleaning/hotel_bookings_cleaned.csv
+02_DataCleaning/hotel_bookings_final.csv
+03_Analysis/duplicate_records.csv
+04_Dashboard/*.html
+
+# Local Drafts & Temporary Screenshots
+WhatsApp Image *.jpeg
+*.docx
+~$*.docx

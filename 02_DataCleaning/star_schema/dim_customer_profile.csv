@@ -1,0 +1,1898 @@
+customer_profile_key,country,customer_type,is_repeated_guest,meal,guest_party_type
+1,ABW,Transient,0,HB,Group (3+ Adults)
+2,ABW,Transient,0,SC,Couple
+3,AGO,Contract,0,BB,Couple
+4,AGO,Contract,0,BB,Family
+5,AGO,Contract,0,BB,Solo
+6,AGO,Contract,0,SC,Couple
+7,AGO,Group,0,BB,Couple
+8,AGO,Group,0,SC,Couple
+9,AGO,Transient,0,BB,Couple
+10,AGO,Transient,0,BB,Family
+11,AGO,Transient,0,BB,Group (3+ Adults)
+12,AGO,Transient,0,BB,Solo
+13,AGO,Transient,0,HB,Couple
+14,AGO,Transient,0,SC,Couple
+15,AGO,Transient,0,SC,Family
+16,AGO,Transient,0,SC,Solo
+17,AGO,Transient,1,BB,Couple
+18,AGO,Transient,1,BB,Family
+19,AGO,Transient,1,BB,Solo
+20,AGO,Transient,1,SC,Couple
+21,AGO,Transient-Party,0,BB,Couple
+22,AGO,Transient-Party,0,BB,Solo
+23,AGO,Transient-Party,0,SC,Solo
+24,AIA,Transient,0,BB,Family
+25,ALB,Transient,0,BB,Couple
+26,ALB,Transient,0,BB,Family
+27,ALB,Transient,0,BB,Solo
+28,ALB,Transient,0,SC,Couple
+29,ALB,Transient-Party,0,BB,Couple
+30,ALB,Transient-Party,0,BB,Solo
+31,AND,Transient,0,BB,Couple
+32,AND,Transient,0,BB,Family
+33,AND,Transient,0,HB,Family
+34,AND,Transient,0,SC,Couple
+35,ARE,Transient,0,BB,Couple
+36,ARE,Transient,0,BB,Family
+37,ARE,Transient,0,BB,Group (3+ Adults)
+38,ARE,Transient,0,BB,Solo
+39,ARE,Transient,0,HB,Couple
+40,ARE,Transient,0,SC,Couple
+41,ARE,Transient,1,BB,Couple
+42,ARE,Transient-Party,0,BB,Couple
+43,ARG,Contract,0,BB,Couple
+44,ARG,Contract,0,BB,Solo
+45,ARG,Group,1,BB,Group (3+ Adults)
+46,ARG,Transient,0,BB,Couple
+47,ARG,Transient,0,BB,Family
+48,ARG,Transient,0,BB,Group (3+ Adults)
+49,ARG,Transient,0,BB,Solo
+50,ARG,Transient,0,HB,Couple
+51,ARG,Transient,0,HB,Family
+52,ARG,Transient,0,SC,Couple
+53,ARG,Transient,0,SC,Solo
+54,ARG,Transient-Party,0,BB,Couple
+55,ARG,Transient-Party,0,BB,Family
+56,ARG,Transient-Party,0,BB,Group (3+ Adults)
+57,ARG,Transient-Party,0,BB,Solo
+58,ARG,Transient-Party,0,HB,Couple
+59,ARG,Transient-Party,0,HB,Group (3+ Adults)
+60,ARG,Transient-Party,0,SC,Solo
+61,ARM,Transient,0,BB,Couple
+62,ARM,Transient,0,BB,Family
+63,ARM,Transient,0,BB,Solo
+64,ARM,Transient,0,HB,Couple
+65,ARM,Transient,0,SC,Couple
+66,ARM,Transient-Party,0,BB,Couple
+67,ASM,Transient,0,BB,Couple
+68,ATA,Transient,0,BB,Solo
+69,ATA,Transient,0,SC,Solo
+70,ATF,Transient,0,BB,Couple
+71,AUS,Contract,0,BB,Couple
+72,AUS,Contract,0,BB,Family
+73,AUS,Contract,0,BB,Solo
+74,AUS,Contract,0,SC,Couple
+75,AUS,Group,0,BB,Couple
+76,AUS,Group,0,SC,Couple
+77,AUS,Group,1,BB,Solo
+78,AUS,Transient,0,BB,Couple
+79,AUS,Transient,0,BB,Family
+80,AUS,Transient,0,BB,Group (3+ Adults)
+81,AUS,Transient,0,BB,Solo
+82,AUS,Transient,0,HB,Couple
+83,AUS,Transient,0,HB,Family
+84,AUS,Transient,0,HB,Group (3+ Adults)
+85,AUS,Transient,0,HB,Solo
+86,AUS,Transient,0,SC,Couple
+87,AUS,Transient,0,SC,Group (3+ Adults)
+88,AUS,Transient,0,SC,Solo
+89,AUS,Transient,1,SC,Couple
+90,AUS,Transient-Party,0,BB,Couple
+91,AUS,Transient-Party,0,BB,Family
+92,AUS,Transient-Party,0,BB,Group (3+ Adults)
+93,AUS,Transient-Party,0,BB,Solo
+94,AUS,Transient-Party,0,HB,Couple
+95,AUS,Transient-Party,0,SC,Couple
+96,AUS,Transient-Party,0,SC,Solo
+97,AUT,Contract,0,BB,Couple
+98,AUT,Contract,0,BB,Solo
+99,AUT,Contract,0,HB,Couple
+100,AUT,Contract,0,SC,Couple
+101,AUT,Contract,0,SC,Solo
+102,AUT,Group,1,BB,Solo
+103,AUT,Transient,0,BB,Couple
+104,AUT,Transient,0,BB,Family
+105,AUT,Transient,0,BB,Group (3+ Adults)
+106,AUT,Transient,0,BB,Solo
+107,AUT,Transient,0,HB,Couple
+108,AUT,Transient,0,HB,Family
+109,AUT,Transient,0,HB,Group (3+ Adults)
+110,AUT,Transient,0,HB,Solo
+111,AUT,Transient,0,SC,Couple
+112,AUT,Transient,0,SC,Family
+113,AUT,Transient,0,SC,Group (3+ Adults)
+114,AUT,Transient,0,SC,Solo
+115,AUT,Transient,1,BB,Couple
+116,AUT,Transient,1,BB,Solo
+117,AUT,Transient-Party,0,BB,Couple
+118,AUT,Transient-Party,0,BB,Family
+119,AUT,Transient-Party,0,BB,Group (3+ Adults)
+120,AUT,Transient-Party,0,BB,Solo
+121,AUT,Transient-Party,0,HB,Couple
+122,AUT,Transient-Party,0,HB,Solo
+123,AUT,Transient-Party,0,SC,Couple
+124,AUT,Transient-Party,1,HB,Couple
+125,AZE,Contract,0,BB,Couple
+126,AZE,Contract,0,BB,Solo
+127,AZE,Transient,0,BB,Couple
+128,AZE,Transient,0,BB,Family
+129,AZE,Transient,0,BB,Group (3+ Adults)
+130,AZE,Transient,0,HB,Group (3+ Adults)
+131,AZE,Transient,0,SC,Couple
+132,AZE,Transient,0,SC,Solo
+133,BDI,Transient-Party,0,BB,Couple
+134,BEL,Contract,0,BB,Couple
+135,BEL,Contract,0,BB,Family
+136,BEL,Contract,0,BB,Solo
+137,BEL,Contract,0,HB,Solo
+138,BEL,Contract,0,SC,Couple
+139,BEL,Group,0,BB,Couple
+140,BEL,Group,0,BB,Solo
+141,BEL,Group,0,HB,Couple
+142,BEL,Transient,0,BB,Couple
+143,BEL,Transient,0,BB,Family
+144,BEL,Transient,0,BB,Group (3+ Adults)
+145,BEL,Transient,0,BB,Solo
+146,BEL,Transient,0,FB,Couple
+147,BEL,Transient,0,HB,Couple
+148,BEL,Transient,0,HB,Family
+149,BEL,Transient,0,HB,Group (3+ Adults)
+150,BEL,Transient,0,HB,Solo
+151,BEL,Transient,0,SC,Couple
+152,BEL,Transient,0,SC,Family
+153,BEL,Transient,0,SC,Solo
+154,BEL,Transient,0,Undefined,Couple
+155,BEL,Transient,1,BB,Couple
+156,BEL,Transient,1,BB,Group (3+ Adults)
+157,BEL,Transient,1,BB,Solo
+158,BEL,Transient-Party,0,BB,Couple
+159,BEL,Transient-Party,0,BB,Family
+160,BEL,Transient-Party,0,BB,Group (3+ Adults)
+161,BEL,Transient-Party,0,BB,Solo
+162,BEL,Transient-Party,0,HB,Couple
+163,BEL,Transient-Party,0,HB,Family
+164,BEL,Transient-Party,0,HB,Solo
+165,BEL,Transient-Party,0,SC,Couple
+166,BEL,Transient-Party,0,SC,Solo
+167,BEL,Transient-Party,1,BB,Couple
+168,BEN,Transient,0,BB,Couple
+169,BFA,Transient,0,BB,Couple
+170,BGD,Transient,0,BB,Couple
+171,BGD,Transient,0,BB,Family
+172,BGD,Transient,0,BB,Group (3+ Adults)
+173,BGD,Transient,0,BB,Solo
+174,BGD,Transient,0,SC,Couple
+175,BGR,Contract,0,BB,Couple
+176,BGR,Transient,0,BB,Couple
+177,BGR,Transient,0,BB,Family
+178,BGR,Transient,0,BB,Group (3+ Adults)
+179,BGR,Transient,0,BB,Solo
+180,BGR,Transient,0,HB,Couple
+181,BGR,Transient,0,SC,Couple
+182,BGR,Transient,0,SC,Solo
+183,BGR,Transient-Party,0,BB,Solo
+184,BHR,Transient,0,BB,Couple
+185,BHR,Transient,0,BB,Family
+186,BHR,Transient,0,SC,Couple
+187,BHR,Transient,0,SC,Solo
+188,BHS,Contract,0,BB,Couple
+189,BIH,Transient,0,BB,Couple
+190,BIH,Transient,0,BB,Group (3+ Adults)
+191,BIH,Transient,0,BB,Solo
+192,BIH,Transient,0,SC,Solo
+193,BIH,Transient-Party,0,BB,Couple
+194,BIH,Transient-Party,0,HB,Solo
+195,BLR,Contract,0,BB,Solo
+196,BLR,Transient,0,BB,Couple
+197,BLR,Transient,0,BB,Family
+198,BLR,Transient,0,BB,Solo
+199,BLR,Transient,0,HB,Couple
+200,BLR,Transient,0,SC,Couple
+201,BLR,Transient-Party,0,BB,Couple
+202,BLR,Transient-Party,0,BB,Solo
+203,BOL,Transient-Party,0,BB,Couple
+204,BOL,Transient-Party,0,BB,Solo
+205,BRA,Contract,0,BB,Couple
+206,BRA,Contract,0,BB,Family
+207,BRA,Contract,0,SC,Couple
+208,BRA,Group,0,BB,Couple
+209,BRA,Group,0,BB,Family
+210,BRA,Group,0,BB,Group (3+ Adults)
+211,BRA,Group,1,BB,Couple
+212,BRA,Transient,0,BB,Couple
+213,BRA,Transient,0,BB,Family
+214,BRA,Transient,0,BB,Group (3+ Adults)
+215,BRA,Transient,0,BB,Solo
+216,BRA,Transient,0,BB,Unspecified (0 Guests)
+217,BRA,Transient,0,HB,Couple
+218,BRA,Transient,0,HB,Family
+219,BRA,Transient,0,HB,Group (3+ Adults)
+220,BRA,Transient,0,HB,Solo
+221,BRA,Transient,0,SC,Couple
+222,BRA,Transient,0,SC,Family
+223,BRA,Transient,0,SC,Group (3+ Adults)
+224,BRA,Transient,0,SC,Solo
+225,BRA,Transient,0,SC,Unspecified (0 Guests)
+226,BRA,Transient,1,BB,Couple
+227,BRA,Transient,1,BB,Family
+228,BRA,Transient,1,BB,Group (3+ Adults)
+229,BRA,Transient,1,BB,Solo
+230,BRA,Transient-Party,0,BB,Couple
+231,BRA,Transient-Party,0,BB,Family
+232,BRA,Transient-Party,0,BB,Group (3+ Adults)
+233,BRA,Transient-Party,0,BB,Solo
+234,BRA,Transient-Party,0,FB,Family
+235,BRA,Transient-Party,0,HB,Couple
+236,BRA,Transient-Party,0,HB,Solo
+237,BRA,Transient-Party,0,SC,Couple
+238,BRA,Transient-Party,0,SC,Group (3+ Adults)
+239,BRA,Transient-Party,0,SC,Solo
+240,BRA,Transient-Party,0,Undefined,Couple
+241,BRA,Transient-Party,0,Undefined,Solo
+242,BRA,Transient-Party,1,SC,Couple
+243,BRB,Transient-Party,0,BB,Solo
+244,BWA,Transient,0,BB,Family
+245,CAF,Transient,0,BB,Couple
+246,CAF,Transient,0,FB,Solo
+247,CAF,Transient,0,SC,Solo
+248,CAF,Transient-Party,0,BB,Solo
+249,CAF,Transient-Party,0,HB,Couple
+250,CHE,Contract,0,BB,Couple
+251,CHE,Contract,0,BB,Family
+252,CHE,Contract,0,BB,Solo
+253,CHE,Contract,0,HB,Couple
+254,CHE,Contract,0,HB,Solo
+255,CHE,Contract,0,SC,Couple
+256,CHE,Group,0,BB,Couple
+257,CHE,Group,0,BB,Solo
+258,CHE,Group,0,SC,Couple
+259,CHE,Transient,0,BB,Couple
+260,CHE,Transient,0,BB,Family
+261,CHE,Transient,0,BB,Group (3+ Adults)
+262,CHE,Transient,0,BB,Solo
+263,CHE,Transient,0,BB,Unspecified (0 Guests)
+264,CHE,Transient,0,HB,Couple
+265,CHE,Transient,0,HB,Family
+266,CHE,Transient,0,HB,Group (3+ Adults)
+267,CHE,Transient,0,HB,Solo
+268,CHE,Transient,0,SC,Couple
+269,CHE,Transient,0,SC,Family
+270,CHE,Transient,0,SC,Group (3+ Adults)
+271,CHE,Transient,0,SC,Solo
+272,CHE,Transient,0,SC,Unspecified (0 Guests)
+273,CHE,Transient,0,Undefined,Couple
+274,CHE,Transient,0,Undefined,Group (3+ Adults)
+275,CHE,Transient,1,BB,Couple
+276,CHE,Transient-Party,0,BB,Couple
+277,CHE,Transient-Party,0,BB,Family
+278,CHE,Transient-Party,0,BB,Group (3+ Adults)
+279,CHE,Transient-Party,0,BB,Solo
+280,CHE,Transient-Party,0,BB,Unspecified (0 Guests)
+281,CHE,Transient-Party,0,HB,Couple
+282,CHE,Transient-Party,0,HB,Group (3+ Adults)
+283,CHE,Transient-Party,0,HB,Solo
+284,CHE,Transient-Party,0,SC,Couple
+285,CHE,Transient-Party,0,SC,Family
+286,CHE,Transient-Party,0,SC,Group (3+ Adults)
+287,CHE,Transient-Party,0,SC,Solo
+288,CHE,Transient-Party,0,SC,Unspecified (0 Guests)
+289,CHL,Contract,0,BB,Group (3+ Adults)
+290,CHL,Transient,0,BB,Couple
+291,CHL,Transient,0,BB,Family
+292,CHL,Transient,0,BB,Group (3+ Adults)
+293,CHL,Transient,0,BB,Solo
+294,CHL,Transient,0,SC,Couple
+295,CHL,Transient,0,SC,Solo
+296,CHL,Transient-Party,0,BB,Couple
+297,CHL,Transient-Party,0,BB,Family
+298,CHL,Transient-Party,0,BB,Group (3+ Adults)
+299,CHL,Transient-Party,0,BB,Solo
+300,CHL,Transient-Party,0,HB,Couple
+301,CHL,Transient-Party,0,SC,Couple
+302,CHN,Contract,0,BB,Couple
+303,CHN,Contract,0,BB,Family
+304,CHN,Contract,0,BB,Solo
+305,CHN,Contract,0,SC,Couple
+306,CHN,Transient,0,BB,Couple
+307,CHN,Transient,0,BB,Family
+308,CHN,Transient,0,BB,Group (3+ Adults)
+309,CHN,Transient,0,BB,Solo
+310,CHN,Transient,0,HB,Couple
+311,CHN,Transient,0,HB,Family
+312,CHN,Transient,0,HB,Group (3+ Adults)
+313,CHN,Transient,0,SC,Couple
+314,CHN,Transient,0,SC,Family
+315,CHN,Transient,0,SC,Solo
+316,CHN,Transient,1,BB,Couple
+317,CHN,Transient,1,BB,Group (3+ Adults)
+318,CHN,Transient,1,BB,Solo
+319,CHN,Transient,1,SC,Solo
+320,CHN,Transient-Party,0,BB,Couple
+321,CHN,Transient-Party,0,BB,Family
+322,CHN,Transient-Party,0,BB,Group (3+ Adults)
+323,CHN,Transient-Party,0,BB,Solo
+324,CHN,Transient-Party,0,HB,Couple
+325,CHN,Transient-Party,0,HB,Family
+326,CHN,Transient-Party,0,SC,Couple
+327,CIV,Group,0,BB,Couple
+328,CIV,Transient,0,BB,Couple
+329,CIV,Transient,0,BB,Solo
+330,CIV,Transient,0,HB,Couple
+331,CMR,Transient,0,BB,Couple
+332,CMR,Transient,0,BB,Family
+333,CMR,Transient,0,BB,Group (3+ Adults)
+334,CMR,Transient,0,SC,Couple
+335,CMR,Transient,0,SC,Solo
+336,CMR,Transient-Party,0,BB,Couple
+337,CN,Contract,0,BB,Couple
+338,CN,Contract,0,BB,Group (3+ Adults)
+339,CN,Contract,0,BB,Solo
+340,CN,Group,0,BB,Couple
+341,CN,Group,0,SC,Couple
+342,CN,Group,0,SC,Solo
+343,CN,Transient,0,BB,Couple
+344,CN,Transient,0,BB,Family
+345,CN,Transient,0,BB,Group (3+ Adults)
+346,CN,Transient,0,BB,Solo
+347,CN,Transient,0,FB,Couple
+348,CN,Transient,0,HB,Couple
+349,CN,Transient,0,HB,Family
+350,CN,Transient,0,HB,Group (3+ Adults)
+351,CN,Transient,0,HB,Solo
+352,CN,Transient,0,SC,Couple
+353,CN,Transient,0,SC,Family
+354,CN,Transient,0,SC,Solo
+355,CN,Transient,1,BB,Couple
+356,CN,Transient-Party,0,BB,Couple
+357,CN,Transient-Party,0,BB,Family
+358,CN,Transient-Party,0,BB,Group (3+ Adults)
+359,CN,Transient-Party,0,BB,Solo
+360,CN,Transient-Party,0,FB,Couple
+361,CN,Transient-Party,0,HB,Couple
+362,CN,Transient-Party,0,HB,Group (3+ Adults)
+363,CN,Transient-Party,0,HB,Solo
+364,CN,Transient-Party,0,SC,Couple
+365,CN,Transient-Party,0,Undefined,Couple
+366,CN,Transient-Party,0,Undefined,Solo
+367,COL,Contract,0,BB,Couple
+368,COL,Contract,0,BB,Group (3+ Adults)
+369,COL,Group,0,BB,Couple
+370,COL,Transient,0,BB,Couple
+371,COL,Transient,0,BB,Family
+372,COL,Transient,0,BB,Group (3+ Adults)
+373,COL,Transient,0,BB,Solo
+374,COL,Transient,0,HB,Couple
+375,COL,Transient,0,SC,Couple
+376,COL,Transient,0,SC,Solo
+377,COL,Transient-Party,0,BB,Couple
+378,COL,Transient-Party,0,BB,Family
+379,COL,Transient-Party,0,BB,Solo
+380,COL,Transient-Party,0,SC,Couple
+381,COM,Transient,0,BB,Family
+382,CPV,Transient,0,BB,Couple
+383,CPV,Transient,0,BB,Group (3+ Adults)
+384,CPV,Transient,0,BB,Solo
+385,CPV,Transient,0,SC,Couple
+386,CPV,Transient-Party,0,BB,Solo
+387,CRI,Transient,0,BB,Couple
+388,CRI,Transient,0,BB,Family
+389,CRI,Transient,0,BB,Group (3+ Adults)
+390,CRI,Transient,0,BB,Solo
+391,CRI,Transient,0,SC,Couple
+392,CRI,Transient,0,SC,Solo
+393,CRI,Transient-Party,0,BB,Couple
+394,CUB,Transient,0,BB,Couple
+395,CUB,Transient,0,FB,Family
+396,CUB,Transient,0,SC,Solo
+397,CUB,Transient-Party,0,BB,Solo
+398,CYM,Transient-Party,0,BB,Couple
+399,CYP,Transient,0,BB,Couple
+400,CYP,Transient,0,BB,Family
+401,CYP,Transient,0,BB,Solo
+402,CYP,Transient,0,HB,Solo
+403,CYP,Transient,0,SC,Couple
+404,CYP,Transient,0,SC,Solo
+405,CYP,Transient-Party,0,BB,Couple
+406,CYP,Transient-Party,0,BB,Group (3+ Adults)
+407,CYP,Transient-Party,0,BB,Solo
+408,CZE,Contract,0,BB,Couple
+409,CZE,Contract,0,BB,Solo
+410,CZE,Contract,0,HB,Couple
+411,CZE,Contract,0,SC,Couple
+412,CZE,Transient,0,BB,Couple
+413,CZE,Transient,0,BB,Family
+414,CZE,Transient,0,BB,Group (3+ Adults)
+415,CZE,Transient,0,BB,Solo
+416,CZE,Transient,0,HB,Couple
+417,CZE,Transient,0,HB,Family
+418,CZE,Transient,0,HB,Group (3+ Adults)
+419,CZE,Transient,0,SC,Couple
+420,CZE,Transient-Party,0,BB,Couple
+421,CZE,Transient-Party,0,BB,Group (3+ Adults)
+422,CZE,Transient-Party,0,BB,Solo
+423,CZE,Transient-Party,0,HB,Couple
+424,DEU,Contract,0,BB,Couple
+425,DEU,Contract,0,BB,Family
+426,DEU,Contract,0,BB,Group (3+ Adults)
+427,DEU,Contract,0,BB,Solo
+428,DEU,Contract,0,HB,Couple
+429,DEU,Contract,0,HB,Family
+430,DEU,Contract,0,HB,Group (3+ Adults)
+431,DEU,Contract,0,HB,Solo
+432,DEU,Contract,0,SC,Couple
+433,DEU,Group,0,BB,Couple
+434,DEU,Group,0,BB,Solo
+435,DEU,Group,0,SC,Couple
+436,DEU,Group,1,BB,Couple
+437,DEU,Group,1,BB,Solo
+438,DEU,Transient,0,BB,Couple
+439,DEU,Transient,0,BB,Family
+440,DEU,Transient,0,BB,Group (3+ Adults)
+441,DEU,Transient,0,BB,Solo
+442,DEU,Transient,0,FB,Couple
+443,DEU,Transient,0,HB,Couple
+444,DEU,Transient,0,HB,Family
+445,DEU,Transient,0,HB,Group (3+ Adults)
+446,DEU,Transient,0,HB,Solo
+447,DEU,Transient,0,SC,Couple
+448,DEU,Transient,0,SC,Family
+449,DEU,Transient,0,SC,Group (3+ Adults)
+450,DEU,Transient,0,SC,Solo
+451,DEU,Transient,0,Undefined,Couple
+452,DEU,Transient,1,BB,Couple
+453,DEU,Transient,1,BB,Family
+454,DEU,Transient,1,BB,Solo
+455,DEU,Transient,1,SC,Solo
+456,DEU,Transient,1,SC,Unspecified (0 Guests)
+457,DEU,Transient-Party,0,BB,Couple
+458,DEU,Transient-Party,0,BB,Family
+459,DEU,Transient-Party,0,BB,Group (3+ Adults)
+460,DEU,Transient-Party,0,BB,Solo
+461,DEU,Transient-Party,0,BB,Unspecified (0 Guests)
+462,DEU,Transient-Party,0,HB,Couple
+463,DEU,Transient-Party,0,HB,Family
+464,DEU,Transient-Party,0,HB,Group (3+ Adults)
+465,DEU,Transient-Party,0,HB,Solo
+466,DEU,Transient-Party,0,SC,Couple
+467,DEU,Transient-Party,0,SC,Family
+468,DEU,Transient-Party,0,SC,Solo
+469,DEU,Transient-Party,1,HB,Couple
+470,DEU,Transient-Party,1,HB,Solo
+471,DJI,Transient,0,BB,Family
+472,DMA,Transient,0,BB,Couple
+473,DNK,Contract,0,BB,Couple
+474,DNK,Contract,0,BB,Family
+475,DNK,Group,0,BB,Couple
+476,DNK,Group,0,BB,Family
+477,DNK,Transient,0,BB,Couple
+478,DNK,Transient,0,BB,Family
+479,DNK,Transient,0,BB,Group (3+ Adults)
+480,DNK,Transient,0,BB,Solo
+481,DNK,Transient,0,HB,Couple
+482,DNK,Transient,0,HB,Family
+483,DNK,Transient,0,HB,Group (3+ Adults)
+484,DNK,Transient,0,HB,Solo
+485,DNK,Transient,0,SC,Couple
+486,DNK,Transient,0,SC,Group (3+ Adults)
+487,DNK,Transient,0,SC,Solo
+488,DNK,Transient,1,BB,Couple
+489,DNK,Transient-Party,0,BB,Couple
+490,DNK,Transient-Party,0,BB,Family
+491,DNK,Transient-Party,0,BB,Group (3+ Adults)
+492,DNK,Transient-Party,0,BB,Solo
+493,DNK,Transient-Party,0,HB,Couple
+494,DNK,Transient-Party,0,SC,Couple
+495,DOM,Transient,0,BB,Couple
+496,DOM,Transient,0,BB,Family
+497,DOM,Transient,0,BB,Solo
+498,DOM,Transient,0,HB,Couple
+499,DOM,Transient,0,SC,Couple
+500,DOM,Transient,0,SC,Family
+501,DOM,Transient-Party,0,BB,Couple
+502,DZA,Contract,0,BB,Couple
+503,DZA,Contract,0,SC,Couple
+504,DZA,Transient,0,BB,Couple
+505,DZA,Transient,0,BB,Family
+506,DZA,Transient,0,BB,Group (3+ Adults)
+507,DZA,Transient,0,BB,Solo
+508,DZA,Transient,0,HB,Couple
+509,DZA,Transient,0,HB,Solo
+510,DZA,Transient,0,SC,Couple
+511,DZA,Transient,0,SC,Solo
+512,DZA,Transient,1,BB,Solo
+513,DZA,Transient-Party,0,BB,Couple
+514,DZA,Transient-Party,0,BB,Solo
+515,DZA,Transient-Party,0,HB,Couple
+516,DZA,Transient-Party,0,HB,Solo
+517,ECU,Contract,0,BB,Couple
+518,ECU,Transient,0,BB,Couple
+519,ECU,Transient,0,BB,Family
+520,ECU,Transient,0,BB,Group (3+ Adults)
+521,ECU,Transient,0,BB,Solo
+522,ECU,Transient,0,SC,Couple
+523,ECU,Transient-Party,0,BB,Couple
+524,EGY,Transient,0,BB,Couple
+525,EGY,Transient,0,BB,Family
+526,EGY,Transient,0,BB,Group (3+ Adults)
+527,EGY,Transient,0,BB,Solo
+528,EGY,Transient,0,HB,Couple
+529,EGY,Transient,0,HB,Solo
+530,EGY,Transient,0,SC,Couple
+531,EGY,Transient,0,SC,Solo
+532,EGY,Transient-Party,0,BB,Solo
+533,ESP,Contract,0,BB,Couple
+534,ESP,Contract,0,BB,Family
+535,ESP,Contract,0,BB,Group (3+ Adults)
+536,ESP,Contract,0,BB,Solo
+537,ESP,Contract,0,FB,Couple
+538,ESP,Contract,0,HB,Couple
+539,ESP,Contract,0,HB,Group (3+ Adults)
+540,ESP,Contract,0,SC,Couple
+541,ESP,Contract,0,SC,Family
+542,ESP,Contract,1,BB,Unspecified (0 Guests)
+543,ESP,Group,0,BB,Couple
+544,ESP,Group,0,BB,Family
+545,ESP,Group,0,BB,Solo
+546,ESP,Group,0,FB,Couple
+547,ESP,Group,0,HB,Couple
+548,ESP,Group,0,HB,Solo
+549,ESP,Group,0,SC,Couple
+550,ESP,Group,0,SC,Solo
+551,ESP,Group,1,BB,Solo
+552,ESP,Group,1,SC,Couple
+553,ESP,Transient,0,BB,Couple
+554,ESP,Transient,0,BB,Family
+555,ESP,Transient,0,BB,Group (3+ Adults)
+556,ESP,Transient,0,BB,Solo
+557,ESP,Transient,0,BB,Unspecified (0 Guests)
+558,ESP,Transient,0,FB,Couple
+559,ESP,Transient,0,FB,Family
+560,ESP,Transient,0,FB,Group (3+ Adults)
+561,ESP,Transient,0,FB,Solo
+562,ESP,Transient,0,HB,Couple
+563,ESP,Transient,0,HB,Family
+564,ESP,Transient,0,HB,Group (3+ Adults)
+565,ESP,Transient,0,HB,Solo
+566,ESP,Transient,0,SC,Couple
+567,ESP,Transient,0,SC,Family
+568,ESP,Transient,0,SC,Group (3+ Adults)
+569,ESP,Transient,0,SC,Solo
+570,ESP,Transient,0,SC,Unspecified (0 Guests)
+571,ESP,Transient,0,Undefined,Couple
+572,ESP,Transient,0,Undefined,Family
+573,ESP,Transient,0,Undefined,Group (3+ Adults)
+574,ESP,Transient,0,Undefined,Solo
+575,ESP,Transient,1,BB,Couple
+576,ESP,Transient,1,BB,Family
+577,ESP,Transient,1,BB,Group (3+ Adults)
+578,ESP,Transient,1,BB,Solo
+579,ESP,Transient,1,HB,Couple
+580,ESP,Transient,1,SC,Solo
+581,ESP,Transient-Party,0,BB,Couple
+582,ESP,Transient-Party,0,BB,Family
+583,ESP,Transient-Party,0,BB,Group (3+ Adults)
+584,ESP,Transient-Party,0,BB,Solo
+585,ESP,Transient-Party,0,FB,Couple
+586,ESP,Transient-Party,0,FB,Family
+587,ESP,Transient-Party,0,FB,Group (3+ Adults)
+588,ESP,Transient-Party,0,FB,Solo
+589,ESP,Transient-Party,0,HB,Couple
+590,ESP,Transient-Party,0,HB,Family
+591,ESP,Transient-Party,0,HB,Group (3+ Adults)
+592,ESP,Transient-Party,0,HB,Solo
+593,ESP,Transient-Party,0,SC,Couple
+594,ESP,Transient-Party,0,SC,Group (3+ Adults)
+595,ESP,Transient-Party,0,SC,Solo
+596,ESP,Transient-Party,0,SC,Unspecified (0 Guests)
+597,ESP,Transient-Party,0,Undefined,Couple
+598,ESP,Transient-Party,0,Undefined,Group (3+ Adults)
+599,ESP,Transient-Party,0,Undefined,Solo
+600,ESP,Transient-Party,1,BB,Solo
+601,EST,Transient,0,BB,Couple
+602,EST,Transient,0,BB,Family
+603,EST,Transient,0,BB,Group (3+ Adults)
+604,EST,Transient,0,BB,Solo
+605,EST,Transient,0,HB,Couple
+606,EST,Transient,0,HB,Family
+607,EST,Transient,0,HB,Group (3+ Adults)
+608,EST,Transient,0,HB,Solo
+609,EST,Transient,0,SC,Couple
+610,EST,Transient,0,SC,Family
+611,EST,Transient-Party,0,BB,Couple
+612,ETH,Transient,0,BB,Couple
+613,ETH,Transient,0,BB,Group (3+ Adults)
+614,ETH,Transient,0,BB,Solo
+615,FIN,Contract,0,BB,Couple
+616,FIN,Contract,0,BB,Family
+617,FIN,Group,0,BB,Couple
+618,FIN,Transient,0,BB,Couple
+619,FIN,Transient,0,BB,Family
+620,FIN,Transient,0,BB,Group (3+ Adults)
+621,FIN,Transient,0,BB,Solo
+622,FIN,Transient,0,BB,Unspecified (0 Guests)
+623,FIN,Transient,0,HB,Couple
+624,FIN,Transient,0,HB,Family
+625,FIN,Transient,0,HB,Group (3+ Adults)
+626,FIN,Transient,0,SC,Couple
+627,FIN,Transient,0,SC,Family
+628,FIN,Transient,0,SC,Solo
+629,FIN,Transient,1,BB,Couple
+630,FIN,Transient-Party,0,BB,Couple
+631,FIN,Transient-Party,0,BB,Family
+632,FIN,Transient-Party,0,BB,Solo
+633,FIN,Transient-Party,0,SC,Couple
+634,FIN,Transient-Party,0,Undefined,Couple
+635,FJI,Transient,0,BB,Family
+636,FRA,Contract,0,BB,Couple
+637,FRA,Contract,0,BB,Family
+638,FRA,Contract,0,BB,Solo
+639,FRA,Contract,0,BB,Unspecified (0 Guests)
+640,FRA,Contract,0,HB,Couple
+641,FRA,Contract,0,HB,Family
+642,FRA,Contract,0,SC,Couple
+643,FRA,Contract,0,SC,Family
+644,FRA,Group,0,BB,Couple
+645,FRA,Group,0,BB,Family
+646,FRA,Group,0,BB,Group (3+ Adults)
+647,FRA,Group,0,BB,Solo
+648,FRA,Group,0,HB,Couple
+649,FRA,Group,0,HB,Family
+650,FRA,Group,0,SC,Couple
+651,FRA,Group,1,BB,Couple
+652,FRA,Group,1,BB,Solo
+653,FRA,Group,1,SC,Solo
+654,FRA,Transient,0,BB,Couple
+655,FRA,Transient,0,BB,Family
+656,FRA,Transient,0,BB,Group (3+ Adults)
+657,FRA,Transient,0,BB,Solo
+658,FRA,Transient,0,BB,Unspecified (0 Guests)
+659,FRA,Transient,0,FB,Couple
+660,FRA,Transient,0,FB,Solo
+661,FRA,Transient,0,HB,Couple
+662,FRA,Transient,0,HB,Family
+663,FRA,Transient,0,HB,Group (3+ Adults)
+664,FRA,Transient,0,HB,Solo
+665,FRA,Transient,0,SC,Couple
+666,FRA,Transient,0,SC,Family
+667,FRA,Transient,0,SC,Group (3+ Adults)
+668,FRA,Transient,0,SC,Solo
+669,FRA,Transient,0,SC,Unspecified (0 Guests)
+670,FRA,Transient,0,Undefined,Couple
+671,FRA,Transient,0,Undefined,Family
+672,FRA,Transient,0,Undefined,Group (3+ Adults)
+673,FRA,Transient,0,Undefined,Solo
+674,FRA,Transient,1,BB,Couple
+675,FRA,Transient,1,BB,Family
+676,FRA,Transient,1,BB,Solo
+677,FRA,Transient,1,BB,Unspecified (0 Guests)
+678,FRA,Transient,1,HB,Couple
+679,FRA,Transient,1,SC,Couple
+680,FRA,Transient-Party,0,BB,Couple
+681,FRA,Transient-Party,0,BB,Family
+682,FRA,Transient-Party,0,BB,Group (3+ Adults)
+683,FRA,Transient-Party,0,BB,Solo
+684,FRA,Transient-Party,0,BB,Unspecified (0 Guests)
+685,FRA,Transient-Party,0,FB,Couple
+686,FRA,Transient-Party,0,HB,Couple
+687,FRA,Transient-Party,0,HB,Family
+688,FRA,Transient-Party,0,HB,Group (3+ Adults)
+689,FRA,Transient-Party,0,HB,Solo
+690,FRA,Transient-Party,0,SC,Couple
+691,FRA,Transient-Party,0,SC,Group (3+ Adults)
+692,FRA,Transient-Party,0,SC,Solo
+693,FRA,Transient-Party,0,SC,Unspecified (0 Guests)
+694,FRA,Transient-Party,0,Undefined,Couple
+695,FRA,Transient-Party,0,Undefined,Solo
+696,FRA,Transient-Party,1,BB,Couple
+697,FRA,Transient-Party,1,BB,Family
+698,FRO,Transient,0,BB,Group (3+ Adults)
+699,GAB,Transient,0,BB,Couple
+700,GAB,Transient,0,BB,Solo
+701,GAB,Transient,0,SC,Family
+702,GAB,Transient,0,SC,Solo
+703,GBR,Contract,0,BB,Couple
+704,GBR,Contract,0,BB,Family
+705,GBR,Contract,0,BB,Group (3+ Adults)
+706,GBR,Contract,0,BB,Solo
+707,GBR,Contract,0,FB,Couple
+708,GBR,Contract,0,HB,Couple
+709,GBR,Contract,0,HB,Family
+710,GBR,Contract,0,HB,Group (3+ Adults)
+711,GBR,Contract,0,HB,Solo
+712,GBR,Contract,0,SC,Couple
+713,GBR,Contract,0,SC,Solo
+714,GBR,Contract,0,Undefined,Couple
+715,GBR,Contract,0,Undefined,Group (3+ Adults)
+716,GBR,Contract,0,Undefined,Solo
+717,GBR,Contract,1,BB,Couple
+718,GBR,Contract,1,BB,Solo
+719,GBR,Contract,1,HB,Couple
+720,GBR,Contract,1,HB,Solo
+721,GBR,Group,0,BB,Couple
+722,GBR,Group,0,BB,Family
+723,GBR,Group,0,BB,Group (3+ Adults)
+724,GBR,Group,0,BB,Solo
+725,GBR,Group,0,HB,Couple
+726,GBR,Group,0,HB,Family
+727,GBR,Group,0,HB,Solo
+728,GBR,Group,0,SC,Couple
+729,GBR,Group,0,SC,Solo
+730,GBR,Group,1,BB,Couple
+731,GBR,Group,1,BB,Family
+732,GBR,Group,1,BB,Solo
+733,GBR,Group,1,HB,Couple
+734,GBR,Group,1,HB,Solo
+735,GBR,Group,1,SC,Couple
+736,GBR,Transient,0,BB,Couple
+737,GBR,Transient,0,BB,Family
+738,GBR,Transient,0,BB,Group (3+ Adults)
+739,GBR,Transient,0,BB,Solo
+740,GBR,Transient,0,BB,Unspecified (0 Guests)
+741,GBR,Transient,0,FB,Couple
+742,GBR,Transient,0,FB,Family
+743,GBR,Transient,0,FB,Solo
+744,GBR,Transient,0,HB,Couple
+745,GBR,Transient,0,HB,Family
+746,GBR,Transient,0,HB,Group (3+ Adults)
+747,GBR,Transient,0,HB,Solo
+748,GBR,Transient,0,SC,Couple
+749,GBR,Transient,0,SC,Family
+750,GBR,Transient,0,SC,Group (3+ Adults)
+751,GBR,Transient,0,SC,Solo
+752,GBR,Transient,0,SC,Unspecified (0 Guests)
+753,GBR,Transient,0,Undefined,Couple
+754,GBR,Transient,0,Undefined,Solo
+755,GBR,Transient,1,BB,Couple
+756,GBR,Transient,1,BB,Family
+757,GBR,Transient,1,BB,Group (3+ Adults)
+758,GBR,Transient,1,BB,Solo
+759,GBR,Transient,1,HB,Couple
+760,GBR,Transient,1,HB,Solo
+761,GBR,Transient,1,SC,Solo
+762,GBR,Transient,1,SC,Unspecified (0 Guests)
+763,GBR,Transient-Party,0,BB,Couple
+764,GBR,Transient-Party,0,BB,Family
+765,GBR,Transient-Party,0,BB,Group (3+ Adults)
+766,GBR,Transient-Party,0,BB,Solo
+767,GBR,Transient-Party,0,FB,Couple
+768,GBR,Transient-Party,0,HB,Couple
+769,GBR,Transient-Party,0,HB,Family
+770,GBR,Transient-Party,0,HB,Group (3+ Adults)
+771,GBR,Transient-Party,0,HB,Solo
+772,GBR,Transient-Party,0,SC,Couple
+773,GBR,Transient-Party,0,SC,Family
+774,GBR,Transient-Party,0,SC,Group (3+ Adults)
+775,GBR,Transient-Party,0,SC,Solo
+776,GBR,Transient-Party,0,SC,Unspecified (0 Guests)
+777,GBR,Transient-Party,1,BB,Couple
+778,GBR,Transient-Party,1,BB,Family
+779,GBR,Transient-Party,1,BB,Solo
+780,GBR,Transient-Party,1,HB,Couple
+781,GEO,Transient,0,BB,Couple
+782,GEO,Transient,0,BB,Family
+783,GEO,Transient,0,BB,Group (3+ Adults)
+784,GEO,Transient,0,BB,Solo
+785,GEO,Transient,0,HB,Couple
+786,GEO,Transient,0,SC,Couple
+787,GEO,Transient-Party,0,BB,Couple
+788,GEO,Transient-Party,0,BB,Solo
+789,GGY,Transient,0,BB,Couple
+790,GGY,Transient-Party,0,BB,Solo
+791,GHA,Transient,0,BB,Couple
+792,GHA,Transient,0,BB,Group (3+ Adults)
+793,GHA,Transient,0,BB,Solo
+794,GIB,Transient,0,BB,Couple
+795,GIB,Transient,0,BB,Family
+796,GIB,Transient,0,BB,Group (3+ Adults)
+797,GIB,Transient,0,HB,Couple
+798,GIB,Transient-Party,0,BB,Couple
+799,GIB,Transient-Party,0,HB,Couple
+800,GLP,Transient,0,BB,Group (3+ Adults)
+801,GNB,Transient,0,BB,Solo
+802,GNB,Transient,0,SC,Couple
+803,GNB,Transient-Party,0,BB,Couple
+804,GNB,Transient-Party,0,BB,Solo
+805,GRC,Contract,0,BB,Couple
+806,GRC,Contract,0,BB,Solo
+807,GRC,Transient,0,BB,Couple
+808,GRC,Transient,0,BB,Family
+809,GRC,Transient,0,BB,Group (3+ Adults)
+810,GRC,Transient,0,BB,Solo
+811,GRC,Transient,0,HB,Group (3+ Adults)
+812,GRC,Transient,0,SC,Couple
+813,GRC,Transient,1,BB,Solo
+814,GRC,Transient-Party,0,BB,Couple
+815,GRC,Transient-Party,0,BB,Group (3+ Adults)
+816,GRC,Transient-Party,0,BB,Solo
+817,GTM,Transient,0,BB,Couple
+818,GTM,Transient,0,BB,Family
+819,GUY,Transient-Party,0,BB,Solo
+820,HKG,Transient,0,BB,Couple
+821,HKG,Transient,0,BB,Group (3+ Adults)
+822,HKG,Transient,0,BB,Solo
+823,HKG,Transient,0,HB,Couple
+824,HKG,Transient,0,SC,Couple
+825,HND,Transient,0,SC,Couple
+826,HRV,Contract,0,BB,Couple
+827,HRV,Transient,0,BB,Couple
+828,HRV,Transient,0,BB,Family
+829,HRV,Transient,0,BB,Group (3+ Adults)
+830,HRV,Transient,0,BB,Solo
+831,HRV,Transient,0,HB,Couple
+832,HRV,Transient,0,HB,Family
+833,HRV,Transient,0,SC,Couple
+834,HRV,Transient-Party,0,BB,Couple
+835,HRV,Transient-Party,0,BB,Solo
+836,HRV,Transient-Party,0,SC,Couple
+837,HRV,Transient-Party,0,SC,Solo
+838,HUN,Contract,0,BB,Couple
+839,HUN,Contract,0,BB,Solo
+840,HUN,Contract,0,HB,Family
+841,HUN,Transient,0,BB,Couple
+842,HUN,Transient,0,BB,Family
+843,HUN,Transient,0,BB,Group (3+ Adults)
+844,HUN,Transient,0,BB,Solo
+845,HUN,Transient,0,HB,Couple
+846,HUN,Transient,0,HB,Group (3+ Adults)
+847,HUN,Transient,0,SC,Couple
+848,HUN,Transient,0,SC,Solo
+849,HUN,Transient-Party,0,BB,Couple
+850,HUN,Transient-Party,0,BB,Solo
+851,HUN,Transient-Party,0,HB,Couple
+852,HUN,Transient-Party,0,HB,Family
+853,HUN,Transient-Party,0,HB,Solo
+854,IDN,Transient,0,BB,Couple
+855,IDN,Transient,0,BB,Family
+856,IDN,Transient,0,BB,Group (3+ Adults)
+857,IDN,Transient,0,BB,Solo
+858,IDN,Transient,0,HB,Family
+859,IDN,Transient,0,HB,Solo
+860,IDN,Transient,0,SC,Couple
+861,IDN,Transient,0,SC,Solo
+862,IDN,Transient-Party,0,BB,Couple
+863,IDN,Transient-Party,0,Undefined,Solo
+864,IMN,Transient,0,BB,Couple
+865,IMN,Transient,0,BB,Family
+866,IND,Contract,0,BB,Couple
+867,IND,Group,0,BB,Group (3+ Adults)
+868,IND,Transient,0,BB,Couple
+869,IND,Transient,0,BB,Family
+870,IND,Transient,0,BB,Group (3+ Adults)
+871,IND,Transient,0,BB,Solo
+872,IND,Transient,0,HB,Couple
+873,IND,Transient,0,HB,Family
+874,IND,Transient,0,HB,Group (3+ Adults)
+875,IND,Transient,0,HB,Solo
+876,IND,Transient,0,SC,Couple
+877,IND,Transient,0,SC,Solo
+878,IND,Transient,0,SC,Unspecified (0 Guests)
+879,IND,Transient-Party,0,BB,Couple
+880,IND,Transient-Party,0,BB,Family
+881,IND,Transient-Party,0,BB,Group (3+ Adults)
+882,IND,Transient-Party,0,BB,Solo
+883,IND,Transient-Party,0,Undefined,Solo
+884,IRL,Contract,0,BB,Couple
+885,IRL,Contract,0,BB,Family
+886,IRL,Contract,0,BB,Solo
+887,IRL,Contract,0,HB,Couple
+888,IRL,Contract,0,HB,Family
+889,IRL,Contract,0,HB,Solo
+890,IRL,Group,0,BB,Couple
+891,IRL,Group,0,BB,Family
+892,IRL,Group,0,BB,Solo
+893,IRL,Group,0,SC,Solo
+894,IRL,Group,1,BB,Couple
+895,IRL,Transient,0,BB,Couple
+896,IRL,Transient,0,BB,Family
+897,IRL,Transient,0,BB,Group (3+ Adults)
+898,IRL,Transient,0,BB,Solo
+899,IRL,Transient,0,FB,Couple
+900,IRL,Transient,0,FB,Solo
+901,IRL,Transient,0,HB,Couple
+902,IRL,Transient,0,HB,Family
+903,IRL,Transient,0,HB,Group (3+ Adults)
+904,IRL,Transient,0,HB,Solo
+905,IRL,Transient,0,SC,Couple
+906,IRL,Transient,0,SC,Family
+907,IRL,Transient,0,SC,Group (3+ Adults)
+908,IRL,Transient,0,SC,Solo
+909,IRL,Transient,0,Undefined,Couple
+910,IRL,Transient,1,BB,Couple
+911,IRL,Transient,1,BB,Family
+912,IRL,Transient,1,BB,Solo
+913,IRL,Transient,1,HB,Solo
+914,IRL,Transient-Party,0,BB,Couple
+915,IRL,Transient-Party,0,BB,Family
+916,IRL,Transient-Party,0,BB,Group (3+ Adults)
+917,IRL,Transient-Party,0,BB,Solo
+918,IRL,Transient-Party,0,BB,Unspecified (0 Guests)
+919,IRL,Transient-Party,0,HB,Couple
+920,IRL,Transient-Party,0,HB,Family
+921,IRL,Transient-Party,0,HB,Solo
+922,IRL,Transient-Party,0,SC,Couple
+923,IRL,Transient-Party,0,SC,Solo
+924,IRL,Transient-Party,1,BB,Couple
+925,IRL,Transient-Party,1,BB,Solo
+926,IRN,Contract,0,BB,Couple
+927,IRN,Contract,0,BB,Solo
+928,IRN,Contract,0,SC,Couple
+929,IRN,Transient,0,BB,Couple
+930,IRN,Transient,0,BB,Family
+931,IRN,Transient,0,BB,Group (3+ Adults)
+932,IRN,Transient,0,BB,Solo
+933,IRN,Transient,0,BB,Unspecified (0 Guests)
+934,IRN,Transient,0,HB,Couple
+935,IRN,Transient,0,HB,Family
+936,IRN,Transient,0,SC,Couple
+937,IRN,Transient,0,SC,Family
+938,IRN,Transient,0,SC,Solo
+939,IRN,Transient-Party,0,BB,Couple
+940,IRN,Transient-Party,0,BB,Family
+941,IRN,Transient-Party,0,BB,Group (3+ Adults)
+942,IRN,Transient-Party,0,BB,Solo
+943,IRQ,Contract,0,BB,Couple
+944,IRQ,Transient,0,BB,Couple
+945,IRQ,Transient,0,BB,Solo
+946,IRQ,Transient-Party,0,BB,Couple
+947,IRQ,Transient-Party,0,BB,Family
+948,IRQ,Transient-Party,0,BB,Solo
+949,ISL,Transient,0,BB,Couple
+950,ISL,Transient,0,BB,Family
+951,ISL,Transient,0,BB,Solo
+952,ISL,Transient,1,BB,Solo
+953,ISL,Transient-Party,0,BB,Couple
+954,ISL,Transient-Party,0,BB,Group (3+ Adults)
+955,ISL,Transient-Party,0,BB,Solo
+956,ISR,Contract,0,BB,Couple
+957,ISR,Contract,0,BB,Group (3+ Adults)
+958,ISR,Group,1,BB,Solo
+959,ISR,Group,1,SC,Couple
+960,ISR,Transient,0,BB,Couple
+961,ISR,Transient,0,BB,Family
+962,ISR,Transient,0,BB,Group (3+ Adults)
+963,ISR,Transient,0,BB,Solo
+964,ISR,Transient,0,HB,Couple
+965,ISR,Transient,0,HB,Family
+966,ISR,Transient,0,HB,Group (3+ Adults)
+967,ISR,Transient,0,HB,Solo
+968,ISR,Transient,0,SC,Couple
+969,ISR,Transient,0,SC,Group (3+ Adults)
+970,ISR,Transient,0,SC,Solo
+971,ISR,Transient,1,SC,Couple
+972,ISR,Transient-Party,0,BB,Couple
+973,ISR,Transient-Party,0,BB,Family
+974,ISR,Transient-Party,0,BB,Group (3+ Adults)
+975,ISR,Transient-Party,0,BB,Solo
+976,ISR,Transient-Party,0,HB,Couple
+977,ISR,Transient-Party,0,HB,Group (3+ Adults)
+978,ISR,Transient-Party,0,HB,Solo
+979,ISR,Transient-Party,0,SC,Couple
+980,ITA,Contract,0,BB,Couple
+981,ITA,Contract,0,BB,Family
+982,ITA,Contract,0,BB,Solo
+983,ITA,Contract,0,SC,Couple
+984,ITA,Contract,0,SC,Solo
+985,ITA,Group,0,BB,Couple
+986,ITA,Group,0,BB,Family
+987,ITA,Group,0,HB,Couple
+988,ITA,Group,0,HB,Solo
+989,ITA,Group,0,SC,Solo
+990,ITA,Group,0,SC,Unspecified (0 Guests)
+991,ITA,Group,1,BB,Couple
+992,ITA,Group,1,BB,Solo
+993,ITA,Transient,0,BB,Couple
+994,ITA,Transient,0,BB,Family
+995,ITA,Transient,0,BB,Group (3+ Adults)
+996,ITA,Transient,0,BB,Solo
+997,ITA,Transient,0,BB,Unspecified (0 Guests)
+998,ITA,Transient,0,FB,Couple
+999,ITA,Transient,0,HB,Couple
+1000,ITA,Transient,0,HB,Family
+1001,ITA,Transient,0,HB,Group (3+ Adults)
+1002,ITA,Transient,0,HB,Solo
+1003,ITA,Transient,0,SC,Couple
+1004,ITA,Transient,0,SC,Family
+1005,ITA,Transient,0,SC,Group (3+ Adults)
+1006,ITA,Transient,0,SC,Solo
+1007,ITA,Transient,0,Undefined,Couple
+1008,ITA,Transient,1,BB,Couple
+1009,ITA,Transient,1,BB,Family
+1010,ITA,Transient,1,BB,Solo
+1011,ITA,Transient,1,SC,Solo
+1012,ITA,Transient-Party,0,BB,Couple
+1013,ITA,Transient-Party,0,BB,Family
+1014,ITA,Transient-Party,0,BB,Group (3+ Adults)
+1015,ITA,Transient-Party,0,BB,Solo
+1016,ITA,Transient-Party,0,HB,Couple
+1017,ITA,Transient-Party,0,HB,Family
+1018,ITA,Transient-Party,0,HB,Group (3+ Adults)
+1019,ITA,Transient-Party,0,HB,Solo
+1020,ITA,Transient-Party,0,HB,Unspecified (0 Guests)
+1021,ITA,Transient-Party,0,SC,Couple
+1022,ITA,Transient-Party,0,SC,Solo
+1023,ITA,Transient-Party,0,SC,Unspecified (0 Guests)
+1024,ITA,Transient-Party,0,Undefined,Solo
+1025,ITA,Transient-Party,1,BB,Couple
+1026,ITA,Transient-Party,1,BB,Solo
+1027,ITA,Transient-Party,1,HB,Couple
+1028,JAM,Transient,0,BB,Couple
+1029,JAM,Transient,0,BB,Family
+1030,JAM,Transient,0,FB,Solo
+1031,JAM,Transient-Party,0,BB,Family
+1032,JAM,Transient-Party,0,HB,Group (3+ Adults)
+1033,JEY,Transient,0,BB,Couple
+1034,JEY,Transient,0,BB,Family
+1035,JEY,Transient,0,BB,Group (3+ Adults)
+1036,JEY,Transient,0,SC,Couple
+1037,JOR,Transient,0,BB,Couple
+1038,JOR,Transient,0,BB,Family
+1039,JOR,Transient,0,BB,Solo
+1040,JOR,Transient,0,SC,Couple
+1041,JOR,Transient,0,SC,Solo
+1042,JOR,Transient-Party,0,BB,Couple
+1043,JOR,Transient-Party,0,BB,Solo
+1044,JPN,Contract,0,BB,Couple
+1045,JPN,Contract,0,BB,Family
+1046,JPN,Contract,0,BB,Solo
+1047,JPN,Contract,0,SC,Couple
+1048,JPN,Group,0,BB,Family
+1049,JPN,Group,0,BB,Solo
+1050,JPN,Transient,0,BB,Couple
+1051,JPN,Transient,0,BB,Family
+1052,JPN,Transient,0,BB,Group (3+ Adults)
+1053,JPN,Transient,0,BB,Solo
+1054,JPN,Transient,0,HB,Couple
+1055,JPN,Transient,0,SC,Couple
+1056,JPN,Transient,0,SC,Family
+1057,JPN,Transient,0,SC,Solo
+1058,JPN,Transient,1,BB,Couple
+1059,JPN,Transient,1,BB,Solo
+1060,JPN,Transient-Party,0,BB,Couple
+1061,JPN,Transient-Party,0,BB,Group (3+ Adults)
+1062,JPN,Transient-Party,0,BB,Solo
+1063,JPN,Transient-Party,0,SC,Couple
+1064,KAZ,Contract,0,BB,Couple
+1065,KAZ,Transient,0,BB,Couple
+1066,KAZ,Transient,0,BB,Group (3+ Adults)
+1067,KAZ,Transient,0,BB,Solo
+1068,KAZ,Transient,0,HB,Couple
+1069,KAZ,Transient,0,HB,Family
+1070,KAZ,Transient,0,HB,Solo
+1071,KAZ,Transient-Party,0,BB,Solo
+1072,KEN,Transient,0,BB,Family
+1073,KEN,Transient,0,BB,Group (3+ Adults)
+1074,KEN,Transient,0,HB,Group (3+ Adults)
+1075,KEN,Transient,0,SC,Couple
+1076,KEN,Transient,0,SC,Solo
+1077,KEN,Transient-Party,0,BB,Family
+1078,KHM,Transient,0,SC,Couple
+1079,KIR,Transient,0,BB,Solo
+1080,KNA,Transient-Party,0,BB,Solo
+1081,KNA,Transient-Party,0,HB,Couple
+1082,KOR,Contract,0,BB,Couple
+1083,KOR,Contract,0,BB,Group (3+ Adults)
+1084,KOR,Transient,0,BB,Couple
+1085,KOR,Transient,0,BB,Family
+1086,KOR,Transient,0,BB,Group (3+ Adults)
+1087,KOR,Transient,0,BB,Solo
+1088,KOR,Transient,0,SC,Couple
+1089,KOR,Transient,0,SC,Family
+1090,KOR,Transient,0,SC,Solo
+1091,KOR,Transient,1,BB,Couple
+1092,KOR,Transient-Party,0,BB,Couple
+1093,KOR,Transient-Party,0,BB,Family
+1094,KOR,Transient-Party,0,BB,Solo
+1095,KOR,Transient-Party,0,SC,Couple
+1096,KWT,Transient,0,BB,Couple
+1097,KWT,Transient,0,BB,Group (3+ Adults)
+1098,KWT,Transient,0,BB,Solo
+1099,KWT,Transient,0,HB,Couple
+1100,KWT,Transient,0,SC,Couple
+1101,KWT,Transient-Party,0,BB,Couple
+1102,LAO,Transient,0,BB,Couple
+1103,LBN,Contract,0,BB,Couple
+1104,LBN,Transient,0,BB,Couple
+1105,LBN,Transient,0,BB,Family
+1106,LBN,Transient,0,BB,Group (3+ Adults)
+1107,LBN,Transient,0,BB,Solo
+1108,LBN,Transient,0,SC,Couple
+1109,LBN,Transient,0,SC,Solo
+1110,LBN,Transient,1,BB,Couple
+1111,LBN,Transient-Party,0,BB,Couple
+1112,LBN,Transient-Party,0,BB,Solo
+1113,LBN,Transient-Party,0,HB,Couple
+1114,LBY,Transient,0,BB,Family
+1115,LBY,Transient,0,BB,Solo
+1116,LBY,Transient-Party,0,BB,Solo
+1117,LCA,Transient-Party,0,BB,Couple
+1118,LIE,Transient,0,BB,Couple
+1119,LIE,Transient,0,SC,Couple
+1120,LKA,Transient,0,BB,Couple
+1121,LKA,Transient,0,BB,Solo
+1122,LKA,Transient-Party,0,BB,Couple
+1123,LTU,Contract,0,BB,Couple
+1124,LTU,Transient,0,BB,Couple
+1125,LTU,Transient,0,BB,Family
+1126,LTU,Transient,0,BB,Group (3+ Adults)
+1127,LTU,Transient,0,BB,Solo
+1128,LTU,Transient,0,HB,Couple
+1129,LTU,Transient,0,HB,Family
+1130,LTU,Transient,0,SC,Couple
+1131,LTU,Transient,0,SC,Solo
+1132,LTU,Transient-Party,0,BB,Couple
+1133,LTU,Transient-Party,0,BB,Solo
+1134,LTU,Transient-Party,0,HB,Couple
+1135,LUX,Contract,0,BB,Couple
+1136,LUX,Group,1,BB,Couple
+1137,LUX,Transient,0,BB,Couple
+1138,LUX,Transient,0,BB,Family
+1139,LUX,Transient,0,BB,Group (3+ Adults)
+1140,LUX,Transient,0,BB,Solo
+1141,LUX,Transient,0,FB,Family
+1142,LUX,Transient,0,HB,Couple
+1143,LUX,Transient,0,HB,Family
+1144,LUX,Transient,0,HB,Group (3+ Adults)
+1145,LUX,Transient,0,SC,Couple
+1146,LUX,Transient,0,SC,Solo
+1147,LUX,Transient,0,SC,Unspecified (0 Guests)
+1148,LUX,Transient,1,BB,Couple
+1149,LUX,Transient,1,SC,Couple
+1150,LUX,Transient-Party,0,BB,Couple
+1151,LUX,Transient-Party,0,BB,Group (3+ Adults)
+1152,LUX,Transient-Party,0,BB,Solo
+1153,LUX,Transient-Party,0,HB,Couple
+1154,LUX,Transient-Party,0,HB,Solo
+1155,LVA,Contract,0,HB,Couple
+1156,LVA,Contract,0,SC,Family
+1157,LVA,Group,0,HB,Couple
+1158,LVA,Transient,0,BB,Couple
+1159,LVA,Transient,0,BB,Family
+1160,LVA,Transient,0,BB,Group (3+ Adults)
+1161,LVA,Transient,0,BB,Solo
+1162,LVA,Transient,0,HB,Couple
+1163,LVA,Transient,0,HB,Family
+1164,LVA,Transient,0,HB,Group (3+ Adults)
+1165,LVA,Transient,0,HB,Solo
+1166,LVA,Transient,0,SC,Couple
+1167,LVA,Transient,0,SC,Family
+1168,LVA,Transient-Party,0,BB,Couple
+1169,LVA,Transient-Party,0,BB,Solo
+1170,MAC,Transient,0,BB,Couple
+1171,MAC,Transient,0,BB,Solo
+1172,MAC,Transient,0,SC,Couple
+1173,MAC,Transient-Party,0,BB,Solo
+1174,MAR,Contract,0,BB,Couple
+1175,MAR,Contract,0,BB,Family
+1176,MAR,Group,0,BB,Couple
+1177,MAR,Transient,0,BB,Couple
+1178,MAR,Transient,0,BB,Family
+1179,MAR,Transient,0,BB,Group (3+ Adults)
+1180,MAR,Transient,0,BB,Solo
+1181,MAR,Transient,0,FB,Solo
+1182,MAR,Transient,0,HB,Couple
+1183,MAR,Transient,0,HB,Family
+1184,MAR,Transient,0,HB,Group (3+ Adults)
+1185,MAR,Transient,0,SC,Couple
+1186,MAR,Transient,0,SC,Family
+1187,MAR,Transient,0,SC,Solo
+1188,MAR,Transient,1,BB,Family
+1189,MAR,Transient-Party,0,BB,Couple
+1190,MAR,Transient-Party,0,BB,Family
+1191,MAR,Transient-Party,0,BB,Group (3+ Adults)
+1192,MAR,Transient-Party,0,BB,Solo
+1193,MAR,Transient-Party,0,HB,Couple
+1194,MAR,Transient-Party,1,BB,Solo
+1195,MCO,Transient,0,BB,Couple
+1196,MCO,Transient,0,SC,Couple
+1197,MDG,Transient,0,BB,Couple
+1198,MDV,Transient,0,BB,Couple
+1199,MDV,Transient,0,BB,Family
+1200,MDV,Transient,0,BB,Solo
+1201,MDV,Transient,0,HB,Couple
+1202,MDV,Transient,0,SC,Couple
+1203,MDV,Transient-Party,0,BB,Solo
+1204,MEX,Contract,0,BB,Solo
+1205,MEX,Contract,0,SC,Couple
+1206,MEX,Contract,0,SC,Solo
+1207,MEX,Group,0,BB,Couple
+1208,MEX,Transient,0,BB,Couple
+1209,MEX,Transient,0,BB,Family
+1210,MEX,Transient,0,BB,Group (3+ Adults)
+1211,MEX,Transient,0,BB,Solo
+1212,MEX,Transient,0,HB,Couple
+1213,MEX,Transient,0,SC,Couple
+1214,MEX,Transient,0,SC,Solo
+1215,MEX,Transient-Party,0,BB,Couple
+1216,MEX,Transient-Party,0,BB,Solo
+1217,MKD,Transient,0,BB,Family
+1218,MKD,Transient,0,BB,Solo
+1219,MKD,Transient-Party,0,BB,Couple
+1220,MLI,Transient,0,SC,Couple
+1221,MLT,Transient,0,BB,Couple
+1222,MLT,Transient,0,BB,Family
+1223,MLT,Transient,0,BB,Group (3+ Adults)
+1224,MLT,Transient,0,BB,Solo
+1225,MLT,Transient,0,SC,Couple
+1226,MLT,Transient-Party,0,BB,Couple
+1227,MLT,Transient-Party,0,BB,Solo
+1228,MMR,Transient,0,BB,Couple
+1229,MNE,Transient,0,HB,Family
+1230,MNE,Transient-Party,0,BB,Couple
+1231,MNE,Transient-Party,0,BB,Solo
+1232,MOZ,Transient,0,BB,Couple
+1233,MOZ,Transient,0,BB,Family
+1234,MOZ,Transient,0,BB,Group (3+ Adults)
+1235,MOZ,Transient,0,BB,Solo
+1236,MOZ,Transient,0,HB,Couple
+1237,MOZ,Transient,0,SC,Couple
+1238,MOZ,Transient,1,BB,Solo
+1239,MOZ,Transient-Party,0,BB,Couple
+1240,MOZ,Transient-Party,0,BB,Group (3+ Adults)
+1241,MOZ,Transient-Party,0,BB,Solo
+1242,MRT,Transient,0,BB,Couple
+1243,MUS,Transient,0,BB,Couple
+1244,MUS,Transient,0,BB,Family
+1245,MUS,Transient,0,BB,Solo
+1246,MUS,Transient,0,HB,Couple
+1247,MUS,Transient,0,SC,Couple
+1248,MWI,Transient,0,BB,Couple
+1249,MYS,Contract,0,BB,Solo
+1250,MYS,Transient,0,BB,Couple
+1251,MYS,Transient,0,BB,Family
+1252,MYS,Transient,0,BB,Group (3+ Adults)
+1253,MYS,Transient,0,HB,Couple
+1254,MYS,Transient,0,SC,Couple
+1255,MYS,Transient,0,SC,Solo
+1256,MYS,Transient-Party,0,BB,Couple
+1257,MYS,Transient-Party,0,BB,Solo
+1258,MYT,Transient,0,HB,Family
+1259,MYT,Transient,0,SC,Couple
+1260,NAM,Transient,0,BB,Couple
+1261,NCL,Transient,0,BB,Couple
+1262,NGA,Group,1,SC,Couple
+1263,NGA,Transient,0,BB,Couple
+1264,NGA,Transient,0,BB,Family
+1265,NGA,Transient,0,BB,Solo
+1266,NGA,Transient,0,HB,Couple
+1267,NGA,Transient,0,HB,Family
+1268,NGA,Transient,0,HB,Group (3+ Adults)
+1269,NGA,Transient,0,SC,Couple
+1270,NGA,Transient,0,SC,Solo
+1271,NIC,Transient,0,BB,Family
+1272,NLD,Contract,0,BB,Couple
+1273,NLD,Contract,0,BB,Family
+1274,NLD,Contract,0,BB,Group (3+ Adults)
+1275,NLD,Contract,0,BB,Solo
+1276,NLD,Contract,0,HB,Couple
+1277,NLD,Contract,0,HB,Solo
+1278,NLD,Contract,0,SC,Couple
+1279,NLD,Contract,0,SC,Family
+1280,NLD,Contract,0,SC,Solo
+1281,NLD,Group,0,BB,Couple
+1282,NLD,Group,0,HB,Couple
+1283,NLD,Group,1,BB,Couple
+1284,NLD,Transient,0,BB,Couple
+1285,NLD,Transient,0,BB,Family
+1286,NLD,Transient,0,BB,Group (3+ Adults)
+1287,NLD,Transient,0,BB,Solo
+1288,NLD,Transient,0,HB,Couple
+1289,NLD,Transient,0,HB,Family
+1290,NLD,Transient,0,HB,Group (3+ Adults)
+1291,NLD,Transient,0,HB,Solo
+1292,NLD,Transient,0,SC,Couple
+1293,NLD,Transient,0,SC,Family
+1294,NLD,Transient,0,SC,Solo
+1295,NLD,Transient,0,SC,Unspecified (0 Guests)
+1296,NLD,Transient,1,BB,Couple
+1297,NLD,Transient,1,BB,Solo
+1298,NLD,Transient,1,SC,Solo
+1299,NLD,Transient-Party,0,BB,Couple
+1300,NLD,Transient-Party,0,BB,Family
+1301,NLD,Transient-Party,0,BB,Group (3+ Adults)
+1302,NLD,Transient-Party,0,BB,Solo
+1303,NLD,Transient-Party,0,HB,Couple
+1304,NLD,Transient-Party,0,HB,Family
+1305,NLD,Transient-Party,0,HB,Solo
+1306,NLD,Transient-Party,0,SC,Couple
+1307,NLD,Transient-Party,0,SC,Group (3+ Adults)
+1308,NLD,Transient-Party,0,SC,Solo
+1309,NLD,Transient-Party,1,BB,Couple
+1310,NLD,Transient-Party,1,BB,Family
+1311,NLD,Transient-Party,1,BB,Group (3+ Adults)
+1312,NOR,Contract,0,BB,Couple
+1313,NOR,Contract,0,BB,Family
+1314,NOR,Contract,0,BB,Solo
+1315,NOR,Group,0,BB,Solo
+1316,NOR,Transient,0,BB,Couple
+1317,NOR,Transient,0,BB,Family
+1318,NOR,Transient,0,BB,Group (3+ Adults)
+1319,NOR,Transient,0,BB,Solo
+1320,NOR,Transient,0,HB,Couple
+1321,NOR,Transient,0,HB,Family
+1322,NOR,Transient,0,HB,Group (3+ Adults)
+1323,NOR,Transient,0,SC,Couple
+1324,NOR,Transient,0,SC,Family
+1325,NOR,Transient,0,SC,Group (3+ Adults)
+1326,NOR,Transient,0,SC,Solo
+1327,NOR,Transient,1,BB,Couple
+1328,NOR,Transient-Party,0,BB,Couple
+1329,NOR,Transient-Party,0,BB,Group (3+ Adults)
+1330,NOR,Transient-Party,0,BB,Solo
+1331,NOR,Transient-Party,0,HB,Couple
+1332,NOR,Transient-Party,0,HB,Solo
+1333,NOR,Transient-Party,0,SC,Couple
+1334,NOR,Transient-Party,0,SC,Family
+1335,NOR,Transient-Party,0,SC,Group (3+ Adults)
+1336,NPL,Transient,0,BB,Couple
+1337,NZL,Transient,0,BB,Couple
+1338,NZL,Transient,0,BB,Family
+1339,NZL,Transient,0,BB,Group (3+ Adults)
+1340,NZL,Transient,0,BB,Solo
+1341,NZL,Transient,0,HB,Couple
+1342,NZL,Transient,0,HB,Group (3+ Adults)
+1343,NZL,Transient,0,SC,Couple
+1344,NZL,Transient,0,SC,Solo
+1345,NZL,Transient-Party,0,BB,Couple
+1346,NZL,Transient-Party,0,BB,Solo
+1347,NZL,Transient-Party,0,HB,Couple
+1348,OMN,Contract,0,BB,Couple
+1349,OMN,Contract,0,HB,Couple
+1350,OMN,Transient,0,BB,Couple
+1351,OMN,Transient,0,BB,Family
+1352,OMN,Transient,0,BB,Group (3+ Adults)
+1353,OMN,Transient,0,BB,Solo
+1354,OMN,Transient-Party,0,BB,Couple
+1355,OMN,Transient-Party,0,BB,Family
+1356,OMN,Transient-Party,0,BB,Solo
+1357,OMN,Transient-Party,0,HB,Couple
+1358,OMN,Transient-Party,0,SC,Couple
+1359,OMN,Transient-Party,0,SC,Family
+1360,PAK,Transient,0,BB,Couple
+1361,PAK,Transient,0,BB,Group (3+ Adults)
+1362,PAK,Transient,0,BB,Solo
+1363,PAK,Transient,0,HB,Family
+1364,PAK,Transient,0,SC,Couple
+1365,PAK,Transient-Party,0,BB,Couple
+1366,PAK,Transient-Party,0,BB,Solo
+1367,PAK,Transient-Party,0,HB,Couple
+1368,PAN,Transient,0,BB,Couple
+1369,PAN,Transient,0,BB,Group (3+ Adults)
+1370,PAN,Transient,0,BB,Solo
+1371,PAN,Transient,0,SC,Couple
+1372,PAN,Transient-Party,0,BB,Couple
+1373,PER,Transient,0,BB,Couple
+1374,PER,Transient,0,BB,Family
+1375,PER,Transient,0,BB,Group (3+ Adults)
+1376,PER,Transient,0,BB,Solo
+1377,PER,Transient,0,SC,Couple
+1378,PER,Transient,0,SC,Solo
+1379,PER,Transient,1,BB,Solo
+1380,PER,Transient-Party,0,BB,Couple
+1381,PER,Transient-Party,0,BB,Solo
+1382,PER,Transient-Party,0,SC,Couple
+1383,PHL,Transient,0,BB,Couple
+1384,PHL,Transient,0,BB,Family
+1385,PHL,Transient,0,BB,Group (3+ Adults)
+1386,PHL,Transient,0,BB,Solo
+1387,PHL,Transient,0,SC,Couple
+1388,PHL,Transient,0,SC,Group (3+ Adults)
+1389,PHL,Transient,0,SC,Solo
+1390,PHL,Transient-Party,0,BB,Group (3+ Adults)
+1391,PLW,Transient,0,BB,Couple
+1392,POL,Contract,0,BB,Couple
+1393,POL,Contract,0,BB,Solo
+1394,POL,Contract,0,FB,Couple
+1395,POL,Contract,0,HB,Couple
+1396,POL,Contract,0,HB,Family
+1397,POL,Contract,0,HB,Group (3+ Adults)
+1398,POL,Contract,0,HB,Solo
+1399,POL,Contract,0,SC,Couple
+1400,POL,Contract,0,SC,Family
+1401,POL,Group,0,BB,Couple
+1402,POL,Group,1,BB,Couple
+1403,POL,Transient,0,BB,Couple
+1404,POL,Transient,0,BB,Family
+1405,POL,Transient,0,BB,Group (3+ Adults)
+1406,POL,Transient,0,BB,Solo
+1407,POL,Transient,0,FB,Couple
+1408,POL,Transient,0,FB,Solo
+1409,POL,Transient,0,HB,Couple
+1410,POL,Transient,0,HB,Family
+1411,POL,Transient,0,HB,Group (3+ Adults)
+1412,POL,Transient,0,SC,Couple
+1413,POL,Transient,0,SC,Solo
+1414,POL,Transient,1,BB,Couple
+1415,POL,Transient,1,BB,Family
+1416,POL,Transient-Party,0,BB,Couple
+1417,POL,Transient-Party,0,BB,Family
+1418,POL,Transient-Party,0,BB,Solo
+1419,POL,Transient-Party,0,HB,Couple
+1420,POL,Transient-Party,0,HB,Solo
+1421,POL,Transient-Party,0,SC,Couple
+1422,POL,Transient-Party,0,SC,Solo
+1423,POL,Transient-Party,0,SC,Unspecified (0 Guests)
+1424,PRI,Transient,0,BB,Couple
+1425,PRI,Transient,0,BB,Family
+1426,PRI,Transient,0,BB,Solo
+1427,PRI,Transient,0,SC,Solo
+1428,PRI,Transient,1,BB,Couple
+1429,PRI,Transient,1,BB,Solo
+1430,PRT,Contract,0,BB,Couple
+1431,PRT,Contract,0,BB,Family
+1432,PRT,Contract,0,BB,Group (3+ Adults)
+1433,PRT,Contract,0,BB,Solo
+1434,PRT,Contract,0,BB,Unspecified (0 Guests)
+1435,PRT,Contract,0,FB,Couple
+1436,PRT,Contract,0,FB,Family
+1437,PRT,Contract,0,HB,Couple
+1438,PRT,Contract,0,HB,Family
+1439,PRT,Contract,0,HB,Group (3+ Adults)
+1440,PRT,Contract,0,HB,Solo
+1441,PRT,Contract,0,SC,Couple
+1442,PRT,Contract,0,SC,Family
+1443,PRT,Contract,0,SC,Solo
+1444,PRT,Contract,0,Undefined,Couple
+1445,PRT,Contract,1,BB,Couple
+1446,PRT,Contract,1,BB,Solo
+1447,PRT,Contract,1,BB,Unspecified (0 Guests)
+1448,PRT,Contract,1,HB,Couple
+1449,PRT,Contract,1,SC,Couple
+1450,PRT,Contract,1,SC,Solo
+1451,PRT,Group,0,BB,Couple
+1452,PRT,Group,0,BB,Family
+1453,PRT,Group,0,BB,Group (3+ Adults)
+1454,PRT,Group,0,BB,Solo
+1455,PRT,Group,0,HB,Couple
+1456,PRT,Group,0,HB,Group (3+ Adults)
+1457,PRT,Group,0,Undefined,Family
+1458,PRT,Group,1,BB,Couple
+1459,PRT,Group,1,BB,Family
+1460,PRT,Group,1,BB,Group (3+ Adults)
+1461,PRT,Group,1,BB,Solo
+1462,PRT,Group,1,HB,Couple
+1463,PRT,Group,1,HB,Family
+1464,PRT,Group,1,HB,Solo
+1465,PRT,Group,1,SC,Couple
+1466,PRT,Group,1,SC,Solo
+1467,PRT,Group,1,Undefined,Couple
+1468,PRT,Transient,0,BB,Couple
+1469,PRT,Transient,0,BB,Family
+1470,PRT,Transient,0,BB,Group (3+ Adults)
+1471,PRT,Transient,0,BB,Solo
+1472,PRT,Transient,0,BB,Unspecified (0 Guests)
+1473,PRT,Transient,0,FB,Couple
+1474,PRT,Transient,0,FB,Family
+1475,PRT,Transient,0,FB,Group (3+ Adults)
+1476,PRT,Transient,0,FB,Solo
+1477,PRT,Transient,0,HB,Couple
+1478,PRT,Transient,0,HB,Family
+1479,PRT,Transient,0,HB,Group (3+ Adults)
+1480,PRT,Transient,0,HB,Solo
+1481,PRT,Transient,0,SC,Couple
+1482,PRT,Transient,0,SC,Family
+1483,PRT,Transient,0,SC,Group (3+ Adults)
+1484,PRT,Transient,0,SC,Solo
+1485,PRT,Transient,0,SC,Unspecified (0 Guests)
+1486,PRT,Transient,0,Undefined,Couple
+1487,PRT,Transient,0,Undefined,Family
+1488,PRT,Transient,0,Undefined,Group (3+ Adults)
+1489,PRT,Transient,0,Undefined,Solo
+1490,PRT,Transient,1,BB,Couple
+1491,PRT,Transient,1,BB,Family
+1492,PRT,Transient,1,BB,Group (3+ Adults)
+1493,PRT,Transient,1,BB,Solo
+1494,PRT,Transient,1,BB,Unspecified (0 Guests)
+1495,PRT,Transient,1,FB,Couple
+1496,PRT,Transient,1,FB,Group (3+ Adults)
+1497,PRT,Transient,1,HB,Couple
+1498,PRT,Transient,1,HB,Family
+1499,PRT,Transient,1,HB,Group (3+ Adults)
+1500,PRT,Transient,1,HB,Solo
+1501,PRT,Transient,1,HB,Unspecified (0 Guests)
+1502,PRT,Transient,1,SC,Couple
+1503,PRT,Transient,1,SC,Family
+1504,PRT,Transient,1,SC,Solo
+1505,PRT,Transient,1,SC,Unspecified (0 Guests)
+1506,PRT,Transient,1,Undefined,Couple
+1507,PRT,Transient-Party,0,BB,Couple
+1508,PRT,Transient-Party,0,BB,Family
+1509,PRT,Transient-Party,0,BB,Group (3+ Adults)
+1510,PRT,Transient-Party,0,BB,Solo
+1511,PRT,Transient-Party,0,BB,Unspecified (0 Guests)
+1512,PRT,Transient-Party,0,FB,Couple
+1513,PRT,Transient-Party,0,FB,Family
+1514,PRT,Transient-Party,0,FB,Group (3+ Adults)
+1515,PRT,Transient-Party,0,FB,Solo
+1516,PRT,Transient-Party,0,HB,Couple
+1517,PRT,Transient-Party,0,HB,Family
+1518,PRT,Transient-Party,0,HB,Group (3+ Adults)
+1519,PRT,Transient-Party,0,HB,Solo
+1520,PRT,Transient-Party,0,HB,Unspecified (0 Guests)
+1521,PRT,Transient-Party,0,SC,Couple
+1522,PRT,Transient-Party,0,SC,Family
+1523,PRT,Transient-Party,0,SC,Group (3+ Adults)
+1524,PRT,Transient-Party,0,SC,Solo
+1525,PRT,Transient-Party,0,SC,Unspecified (0 Guests)
+1526,PRT,Transient-Party,0,Undefined,Couple
+1527,PRT,Transient-Party,0,Undefined,Family
+1528,PRT,Transient-Party,0,Undefined,Group (3+ Adults)
+1529,PRT,Transient-Party,0,Undefined,Solo
+1530,PRT,Transient-Party,1,BB,Couple
+1531,PRT,Transient-Party,1,BB,Family
+1532,PRT,Transient-Party,1,BB,Group (3+ Adults)
+1533,PRT,Transient-Party,1,BB,Solo
+1534,PRT,Transient-Party,1,FB,Couple
+1535,PRT,Transient-Party,1,HB,Couple
+1536,PRT,Transient-Party,1,HB,Family
+1537,PRT,Transient-Party,1,HB,Solo
+1538,PRT,Transient-Party,1,HB,Unspecified (0 Guests)
+1539,PRT,Transient-Party,1,SC,Solo
+1540,PRT,Transient-Party,1,Undefined,Couple
+1541,PRT,Transient-Party,1,Undefined,Family
+1542,PRT,Transient-Party,1,Undefined,Solo
+1543,PRY,Transient,0,BB,Couple
+1544,PRY,Transient,0,SC,Couple
+1545,PYF,Transient-Party,0,BB,Couple
+1546,QAT,Transient,0,BB,Couple
+1547,QAT,Transient,0,BB,Family
+1548,QAT,Transient,0,BB,Group (3+ Adults)
+1549,QAT,Transient,0,SC,Couple
+1550,QAT,Transient-Party,0,BB,Solo
+1551,ROU,Contract,0,BB,Couple
+1552,ROU,Contract,0,BB,Family
+1553,ROU,Contract,0,BB,Solo
+1554,ROU,Contract,0,HB,Couple
+1555,ROU,Transient,0,BB,Couple
+1556,ROU,Transient,0,BB,Family
+1557,ROU,Transient,0,BB,Group (3+ Adults)
+1558,ROU,Transient,0,BB,Solo
+1559,ROU,Transient,0,FB,Couple
+1560,ROU,Transient,0,HB,Couple
+1561,ROU,Transient,0,HB,Family
+1562,ROU,Transient,0,HB,Group (3+ Adults)
+1563,ROU,Transient,0,HB,Solo
+1564,ROU,Transient,0,SC,Couple
+1565,ROU,Transient,0,SC,Solo
+1566,ROU,Transient,0,Undefined,Couple
+1567,ROU,Transient-Party,0,BB,Couple
+1568,ROU,Transient-Party,0,BB,Family
+1569,ROU,Transient-Party,0,BB,Solo
+1570,ROU,Transient-Party,0,HB,Couple
+1571,ROU,Transient-Party,0,HB,Family
+1572,ROU,Transient-Party,0,HB,Solo
+1573,RUS,Contract,0,BB,Couple
+1574,RUS,Contract,0,BB,Family
+1575,RUS,Contract,0,BB,Solo
+1576,RUS,Contract,0,SC,Couple
+1577,RUS,Group,0,BB,Couple
+1578,RUS,Group,0,SC,Couple
+1579,RUS,Transient,0,BB,Couple
+1580,RUS,Transient,0,BB,Family
+1581,RUS,Transient,0,BB,Group (3+ Adults)
+1582,RUS,Transient,0,BB,Solo
+1583,RUS,Transient,0,HB,Couple
+1584,RUS,Transient,0,HB,Family
+1585,RUS,Transient,0,HB,Group (3+ Adults)
+1586,RUS,Transient,0,HB,Solo
+1587,RUS,Transient,0,SC,Couple
+1588,RUS,Transient,0,SC,Family
+1589,RUS,Transient,0,SC,Group (3+ Adults)
+1590,RUS,Transient,0,SC,Solo
+1591,RUS,Transient,0,SC,Unspecified (0 Guests)
+1592,RUS,Transient,1,BB,Solo
+1593,RUS,Transient-Party,0,BB,Couple
+1594,RUS,Transient-Party,0,BB,Family
+1595,RUS,Transient-Party,0,BB,Group (3+ Adults)
+1596,RUS,Transient-Party,0,BB,Solo
+1597,RUS,Transient-Party,0,HB,Couple
+1598,RUS,Transient-Party,0,HB,Solo
+1599,RUS,Transient-Party,0,SC,Couple
+1600,RUS,Transient-Party,0,SC,Solo
+1601,RUS,Transient-Party,0,SC,Unspecified (0 Guests)
+1602,RWA,Transient,0,BB,Couple
+1603,RWA,Transient,0,BB,Solo
+1604,SAU,Contract,0,BB,Family
+1605,SAU,Transient,0,BB,Couple
+1606,SAU,Transient,0,BB,Family
+1607,SAU,Transient,0,BB,Group (3+ Adults)
+1608,SAU,Transient,0,BB,Solo
+1609,SAU,Transient,0,HB,Couple
+1610,SAU,Transient,0,SC,Couple
+1611,SAU,Transient-Party,0,BB,Solo
+1612,SAU,Transient-Party,0,HB,Couple
+1613,SDN,Transient,0,BB,Couple
+1614,SEN,Transient,0,BB,Couple
+1615,SEN,Transient,0,BB,Family
+1616,SEN,Transient,0,BB,Solo
+1617,SEN,Transient,0,HB,Couple
+1618,SEN,Transient,0,HB,Family
+1619,SEN,Transient,0,SC,Couple
+1620,SEN,Transient-Party,0,BB,Couple
+1621,SGP,Group,0,BB,Solo
+1622,SGP,Transient,0,BB,Couple
+1623,SGP,Transient,0,BB,Family
+1624,SGP,Transient,0,BB,Group (3+ Adults)
+1625,SGP,Transient,0,BB,Solo
+1626,SGP,Transient,0,SC,Couple
+1627,SGP,Transient,0,SC,Solo
+1628,SGP,Transient,0,SC,Unspecified (0 Guests)
+1629,SGP,Transient-Party,0,BB,Couple
+1630,SGP,Transient-Party,0,BB,Group (3+ Adults)
+1631,SGP,Transient-Party,0,BB,Solo
+1632,SLE,Transient,0,SC,Couple
+1633,SLV,Transient,0,BB,Group (3+ Adults)
+1634,SLV,Transient,0,SC,Couple
+1635,SMR,Transient-Party,0,BB,Couple
+1636,SRB,Contract,0,BB,Couple
+1637,SRB,Transient,0,BB,Couple
+1638,SRB,Transient,0,BB,Group (3+ Adults)
+1639,SRB,Transient,0,HB,Couple
+1640,SRB,Transient,0,HB,Family
+1641,SRB,Transient,0,HB,Group (3+ Adults)
+1642,SRB,Transient,0,HB,Solo
+1643,SRB,Transient,0,SC,Couple
+1644,SRB,Transient,0,SC,Solo
+1645,SRB,Transient-Party,0,BB,Couple
+1646,SRB,Transient-Party,0,BB,Family
+1647,SRB,Transient-Party,0,BB,Solo
+1648,STP,Transient,0,BB,Couple
+1649,STP,Transient,0,SC,Couple
+1650,SUR,Transient,0,BB,Couple
+1651,SUR,Transient,0,BB,Family
+1652,SUR,Transient,0,SC,Couple
+1653,SUR,Transient-Party,0,BB,Couple
+1654,SVK,Contract,0,BB,Couple
+1655,SVK,Transient,0,BB,Couple
+1656,SVK,Transient,0,BB,Family
+1657,SVK,Transient,0,BB,Group (3+ Adults)
+1658,SVK,Transient,0,BB,Solo
+1659,SVK,Transient,0,HB,Couple
+1660,SVK,Transient,0,HB,Family
+1661,SVK,Transient,0,HB,Group (3+ Adults)
+1662,SVK,Transient,0,SC,Couple
+1663,SVK,Transient,0,SC,Family
+1664,SVK,Transient,0,SC,Solo
+1665,SVK,Transient-Party,0,BB,Couple
+1666,SVK,Transient-Party,0,BB,Solo
+1667,SVN,Transient,0,BB,Couple
+1668,SVN,Transient,0,BB,Family
+1669,SVN,Transient,0,BB,Group (3+ Adults)
+1670,SVN,Transient,0,BB,Solo
+1671,SVN,Transient,0,FB,Family
+1672,SVN,Transient,0,HB,Family
+1673,SVN,Transient,0,SC,Solo
+1674,SVN,Transient,0,SC,Unspecified (0 Guests)
+1675,SVN,Transient,1,BB,Solo
+1676,SVN,Transient-Party,0,BB,Couple
+1677,SVN,Transient-Party,0,BB,Family
+1678,SVN,Transient-Party,0,BB,Solo
+1679,SVN,Transient-Party,0,HB,Couple
+1680,SWE,Contract,0,BB,Couple
+1681,SWE,Contract,0,BB,Family
+1682,SWE,Contract,0,BB,Solo
+1683,SWE,Contract,0,HB,Couple
+1684,SWE,Contract,0,SC,Couple
+1685,SWE,Group,0,BB,Couple
+1686,SWE,Group,0,BB,Solo
+1687,SWE,Transient,0,BB,Couple
+1688,SWE,Transient,0,BB,Family
+1689,SWE,Transient,0,BB,Group (3+ Adults)
+1690,SWE,Transient,0,BB,Solo
+1691,SWE,Transient,0,BB,Unspecified (0 Guests)
+1692,SWE,Transient,0,HB,Couple
+1693,SWE,Transient,0,HB,Family
+1694,SWE,Transient,0,HB,Group (3+ Adults)
+1695,SWE,Transient,0,HB,Solo
+1696,SWE,Transient,0,SC,Couple
+1697,SWE,Transient,0,SC,Solo
+1698,SWE,Transient,0,SC,Unspecified (0 Guests)
+1699,SWE,Transient,0,Undefined,Family
+1700,SWE,Transient,1,BB,Couple
+1701,SWE,Transient,1,BB,Solo
+1702,SWE,Transient-Party,0,BB,Couple
+1703,SWE,Transient-Party,0,BB,Family
+1704,SWE,Transient-Party,0,BB,Group (3+ Adults)
+1705,SWE,Transient-Party,0,BB,Solo
+1706,SWE,Transient-Party,0,HB,Couple
+1707,SWE,Transient-Party,0,HB,Solo
+1708,SWE,Transient-Party,0,SC,Couple
+1709,SWE,Transient-Party,0,SC,Unspecified (0 Guests)
+1710,SWE,Transient-Party,0,Undefined,Couple
+1711,SWE,Transient-Party,0,Undefined,Family
+1712,SWE,Transient-Party,0,Undefined,Group (3+ Adults)
+1713,SWE,Transient-Party,0,Undefined,Solo
+1714,SYC,Transient,0,BB,Couple
+1715,SYC,Transient,0,HB,Solo
+1716,SYR,Transient,0,SC,Couple
+1717,SYR,Transient-Party,0,BB,Couple
+1718,SYR,Transient-Party,0,BB,Solo
+1719,TGO,Transient,0,HB,Couple
+1720,TGO,Transient,0,SC,Couple
+1721,THA,Transient,0,BB,Couple
+1722,THA,Transient,0,BB,Family
+1723,THA,Transient,0,BB,Group (3+ Adults)
+1724,THA,Transient,0,BB,Solo
+1725,THA,Transient,0,HB,Family
+1726,THA,Transient,0,SC,Couple
+1727,THA,Transient,0,SC,Solo
+1728,THA,Transient-Party,0,BB,Couple
+1729,THA,Transient-Party,0,BB,Solo
+1730,TJK,Transient,0,BB,Couple
+1731,TMP,Transient,0,BB,Couple
+1732,TMP,Transient,0,BB,Family
+1733,TMP,Transient,0,SC,Group (3+ Adults)
+1734,TUN,Transient,0,BB,Couple
+1735,TUN,Transient,0,BB,Family
+1736,TUN,Transient,0,BB,Solo
+1737,TUN,Transient,0,SC,Couple
+1738,TUN,Transient,0,SC,Solo
+1739,TUN,Transient,1,BB,Couple
+1740,TUN,Transient-Party,0,BB,Solo
+1741,TUR,Contract,0,BB,Couple
+1742,TUR,Contract,0,BB,Solo
+1743,TUR,Contract,0,SC,Couple
+1744,TUR,Group,0,BB,Couple
+1745,TUR,Transient,0,BB,Couple
+1746,TUR,Transient,0,BB,Family
+1747,TUR,Transient,0,BB,Group (3+ Adults)
+1748,TUR,Transient,0,BB,Solo
+1749,TUR,Transient,0,HB,Couple
+1750,TUR,Transient,0,SC,Couple
+1751,TUR,Transient,0,SC,Solo
+1752,TUR,Transient-Party,0,BB,Couple
+1753,TUR,Transient-Party,0,BB,Family
+1754,TUR,Transient-Party,0,BB,Group (3+ Adults)
+1755,TUR,Transient-Party,0,BB,Solo
+1756,TUR,Transient-Party,1,BB,Couple
+1757,TUR,Transient-Party,1,BB,Solo
+1758,TWN,Contract,0,SC,Solo
+1759,TWN,Transient,0,BB,Couple
+1760,TWN,Transient,0,BB,Family
+1761,TWN,Transient,0,BB,Group (3+ Adults)
+1762,TWN,Transient,0,BB,Solo
+1763,TWN,Transient,0,HB,Solo
+1764,TWN,Transient,0,SC,Couple
+1765,TWN,Transient-Party,0,BB,Couple
+1766,TWN,Transient-Party,0,BB,Solo
+1767,TZA,Transient,0,BB,Couple
+1768,TZA,Transient,0,BB,Family
+1769,TZA,Transient,0,BB,Solo
+1770,TZA,Transient,0,SC,Couple
+1771,UGA,Transient,0,BB,Couple
+1772,UGA,Transient,0,BB,Solo
+1773,UKR,Contract,0,BB,Couple
+1774,UKR,Contract,0,BB,Family
+1775,UKR,Contract,0,BB,Solo
+1776,UKR,Transient,0,BB,Couple
+1777,UKR,Transient,0,BB,Family
+1778,UKR,Transient,0,BB,Group (3+ Adults)
+1779,UKR,Transient,0,BB,Solo
+1780,UKR,Transient,0,HB,Couple
+1781,UKR,Transient,0,HB,Family
+1782,UKR,Transient,0,HB,Solo
+1783,UKR,Transient,0,SC,Couple
+1784,UKR,Transient-Party,0,BB,Couple
+1785,UKR,Transient-Party,0,BB,Solo
+1786,UMI,Transient,0,BB,Couple
+1787,URY,Transient,0,BB,Couple
+1788,URY,Transient,0,BB,Family
+1789,URY,Transient,0,BB,Group (3+ Adults)
+1790,URY,Transient,0,HB,Couple
+1791,URY,Transient,0,SC,Couple
+1792,URY,Transient-Party,0,BB,Couple
+1793,URY,Transient-Party,0,BB,Solo
+1794,USA,Contract,0,BB,Couple
+1795,USA,Contract,0,BB,Family
+1796,USA,Contract,0,BB,Solo
+1797,USA,Contract,0,HB,Couple
+1798,USA,Contract,0,SC,Couple
+1799,USA,Contract,0,SC,Family
+1800,USA,Contract,0,SC,Solo
+1801,USA,Group,0,BB,Couple
+1802,USA,Group,0,BB,Family
+1803,USA,Group,0,BB,Solo
+1804,USA,Group,0,SC,Solo
+1805,USA,Group,0,SC,Unspecified (0 Guests)
+1806,USA,Group,1,SC,Couple
+1807,USA,Transient,0,BB,Couple
+1808,USA,Transient,0,BB,Family
+1809,USA,Transient,0,BB,Group (3+ Adults)
+1810,USA,Transient,0,BB,Solo
+1811,USA,Transient,0,BB,Unspecified (0 Guests)
+1812,USA,Transient,0,HB,Couple
+1813,USA,Transient,0,HB,Family
+1814,USA,Transient,0,HB,Group (3+ Adults)
+1815,USA,Transient,0,HB,Solo
+1816,USA,Transient,0,SC,Couple
+1817,USA,Transient,0,SC,Family
+1818,USA,Transient,0,SC,Group (3+ Adults)
+1819,USA,Transient,0,SC,Solo
+1820,USA,Transient,0,SC,Unspecified (0 Guests)
+1821,USA,Transient,0,Undefined,Family
+1822,USA,Transient,1,BB,Couple
+1823,USA,Transient,1,BB,Family
+1824,USA,Transient,1,BB,Solo
+1825,USA,Transient,1,HB,Couple
+1826,USA,Transient,1,SC,Group (3+ Adults)
+1827,USA,Transient-Party,0,BB,Couple
+1828,USA,Transient-Party,0,BB,Family
+1829,USA,Transient-Party,0,BB,Group (3+ Adults)
+1830,USA,Transient-Party,0,BB,Solo
+1831,USA,Transient-Party,0,HB,Couple
+1832,USA,Transient-Party,0,HB,Family
+1833,USA,Transient-Party,0,HB,Solo
+1834,USA,Transient-Party,0,SC,Couple
+1835,USA,Transient-Party,0,SC,Solo
+1836,USA,Transient-Party,1,BB,Solo
+1837,UZB,Transient,0,BB,Couple
+1838,UZB,Transient,0,BB,Solo
+1839,UZB,Transient,0,HB,Solo
+1840,UZB,Transient,0,SC,Couple
+1841,Unknown,Group,0,BB,Couple
+1842,Unknown,Group,0,BB,Solo
+1843,Unknown,Group,0,SC,Unspecified (0 Guests)
+1844,Unknown,Transient,0,BB,Couple
+1845,Unknown,Transient,0,BB,Family
+1846,Unknown,Transient,0,BB,Group (3+ Adults)
+1847,Unknown,Transient,0,BB,Solo
+1848,Unknown,Transient,0,HB,Couple
+1849,Unknown,Transient,0,HB,Family
+1850,Unknown,Transient,0,HB,Group (3+ Adults)
+1851,Unknown,Transient,0,HB,Solo
+1852,Unknown,Transient,0,SC,Unspecified (0 Guests)
+1853,Unknown,Transient,0,Undefined,Couple
+1854,Unknown,Transient,0,Undefined,Solo
+1855,Unknown,Transient,1,BB,Couple
+1856,Unknown,Transient,1,BB,Solo
+1857,Unknown,Transient-Party,0,BB,Couple
+1858,Unknown,Transient-Party,0,BB,Group (3+ Adults)
+1859,Unknown,Transient-Party,0,BB,Solo
+1860,Unknown,Transient-Party,0,HB,Couple
+1861,Unknown,Transient-Party,0,HB,Group (3+ Adults)
+1862,Unknown,Transient-Party,0,HB,Solo
+1863,Unknown,Transient-Party,0,SC,Solo
+1864,Unknown,Transient-Party,0,Undefined,Family
+1865,Unknown,Transient-Party,0,Undefined,Solo
+1866,Unknown,Transient-Party,1,BB,Solo
+1867,VEN,Contract,0,BB,Couple
+1868,VEN,Contract,0,BB,Family
+1869,VEN,Transient,0,BB,Couple
+1870,VEN,Transient,0,BB,Family
+1871,VEN,Transient,0,BB,Group (3+ Adults)
+1872,VEN,Transient,0,BB,Solo
+1873,VEN,Transient,0,SC,Couple
+1874,VEN,Transient-Party,0,BB,Couple
+1875,VEN,Transient-Party,0,BB,Solo
+1876,VGB,Transient,0,SC,Couple
+1877,VNM,Transient,0,BB,Couple
+1878,VNM,Transient,0,BB,Group (3+ Adults)
+1879,VNM,Transient,0,BB,Solo
+1880,VNM,Transient,0,SC,Couple
+1881,VNM,Transient-Party,0,HB,Couple
+1882,ZAF,Group,0,BB,Couple
+1883,ZAF,Transient,0,BB,Couple
+1884,ZAF,Transient,0,BB,Family
+1885,ZAF,Transient,0,BB,Group (3+ Adults)
+1886,ZAF,Transient,0,BB,Solo
+1887,ZAF,Transient,0,HB,Family
+1888,ZAF,Transient,0,SC,Couple
+1889,ZAF,Transient,0,SC,Solo
+1890,ZAF,Transient,1,BB,Solo
+1891,ZAF,Transient-Party,0,BB,Couple
+1892,ZAF,Transient-Party,0,BB,Family
+1893,ZAF,Transient-Party,0,BB,Solo
+1894,ZMB,Transient,0,BB,Family
+1895,ZMB,Transient,0,SC,Couple
+1896,ZWE,Transient,0,BB,Couple
+1897,ZWE,Transient,0,HB,Couple

@@ -1,0 +1,4 @@
+status_key,reservation_status,is_canceled,outcome_group
+1,Canceled,1,Pre-Arrival Loss
+2,Check-Out,0,Realized Stay
+3,No-Show,1,Pre-Arrival Loss

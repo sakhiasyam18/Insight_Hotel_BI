@@ -1,0 +1,1255 @@
+market_key,market_segment,distribution_channel,deposit_type,agent,company
+1,Aviation,Corporate,No Deposit,153.0,Unknown
+2,Aviation,Corporate,No Deposit,Unknown,153.0
+3,Aviation,TA/TO,No Deposit,153.0,Unknown
+4,Aviation,TA/TO,No Deposit,Unknown,153.0
+5,Complementary,Corporate,No Deposit,185.0,281.0
+6,Complementary,Corporate,No Deposit,281.0,Unknown
+7,Complementary,Corporate,No Deposit,302.0,Unknown
+8,Complementary,Corporate,No Deposit,341.0,Unknown
+9,Complementary,Corporate,No Deposit,45.0,Unknown
+10,Complementary,Corporate,No Deposit,Unknown,153.0
+11,Complementary,Corporate,No Deposit,Unknown,279.0
+12,Complementary,Corporate,No Deposit,Unknown,281.0
+13,Complementary,Corporate,No Deposit,Unknown,302.0
+14,Complementary,Corporate,No Deposit,Unknown,334.0
+15,Complementary,Corporate,No Deposit,Unknown,367.0
+16,Complementary,Corporate,No Deposit,Unknown,382.0
+17,Complementary,Corporate,No Deposit,Unknown,40.0
+18,Complementary,Corporate,No Deposit,Unknown,411.0
+19,Complementary,Corporate,No Deposit,Unknown,435.0
+20,Complementary,Corporate,No Deposit,Unknown,45.0
+21,Complementary,Corporate,No Deposit,Unknown,46.0
+22,Complementary,Corporate,No Deposit,Unknown,507.0
+23,Complementary,Corporate,No Deposit,Unknown,72.0
+24,Complementary,Corporate,No Deposit,Unknown,Unknown
+25,Complementary,Direct,No Deposit,187.0,Unknown
+26,Complementary,Direct,No Deposit,307.0,Unknown
+27,Complementary,Direct,No Deposit,394.0,Unknown
+28,Complementary,Direct,No Deposit,45.0,45.0
+29,Complementary,Direct,No Deposit,45.0,Unknown
+30,Complementary,Direct,No Deposit,531.0,Unknown
+31,Complementary,Direct,No Deposit,Unknown,178.0
+32,Complementary,Direct,No Deposit,Unknown,277.0
+33,Complementary,Direct,No Deposit,Unknown,302.0
+34,Complementary,Direct,No Deposit,Unknown,367.0
+35,Complementary,Direct,No Deposit,Unknown,382.0
+36,Complementary,Direct,No Deposit,Unknown,45.0
+37,Complementary,Direct,No Deposit,Unknown,46.0
+38,Complementary,Direct,No Deposit,Unknown,84.0
+39,Complementary,Direct,No Deposit,Unknown,Unknown
+40,Complementary,TA/TO,No Deposit,1.0,Unknown
+41,Complementary,TA/TO,No Deposit,12.0,Unknown
+42,Complementary,TA/TO,No Deposit,127.0,Unknown
+43,Complementary,TA/TO,No Deposit,132.0,Unknown
+44,Complementary,TA/TO,No Deposit,134.0,Unknown
+45,Complementary,TA/TO,No Deposit,141.0,Unknown
+46,Complementary,TA/TO,No Deposit,15.0,Unknown
+47,Complementary,TA/TO,No Deposit,152.0,Unknown
+48,Complementary,TA/TO,No Deposit,159.0,Unknown
+49,Complementary,TA/TO,No Deposit,17.0,Unknown
+50,Complementary,TA/TO,No Deposit,182.0,Unknown
+51,Complementary,TA/TO,No Deposit,20.0,Unknown
+52,Complementary,TA/TO,No Deposit,240.0,Unknown
+53,Complementary,TA/TO,No Deposit,253.0,Unknown
+54,Complementary,TA/TO,No Deposit,273.0,Unknown
+55,Complementary,TA/TO,No Deposit,315.0,Unknown
+56,Complementary,TA/TO,No Deposit,38.0,Unknown
+57,Complementary,TA/TO,No Deposit,40.0,Unknown
+58,Complementary,TA/TO,No Deposit,42.0,Unknown
+59,Complementary,TA/TO,No Deposit,5.0,Unknown
+60,Complementary,TA/TO,No Deposit,531.0,Unknown
+61,Complementary,TA/TO,No Deposit,6.0,Unknown
+62,Complementary,TA/TO,No Deposit,69.0,Unknown
+63,Complementary,TA/TO,No Deposit,75.0,Unknown
+64,Complementary,TA/TO,No Deposit,8.0,Unknown
+65,Complementary,TA/TO,No Deposit,83.0,Unknown
+66,Complementary,TA/TO,No Deposit,85.0,Unknown
+67,Complementary,TA/TO,No Deposit,94.0,Unknown
+68,Complementary,TA/TO,No Deposit,96.0,Unknown
+69,Complementary,TA/TO,No Deposit,Unknown,46.0
+70,Complementary,TA/TO,No Deposit,Unknown,Unknown
+71,Corporate,Corporate,No Deposit,106.0,Unknown
+72,Corporate,Corporate,No Deposit,107.0,Unknown
+73,Corporate,Corporate,No Deposit,110.0,Unknown
+74,Corporate,Corporate,No Deposit,122.0,Unknown
+75,Corporate,Corporate,No Deposit,126.0,Unknown
+76,Corporate,Corporate,No Deposit,135.0,Unknown
+77,Corporate,Corporate,No Deposit,139.0,99.0
+78,Corporate,Corporate,No Deposit,144.0,Unknown
+79,Corporate,Corporate,No Deposit,146.0,Unknown
+80,Corporate,Corporate,No Deposit,148.0,Unknown
+81,Corporate,Corporate,No Deposit,150.0,Unknown
+82,Corporate,Corporate,No Deposit,154.0,Unknown
+83,Corporate,Corporate,No Deposit,158.0,Unknown
+84,Corporate,Corporate,No Deposit,159.0,Unknown
+85,Corporate,Corporate,No Deposit,16.0,Unknown
+86,Corporate,Corporate,No Deposit,165.0,Unknown
+87,Corporate,Corporate,No Deposit,167.0,Unknown
+88,Corporate,Corporate,No Deposit,174.0,Unknown
+89,Corporate,Corporate,No Deposit,179.0,Unknown
+90,Corporate,Corporate,No Deposit,180.0,Unknown
+91,Corporate,Corporate,No Deposit,183.0,Unknown
+92,Corporate,Corporate,No Deposit,185.0,281.0
+93,Corporate,Corporate,No Deposit,193.0,Unknown
+94,Corporate,Corporate,No Deposit,195.0,Unknown
+95,Corporate,Corporate,No Deposit,197.0,Unknown
+96,Corporate,Corporate,No Deposit,210.0,Unknown
+97,Corporate,Corporate,No Deposit,213.0,Unknown
+98,Corporate,Corporate,No Deposit,215.0,Unknown
+99,Corporate,Corporate,No Deposit,219.0,Unknown
+100,Corporate,Corporate,No Deposit,227.0,Unknown
+101,Corporate,Corporate,No Deposit,254.0,Unknown
+102,Corporate,Corporate,No Deposit,270.0,Unknown
+103,Corporate,Corporate,No Deposit,278.0,Unknown
+104,Corporate,Corporate,No Deposit,280.0,Unknown
+105,Corporate,Corporate,No Deposit,281.0,Unknown
+106,Corporate,Corporate,No Deposit,282.0,Unknown
+107,Corporate,Corporate,No Deposit,283.0,Unknown
+108,Corporate,Corporate,No Deposit,291.0,Unknown
+109,Corporate,Corporate,No Deposit,303.0,Unknown
+110,Corporate,Corporate,No Deposit,304.0,Unknown
+111,Corporate,Corporate,No Deposit,324.0,324.0
+112,Corporate,Corporate,No Deposit,325.0,Unknown
+113,Corporate,Corporate,No Deposit,326.0,281.0
+114,Corporate,Corporate,No Deposit,328.0,281.0
+115,Corporate,Corporate,No Deposit,331.0,Unknown
+116,Corporate,Corporate,No Deposit,334.0,281.0
+117,Corporate,Corporate,No Deposit,335.0,Unknown
+118,Corporate,Corporate,No Deposit,337.0,Unknown
+119,Corporate,Corporate,No Deposit,341.0,Unknown
+120,Corporate,Corporate,No Deposit,355.0,Unknown
+121,Corporate,Corporate,No Deposit,358.0,Unknown
+122,Corporate,Corporate,No Deposit,360.0,Unknown
+123,Corporate,Corporate,No Deposit,367.0,Unknown
+124,Corporate,Corporate,No Deposit,370.0,Unknown
+125,Corporate,Corporate,No Deposit,38.0,Unknown
+126,Corporate,Corporate,No Deposit,384.0,Unknown
+127,Corporate,Corporate,No Deposit,390.0,Unknown
+128,Corporate,Corporate,No Deposit,397.0,Unknown
+129,Corporate,Corporate,No Deposit,40.0,Unknown
+130,Corporate,Corporate,No Deposit,408.0,Unknown
+131,Corporate,Corporate,No Deposit,444.0,444.0
+132,Corporate,Corporate,No Deposit,451.0,Unknown
+133,Corporate,Corporate,No Deposit,455.0,Unknown
+134,Corporate,Corporate,No Deposit,47.0,Unknown
+135,Corporate,Corporate,No Deposit,481.0,Unknown
+136,Corporate,Corporate,No Deposit,495.0,Unknown
+137,Corporate,Corporate,No Deposit,510.0,Unknown
+138,Corporate,Corporate,No Deposit,531.0,Unknown
+139,Corporate,Corporate,No Deposit,535.0,Unknown
+140,Corporate,Corporate,No Deposit,59.0,Unknown
+141,Corporate,Corporate,No Deposit,69.0,Unknown
+142,Corporate,Corporate,No Deposit,72.0,Unknown
+143,Corporate,Corporate,No Deposit,73.0,Unknown
+144,Corporate,Corporate,No Deposit,78.0,Unknown
+145,Corporate,Corporate,No Deposit,81.0,Unknown
+146,Corporate,Corporate,No Deposit,88.0,Unknown
+147,Corporate,Corporate,No Deposit,9.0,Unknown
+148,Corporate,Corporate,No Deposit,91.0,Unknown
+149,Corporate,Corporate,No Deposit,92.0,Unknown
+150,Corporate,Corporate,No Deposit,93.0,Unknown
+151,Corporate,Corporate,No Deposit,94.0,Unknown
+152,Corporate,Corporate,No Deposit,95.0,Unknown
+153,Corporate,Corporate,No Deposit,Unknown,100.0
+154,Corporate,Corporate,No Deposit,Unknown,101.0
+155,Corporate,Corporate,No Deposit,Unknown,102.0
+156,Corporate,Corporate,No Deposit,Unknown,103.0
+157,Corporate,Corporate,No Deposit,Unknown,105.0
+158,Corporate,Corporate,No Deposit,Unknown,106.0
+159,Corporate,Corporate,No Deposit,Unknown,107.0
+160,Corporate,Corporate,No Deposit,Unknown,108.0
+161,Corporate,Corporate,No Deposit,Unknown,109.0
+162,Corporate,Corporate,No Deposit,Unknown,110.0
+163,Corporate,Corporate,No Deposit,Unknown,112.0
+164,Corporate,Corporate,No Deposit,Unknown,113.0
+165,Corporate,Corporate,No Deposit,Unknown,115.0
+166,Corporate,Corporate,No Deposit,Unknown,116.0
+167,Corporate,Corporate,No Deposit,Unknown,118.0
+168,Corporate,Corporate,No Deposit,Unknown,12.0
+169,Corporate,Corporate,No Deposit,Unknown,120.0
+170,Corporate,Corporate,No Deposit,Unknown,127.0
+171,Corporate,Corporate,No Deposit,Unknown,130.0
+172,Corporate,Corporate,No Deposit,Unknown,135.0
+173,Corporate,Corporate,No Deposit,Unknown,137.0
+174,Corporate,Corporate,No Deposit,Unknown,139.0
+175,Corporate,Corporate,No Deposit,Unknown,14.0
+176,Corporate,Corporate,No Deposit,Unknown,140.0
+177,Corporate,Corporate,No Deposit,Unknown,142.0
+178,Corporate,Corporate,No Deposit,Unknown,143.0
+179,Corporate,Corporate,No Deposit,Unknown,144.0
+180,Corporate,Corporate,No Deposit,Unknown,148.0
+181,Corporate,Corporate,No Deposit,Unknown,149.0
+182,Corporate,Corporate,No Deposit,Unknown,150.0
+183,Corporate,Corporate,No Deposit,Unknown,154.0
+184,Corporate,Corporate,No Deposit,Unknown,158.0
+185,Corporate,Corporate,No Deposit,Unknown,159.0
+186,Corporate,Corporate,No Deposit,Unknown,16.0
+187,Corporate,Corporate,No Deposit,Unknown,160.0
+188,Corporate,Corporate,No Deposit,Unknown,165.0
+189,Corporate,Corporate,No Deposit,Unknown,167.0
+190,Corporate,Corporate,No Deposit,Unknown,169.0
+191,Corporate,Corporate,No Deposit,Unknown,174.0
+192,Corporate,Corporate,No Deposit,Unknown,178.0
+193,Corporate,Corporate,No Deposit,Unknown,179.0
+194,Corporate,Corporate,No Deposit,Unknown,18.0
+195,Corporate,Corporate,No Deposit,Unknown,180.0
+196,Corporate,Corporate,No Deposit,Unknown,183.0
+197,Corporate,Corporate,No Deposit,Unknown,185.0
+198,Corporate,Corporate,No Deposit,Unknown,186.0
+199,Corporate,Corporate,No Deposit,Unknown,192.0
+200,Corporate,Corporate,No Deposit,Unknown,195.0
+201,Corporate,Corporate,No Deposit,Unknown,197.0
+202,Corporate,Corporate,No Deposit,Unknown,20.0
+203,Corporate,Corporate,No Deposit,Unknown,200.0
+204,Corporate,Corporate,No Deposit,Unknown,203.0
+205,Corporate,Corporate,No Deposit,Unknown,204.0
+206,Corporate,Corporate,No Deposit,Unknown,207.0
+207,Corporate,Corporate,No Deposit,Unknown,210.0
+208,Corporate,Corporate,No Deposit,Unknown,212.0
+209,Corporate,Corporate,No Deposit,Unknown,213.0
+210,Corporate,Corporate,No Deposit,Unknown,216.0
+211,Corporate,Corporate,No Deposit,Unknown,217.0
+212,Corporate,Corporate,No Deposit,Unknown,219.0
+213,Corporate,Corporate,No Deposit,Unknown,22.0
+214,Corporate,Corporate,No Deposit,Unknown,221.0
+215,Corporate,Corporate,No Deposit,Unknown,222.0
+216,Corporate,Corporate,No Deposit,Unknown,224.0
+217,Corporate,Corporate,No Deposit,Unknown,225.0
+218,Corporate,Corporate,No Deposit,Unknown,227.0
+219,Corporate,Corporate,No Deposit,Unknown,230.0
+220,Corporate,Corporate,No Deposit,Unknown,233.0
+221,Corporate,Corporate,No Deposit,Unknown,237.0
+222,Corporate,Corporate,No Deposit,Unknown,238.0
+223,Corporate,Corporate,No Deposit,Unknown,243.0
+224,Corporate,Corporate,No Deposit,Unknown,245.0
+225,Corporate,Corporate,No Deposit,Unknown,251.0
+226,Corporate,Corporate,No Deposit,Unknown,253.0
+227,Corporate,Corporate,No Deposit,Unknown,254.0
+228,Corporate,Corporate,No Deposit,Unknown,255.0
+229,Corporate,Corporate,No Deposit,Unknown,257.0
+230,Corporate,Corporate,No Deposit,Unknown,258.0
+231,Corporate,Corporate,No Deposit,Unknown,259.0
+232,Corporate,Corporate,No Deposit,Unknown,260.0
+233,Corporate,Corporate,No Deposit,Unknown,268.0
+234,Corporate,Corporate,No Deposit,Unknown,269.0
+235,Corporate,Corporate,No Deposit,Unknown,270.0
+236,Corporate,Corporate,No Deposit,Unknown,271.0
+237,Corporate,Corporate,No Deposit,Unknown,272.0
+238,Corporate,Corporate,No Deposit,Unknown,274.0
+239,Corporate,Corporate,No Deposit,Unknown,275.0
+240,Corporate,Corporate,No Deposit,Unknown,277.0
+241,Corporate,Corporate,No Deposit,Unknown,278.0
+242,Corporate,Corporate,No Deposit,Unknown,28.0
+243,Corporate,Corporate,No Deposit,Unknown,280.0
+244,Corporate,Corporate,No Deposit,Unknown,281.0
+245,Corporate,Corporate,No Deposit,Unknown,282.0
+246,Corporate,Corporate,No Deposit,Unknown,284.0
+247,Corporate,Corporate,No Deposit,Unknown,286.0
+248,Corporate,Corporate,No Deposit,Unknown,287.0
+249,Corporate,Corporate,No Deposit,Unknown,289.0
+250,Corporate,Corporate,No Deposit,Unknown,290.0
+251,Corporate,Corporate,No Deposit,Unknown,291.0
+252,Corporate,Corporate,No Deposit,Unknown,292.0
+253,Corporate,Corporate,No Deposit,Unknown,293.0
+254,Corporate,Corporate,No Deposit,Unknown,297.0
+255,Corporate,Corporate,No Deposit,Unknown,304.0
+256,Corporate,Corporate,No Deposit,Unknown,307.0
+257,Corporate,Corporate,No Deposit,Unknown,308.0
+258,Corporate,Corporate,No Deposit,Unknown,309.0
+259,Corporate,Corporate,No Deposit,Unknown,31.0
+260,Corporate,Corporate,No Deposit,Unknown,311.0
+261,Corporate,Corporate,No Deposit,Unknown,314.0
+262,Corporate,Corporate,No Deposit,Unknown,316.0
+263,Corporate,Corporate,No Deposit,Unknown,317.0
+264,Corporate,Corporate,No Deposit,Unknown,318.0
+265,Corporate,Corporate,No Deposit,Unknown,319.0
+266,Corporate,Corporate,No Deposit,Unknown,32.0
+267,Corporate,Corporate,No Deposit,Unknown,320.0
+268,Corporate,Corporate,No Deposit,Unknown,321.0
+269,Corporate,Corporate,No Deposit,Unknown,323.0
+270,Corporate,Corporate,No Deposit,Unknown,325.0
+271,Corporate,Corporate,No Deposit,Unknown,329.0
+272,Corporate,Corporate,No Deposit,Unknown,330.0
+273,Corporate,Corporate,No Deposit,Unknown,331.0
+274,Corporate,Corporate,No Deposit,Unknown,332.0
+275,Corporate,Corporate,No Deposit,Unknown,337.0
+276,Corporate,Corporate,No Deposit,Unknown,338.0
+277,Corporate,Corporate,No Deposit,Unknown,34.0
+278,Corporate,Corporate,No Deposit,Unknown,341.0
+279,Corporate,Corporate,No Deposit,Unknown,342.0
+280,Corporate,Corporate,No Deposit,Unknown,347.0
+281,Corporate,Corporate,No Deposit,Unknown,349.0
+282,Corporate,Corporate,No Deposit,Unknown,350.0
+283,Corporate,Corporate,No Deposit,Unknown,351.0
+284,Corporate,Corporate,No Deposit,Unknown,352.0
+285,Corporate,Corporate,No Deposit,Unknown,353.0
+286,Corporate,Corporate,No Deposit,Unknown,355.0
+287,Corporate,Corporate,No Deposit,Unknown,356.0
+288,Corporate,Corporate,No Deposit,Unknown,357.0
+289,Corporate,Corporate,No Deposit,Unknown,358.0
+290,Corporate,Corporate,No Deposit,Unknown,360.0
+291,Corporate,Corporate,No Deposit,Unknown,361.0
+292,Corporate,Corporate,No Deposit,Unknown,362.0
+293,Corporate,Corporate,No Deposit,Unknown,364.0
+294,Corporate,Corporate,No Deposit,Unknown,365.0
+295,Corporate,Corporate,No Deposit,Unknown,366.0
+296,Corporate,Corporate,No Deposit,Unknown,367.0
+297,Corporate,Corporate,No Deposit,Unknown,368.0
+298,Corporate,Corporate,No Deposit,Unknown,369.0
+299,Corporate,Corporate,No Deposit,Unknown,370.0
+300,Corporate,Corporate,No Deposit,Unknown,371.0
+301,Corporate,Corporate,No Deposit,Unknown,372.0
+302,Corporate,Corporate,No Deposit,Unknown,373.0
+303,Corporate,Corporate,No Deposit,Unknown,376.0
+304,Corporate,Corporate,No Deposit,Unknown,377.0
+305,Corporate,Corporate,No Deposit,Unknown,378.0
+306,Corporate,Corporate,No Deposit,Unknown,379.0
+307,Corporate,Corporate,No Deposit,Unknown,38.0
+308,Corporate,Corporate,No Deposit,Unknown,380.0
+309,Corporate,Corporate,No Deposit,Unknown,383.0
+310,Corporate,Corporate,No Deposit,Unknown,384.0
+311,Corporate,Corporate,No Deposit,Unknown,388.0
+312,Corporate,Corporate,No Deposit,Unknown,39.0
+313,Corporate,Corporate,No Deposit,Unknown,390.0
+314,Corporate,Corporate,No Deposit,Unknown,391.0
+315,Corporate,Corporate,No Deposit,Unknown,392.0
+316,Corporate,Corporate,No Deposit,Unknown,394.0
+317,Corporate,Corporate,No Deposit,Unknown,396.0
+318,Corporate,Corporate,No Deposit,Unknown,397.0
+319,Corporate,Corporate,No Deposit,Unknown,398.0
+320,Corporate,Corporate,No Deposit,Unknown,399.0
+321,Corporate,Corporate,No Deposit,Unknown,40.0
+322,Corporate,Corporate,No Deposit,Unknown,400.0
+323,Corporate,Corporate,No Deposit,Unknown,401.0
+324,Corporate,Corporate,No Deposit,Unknown,402.0
+325,Corporate,Corporate,No Deposit,Unknown,403.0
+326,Corporate,Corporate,No Deposit,Unknown,405.0
+327,Corporate,Corporate,No Deposit,Unknown,407.0
+328,Corporate,Corporate,No Deposit,Unknown,408.0
+329,Corporate,Corporate,No Deposit,Unknown,409.0
+330,Corporate,Corporate,No Deposit,Unknown,410.0
+331,Corporate,Corporate,No Deposit,Unknown,411.0
+332,Corporate,Corporate,No Deposit,Unknown,413.0
+333,Corporate,Corporate,No Deposit,Unknown,416.0
+334,Corporate,Corporate,No Deposit,Unknown,418.0
+335,Corporate,Corporate,No Deposit,Unknown,42.0
+336,Corporate,Corporate,No Deposit,Unknown,420.0
+337,Corporate,Corporate,No Deposit,Unknown,421.0
+338,Corporate,Corporate,No Deposit,Unknown,424.0
+339,Corporate,Corporate,No Deposit,Unknown,426.0
+340,Corporate,Corporate,No Deposit,Unknown,428.0
+341,Corporate,Corporate,No Deposit,Unknown,429.0
+342,Corporate,Corporate,No Deposit,Unknown,43.0
+343,Corporate,Corporate,No Deposit,Unknown,433.0
+344,Corporate,Corporate,No Deposit,Unknown,435.0
+345,Corporate,Corporate,No Deposit,Unknown,437.0
+346,Corporate,Corporate,No Deposit,Unknown,439.0
+347,Corporate,Corporate,No Deposit,Unknown,443.0
+348,Corporate,Corporate,No Deposit,Unknown,444.0
+349,Corporate,Corporate,No Deposit,Unknown,445.0
+350,Corporate,Corporate,No Deposit,Unknown,446.0
+351,Corporate,Corporate,No Deposit,Unknown,447.0
+352,Corporate,Corporate,No Deposit,Unknown,448.0
+353,Corporate,Corporate,No Deposit,Unknown,450.0
+354,Corporate,Corporate,No Deposit,Unknown,451.0
+355,Corporate,Corporate,No Deposit,Unknown,452.0
+356,Corporate,Corporate,No Deposit,Unknown,455.0
+357,Corporate,Corporate,No Deposit,Unknown,457.0
+358,Corporate,Corporate,No Deposit,Unknown,458.0
+359,Corporate,Corporate,No Deposit,Unknown,459.0
+360,Corporate,Corporate,No Deposit,Unknown,46.0
+361,Corporate,Corporate,No Deposit,Unknown,460.0
+362,Corporate,Corporate,No Deposit,Unknown,461.0
+363,Corporate,Corporate,No Deposit,Unknown,465.0
+364,Corporate,Corporate,No Deposit,Unknown,466.0
+365,Corporate,Corporate,No Deposit,Unknown,47.0
+366,Corporate,Corporate,No Deposit,Unknown,470.0
+367,Corporate,Corporate,No Deposit,Unknown,477.0
+368,Corporate,Corporate,No Deposit,Unknown,478.0
+369,Corporate,Corporate,No Deposit,Unknown,479.0
+370,Corporate,Corporate,No Deposit,Unknown,481.0
+371,Corporate,Corporate,No Deposit,Unknown,483.0
+372,Corporate,Corporate,No Deposit,Unknown,484.0
+373,Corporate,Corporate,No Deposit,Unknown,485.0
+374,Corporate,Corporate,No Deposit,Unknown,486.0
+375,Corporate,Corporate,No Deposit,Unknown,489.0
+376,Corporate,Corporate,No Deposit,Unknown,490.0
+377,Corporate,Corporate,No Deposit,Unknown,491.0
+378,Corporate,Corporate,No Deposit,Unknown,492.0
+379,Corporate,Corporate,No Deposit,Unknown,494.0
+380,Corporate,Corporate,No Deposit,Unknown,496.0
+381,Corporate,Corporate,No Deposit,Unknown,497.0
+382,Corporate,Corporate,No Deposit,Unknown,498.0
+383,Corporate,Corporate,No Deposit,Unknown,51.0
+384,Corporate,Corporate,No Deposit,Unknown,511.0
+385,Corporate,Corporate,No Deposit,Unknown,512.0
+386,Corporate,Corporate,No Deposit,Unknown,513.0
+387,Corporate,Corporate,No Deposit,Unknown,515.0
+388,Corporate,Corporate,No Deposit,Unknown,518.0
+389,Corporate,Corporate,No Deposit,Unknown,52.0
+390,Corporate,Corporate,No Deposit,Unknown,520.0
+391,Corporate,Corporate,No Deposit,Unknown,521.0
+392,Corporate,Corporate,No Deposit,Unknown,523.0
+393,Corporate,Corporate,No Deposit,Unknown,528.0
+394,Corporate,Corporate,No Deposit,Unknown,53.0
+395,Corporate,Corporate,No Deposit,Unknown,531.0
+396,Corporate,Corporate,No Deposit,Unknown,534.0
+397,Corporate,Corporate,No Deposit,Unknown,54.0
+398,Corporate,Corporate,No Deposit,Unknown,541.0
+399,Corporate,Corporate,No Deposit,Unknown,543.0
+400,Corporate,Corporate,No Deposit,Unknown,59.0
+401,Corporate,Corporate,No Deposit,Unknown,62.0
+402,Corporate,Corporate,No Deposit,Unknown,64.0
+403,Corporate,Corporate,No Deposit,Unknown,65.0
+404,Corporate,Corporate,No Deposit,Unknown,67.0
+405,Corporate,Corporate,No Deposit,Unknown,68.0
+406,Corporate,Corporate,No Deposit,Unknown,72.0
+407,Corporate,Corporate,No Deposit,Unknown,73.0
+408,Corporate,Corporate,No Deposit,Unknown,76.0
+409,Corporate,Corporate,No Deposit,Unknown,77.0
+410,Corporate,Corporate,No Deposit,Unknown,78.0
+411,Corporate,Corporate,No Deposit,Unknown,80.0
+412,Corporate,Corporate,No Deposit,Unknown,81.0
+413,Corporate,Corporate,No Deposit,Unknown,82.0
+414,Corporate,Corporate,No Deposit,Unknown,83.0
+415,Corporate,Corporate,No Deposit,Unknown,86.0
+416,Corporate,Corporate,No Deposit,Unknown,88.0
+417,Corporate,Corporate,No Deposit,Unknown,9.0
+418,Corporate,Corporate,No Deposit,Unknown,91.0
+419,Corporate,Corporate,No Deposit,Unknown,92.0
+420,Corporate,Corporate,No Deposit,Unknown,93.0
+421,Corporate,Corporate,No Deposit,Unknown,94.0
+422,Corporate,Corporate,No Deposit,Unknown,96.0
+423,Corporate,Corporate,No Deposit,Unknown,99.0
+424,Corporate,Corporate,No Deposit,Unknown,Unknown
+425,Corporate,Corporate,Non Refund,328.0,281.0
+426,Corporate,Corporate,Non Refund,78.0,Unknown
+427,Corporate,Corporate,Non Refund,Unknown,122.0
+428,Corporate,Corporate,Non Refund,Unknown,135.0
+429,Corporate,Corporate,Non Refund,Unknown,174.0
+430,Corporate,Corporate,Non Refund,Unknown,197.0
+431,Corporate,Corporate,Non Refund,Unknown,233.0
+432,Corporate,Corporate,Non Refund,Unknown,40.0
+433,Corporate,Corporate,Non Refund,Unknown,48.0
+434,Corporate,Corporate,Non Refund,Unknown,51.0
+435,Corporate,Corporate,Non Refund,Unknown,67.0
+436,Corporate,Corporate,Refundable,107.0,Unknown
+437,Corporate,Corporate,Refundable,Unknown,185.0
+438,Corporate,Corporate,Refundable,Unknown,40.0
+439,Corporate,Direct,No Deposit,154.0,Unknown
+440,Corporate,Direct,No Deposit,195.0,Unknown
+441,Corporate,Direct,No Deposit,34.0,Unknown
+442,Corporate,Direct,No Deposit,71.0,Unknown
+443,Corporate,Direct,No Deposit,Unknown,112.0
+444,Corporate,Direct,No Deposit,Unknown,115.0
+445,Corporate,Direct,No Deposit,Unknown,12.0
+446,Corporate,Direct,No Deposit,Unknown,130.0
+447,Corporate,Direct,No Deposit,Unknown,148.0
+448,Corporate,Direct,No Deposit,Unknown,163.0
+449,Corporate,Direct,No Deposit,Unknown,178.0
+450,Corporate,Direct,No Deposit,Unknown,186.0
+451,Corporate,Direct,No Deposit,Unknown,195.0
+452,Corporate,Direct,No Deposit,Unknown,197.0
+453,Corporate,Direct,No Deposit,Unknown,207.0
+454,Corporate,Direct,No Deposit,Unknown,219.0
+455,Corporate,Direct,No Deposit,Unknown,225.0
+456,Corporate,Direct,No Deposit,Unknown,232.0
+457,Corporate,Direct,No Deposit,Unknown,246.0
+458,Corporate,Direct,No Deposit,Unknown,255.0
+459,Corporate,Direct,No Deposit,Unknown,263.0
+460,Corporate,Direct,No Deposit,Unknown,268.0
+461,Corporate,Direct,No Deposit,Unknown,279.0
+462,Corporate,Direct,No Deposit,Unknown,331.0
+463,Corporate,Direct,No Deposit,Unknown,338.0
+464,Corporate,Direct,No Deposit,Unknown,346.0
+465,Corporate,Direct,No Deposit,Unknown,367.0
+466,Corporate,Direct,No Deposit,Unknown,38.0
+467,Corporate,Direct,No Deposit,Unknown,39.0
+468,Corporate,Direct,No Deposit,Unknown,399.0
+469,Corporate,Direct,No Deposit,Unknown,40.0
+470,Corporate,Direct,No Deposit,Unknown,405.0
+471,Corporate,Direct,No Deposit,Unknown,415.0
+472,Corporate,Direct,No Deposit,Unknown,425.0
+473,Corporate,Direct,No Deposit,Unknown,456.0
+474,Corporate,Direct,No Deposit,Unknown,47.0
+475,Corporate,Direct,No Deposit,Unknown,477.0
+476,Corporate,Direct,No Deposit,Unknown,491.0
+477,Corporate,Direct,No Deposit,Unknown,501.0
+478,Corporate,Direct,No Deposit,Unknown,530.0
+479,Corporate,Direct,No Deposit,Unknown,59.0
+480,Corporate,Direct,No Deposit,Unknown,62.0
+481,Corporate,Direct,No Deposit,Unknown,71.0
+482,Corporate,Direct,No Deposit,Unknown,72.0
+483,Corporate,Direct,No Deposit,Unknown,88.0
+484,Corporate,Direct,No Deposit,Unknown,91.0
+485,Corporate,Direct,No Deposit,Unknown,92.0
+486,Corporate,Direct,No Deposit,Unknown,Unknown
+487,Corporate,Direct,Non Refund,Unknown,Unknown
+488,Corporate,TA/TO,No Deposit,10.0,Unknown
+489,Corporate,TA/TO,No Deposit,216.0,Unknown
+490,Corporate,TA/TO,No Deposit,330.0,Unknown
+491,Corporate,TA/TO,No Deposit,352.0,Unknown
+492,Corporate,TA/TO,No Deposit,Unknown,167.0
+493,Corporate,TA/TO,No Deposit,Unknown,178.0
+494,Corporate,TA/TO,No Deposit,Unknown,193.0
+495,Corporate,TA/TO,No Deposit,Unknown,209.0
+496,Corporate,TA/TO,No Deposit,Unknown,215.0
+497,Corporate,TA/TO,No Deposit,Unknown,218.0
+498,Corporate,TA/TO,No Deposit,Unknown,356.0
+499,Corporate,TA/TO,No Deposit,Unknown,371.0
+500,Corporate,TA/TO,No Deposit,Unknown,39.0
+501,Corporate,TA/TO,No Deposit,Unknown,390.0
+502,Corporate,TA/TO,No Deposit,Unknown,516.0
+503,Corporate,TA/TO,No Deposit,Unknown,525.0
+504,Corporate,TA/TO,No Deposit,Unknown,67.0
+505,Corporate,TA/TO,No Deposit,Unknown,86.0
+506,Corporate,TA/TO,No Deposit,Unknown,Unknown
+507,Corporate,TA/TO,Non Refund,Unknown,202.0
+508,Corporate,TA/TO,Non Refund,Unknown,348.0
+509,Direct,Corporate,No Deposit,250.0,Unknown
+510,Direct,Corporate,No Deposit,47.0,Unknown
+511,Direct,Corporate,No Deposit,72.0,Unknown
+512,Direct,Corporate,No Deposit,Unknown,120.0
+513,Direct,Corporate,No Deposit,Unknown,135.0
+514,Direct,Corporate,No Deposit,Unknown,153.0
+515,Direct,Corporate,No Deposit,Unknown,154.0
+516,Direct,Corporate,No Deposit,Unknown,174.0
+517,Direct,Corporate,No Deposit,Unknown,179.0
+518,Direct,Corporate,No Deposit,Unknown,246.0
+519,Direct,Corporate,No Deposit,Unknown,269.0
+520,Direct,Corporate,No Deposit,Unknown,292.0
+521,Direct,Corporate,No Deposit,Unknown,329.0
+522,Direct,Corporate,No Deposit,Unknown,47.0
+523,Direct,Corporate,No Deposit,Unknown,506.0
+524,Direct,Corporate,No Deposit,Unknown,88.0
+525,Direct,Corporate,No Deposit,Unknown,9.0
+526,Direct,Corporate,No Deposit,Unknown,92.0
+527,Direct,Corporate,No Deposit,Unknown,Unknown
+528,Direct,Direct,No Deposit,10.0,Unknown
+529,Direct,Direct,No Deposit,110.0,Unknown
+530,Direct,Direct,No Deposit,126.0,Unknown
+531,Direct,Direct,No Deposit,127.0,Unknown
+532,Direct,Direct,No Deposit,134.0,Unknown
+533,Direct,Direct,No Deposit,14.0,14.0
+534,Direct,Direct,No Deposit,14.0,229.0
+535,Direct,Direct,No Deposit,14.0,361.0
+536,Direct,Direct,No Deposit,14.0,84.0
+537,Direct,Direct,No Deposit,14.0,Unknown
+538,Direct,Direct,No Deposit,146.0,Unknown
+539,Direct,Direct,No Deposit,171.0,Unknown
+540,Direct,Direct,No Deposit,185.0,281.0
+541,Direct,Direct,No Deposit,2.0,Unknown
+542,Direct,Direct,No Deposit,241.0,Unknown
+543,Direct,Direct,No Deposit,242.0,Unknown
+544,Direct,Direct,No Deposit,250.0,399.0
+545,Direct,Direct,No Deposit,250.0,419.0
+546,Direct,Direct,No Deposit,250.0,439.0
+547,Direct,Direct,No Deposit,250.0,442.0
+548,Direct,Direct,No Deposit,250.0,485.0
+549,Direct,Direct,No Deposit,250.0,499.0
+550,Direct,Direct,No Deposit,250.0,Unknown
+551,Direct,Direct,No Deposit,288.0,Unknown
+552,Direct,Direct,No Deposit,303.0,Unknown
+553,Direct,Direct,No Deposit,314.0,Unknown
+554,Direct,Direct,No Deposit,334.0,281.0
+555,Direct,Direct,No Deposit,405.0,405.0
+556,Direct,Direct,No Deposit,47.0,Unknown
+557,Direct,Direct,No Deposit,5.0,Unknown
+558,Direct,Direct,No Deposit,6.0,Unknown
+559,Direct,Direct,No Deposit,64.0,Unknown
+560,Direct,Direct,No Deposit,9.0,Unknown
+561,Direct,Direct,No Deposit,95.0,Unknown
+562,Direct,Direct,No Deposit,Unknown,10.0
+563,Direct,Direct,No Deposit,Unknown,108.0
+564,Direct,Direct,No Deposit,Unknown,110.0
+565,Direct,Direct,No Deposit,Unknown,113.0
+566,Direct,Direct,No Deposit,Unknown,130.0
+567,Direct,Direct,No Deposit,Unknown,135.0
+568,Direct,Direct,No Deposit,Unknown,14.0
+569,Direct,Direct,No Deposit,Unknown,144.0
+570,Direct,Direct,No Deposit,Unknown,154.0
+571,Direct,Direct,No Deposit,Unknown,16.0
+572,Direct,Direct,No Deposit,Unknown,163.0
+573,Direct,Direct,No Deposit,Unknown,174.0
+574,Direct,Direct,No Deposit,Unknown,178.0
+575,Direct,Direct,No Deposit,Unknown,193.0
+576,Direct,Direct,No Deposit,Unknown,195.0
+577,Direct,Direct,No Deposit,Unknown,203.0
+578,Direct,Direct,No Deposit,Unknown,204.0
+579,Direct,Direct,No Deposit,Unknown,207.0
+580,Direct,Direct,No Deposit,Unknown,218.0
+581,Direct,Direct,No Deposit,Unknown,219.0
+582,Direct,Direct,No Deposit,Unknown,222.0
+583,Direct,Direct,No Deposit,Unknown,223.0
+584,Direct,Direct,No Deposit,Unknown,224.0
+585,Direct,Direct,No Deposit,Unknown,225.0
+586,Direct,Direct,No Deposit,Unknown,232.0
+587,Direct,Direct,No Deposit,Unknown,250.0
+588,Direct,Direct,No Deposit,Unknown,264.0
+589,Direct,Direct,No Deposit,Unknown,288.0
+590,Direct,Direct,No Deposit,Unknown,290.0
+591,Direct,Direct,No Deposit,Unknown,302.0
+592,Direct,Direct,No Deposit,Unknown,305.0
+593,Direct,Direct,No Deposit,Unknown,312.0
+594,Direct,Direct,No Deposit,Unknown,317.0
+595,Direct,Direct,No Deposit,Unknown,329.0
+596,Direct,Direct,No Deposit,Unknown,331.0
+597,Direct,Direct,No Deposit,Unknown,338.0
+598,Direct,Direct,No Deposit,Unknown,34.0
+599,Direct,Direct,No Deposit,Unknown,341.0
+600,Direct,Direct,No Deposit,Unknown,356.0
+601,Direct,Direct,No Deposit,Unknown,364.0
+602,Direct,Direct,No Deposit,Unknown,367.0
+603,Direct,Direct,No Deposit,Unknown,377.0
+604,Direct,Direct,No Deposit,Unknown,390.0
+605,Direct,Direct,No Deposit,Unknown,393.0
+606,Direct,Direct,No Deposit,Unknown,395.0
+607,Direct,Direct,No Deposit,Unknown,405.0
+608,Direct,Direct,No Deposit,Unknown,408.0
+609,Direct,Direct,No Deposit,Unknown,421.0
+610,Direct,Direct,No Deposit,Unknown,423.0
+611,Direct,Direct,No Deposit,Unknown,45.0
+612,Direct,Direct,No Deposit,Unknown,47.0
+613,Direct,Direct,No Deposit,Unknown,482.0
+614,Direct,Direct,No Deposit,Unknown,485.0
+615,Direct,Direct,No Deposit,Unknown,486.0
+616,Direct,Direct,No Deposit,Unknown,492.0
+617,Direct,Direct,No Deposit,Unknown,51.0
+618,Direct,Direct,No Deposit,Unknown,514.0
+619,Direct,Direct,No Deposit,Unknown,530.0
+620,Direct,Direct,No Deposit,Unknown,62.0
+621,Direct,Direct,No Deposit,Unknown,72.0
+622,Direct,Direct,No Deposit,Unknown,88.0
+623,Direct,Direct,No Deposit,Unknown,91.0
+624,Direct,Direct,No Deposit,Unknown,Unknown
+625,Direct,Direct,Non Refund,Unknown,Unknown
+626,Direct,Direct,Refundable,14.0,Unknown
+627,Direct,Direct,Refundable,250.0,Unknown
+628,Direct,Direct,Refundable,Unknown,405.0
+629,Direct,GDS,No Deposit,Unknown,Unknown
+630,Direct,TA/TO,No Deposit,14.0,Unknown
+631,Direct,TA/TO,No Deposit,240.0,Unknown
+632,Direct,TA/TO,No Deposit,247.0,Unknown
+633,Direct,TA/TO,No Deposit,250.0,Unknown
+634,Direct,TA/TO,No Deposit,405.0,405.0
+635,Direct,TA/TO,No Deposit,Unknown,333.0
+636,Direct,TA/TO,No Deposit,Unknown,405.0
+637,Direct,TA/TO,No Deposit,Unknown,539.0
+638,Direct,TA/TO,No Deposit,Unknown,61.0
+639,Direct,TA/TO,No Deposit,Unknown,Unknown
+640,Direct,TA/TO,Refundable,405.0,405.0
+641,Direct,Undefined,No Deposit,14.0,Unknown
+642,Direct,Undefined,No Deposit,Unknown,Unknown
+643,Groups,Corporate,No Deposit,183.0,Unknown
+644,Groups,Corporate,No Deposit,223.0,Unknown
+645,Groups,Corporate,No Deposit,307.0,Unknown
+646,Groups,Corporate,No Deposit,454.0,Unknown
+647,Groups,Corporate,No Deposit,459.0,Unknown
+648,Groups,Corporate,No Deposit,Unknown,169.0
+649,Groups,Corporate,No Deposit,Unknown,174.0
+650,Groups,Corporate,No Deposit,Unknown,223.0
+651,Groups,Corporate,No Deposit,Unknown,233.0
+652,Groups,Corporate,No Deposit,Unknown,307.0
+653,Groups,Corporate,No Deposit,Unknown,343.0
+654,Groups,Corporate,No Deposit,Unknown,396.0
+655,Groups,Corporate,No Deposit,Unknown,405.0
+656,Groups,Corporate,No Deposit,Unknown,409.0
+657,Groups,Corporate,No Deposit,Unknown,454.0
+658,Groups,Corporate,No Deposit,Unknown,504.0
+659,Groups,Corporate,No Deposit,Unknown,507.0
+660,Groups,Corporate,No Deposit,Unknown,86.0
+661,Groups,Corporate,No Deposit,Unknown,Unknown
+662,Groups,Corporate,Non Refund,183.0,Unknown
+663,Groups,Corporate,Non Refund,252.0,Unknown
+664,Groups,Corporate,Non Refund,281.0,Unknown
+665,Groups,Corporate,Non Refund,47.0,Unknown
+666,Groups,Corporate,Non Refund,495.0,Unknown
+667,Groups,Corporate,Non Refund,Unknown,174.0
+668,Groups,Corporate,Non Refund,Unknown,20.0
+669,Groups,Corporate,Non Refund,Unknown,223.0
+670,Groups,Corporate,Non Refund,Unknown,233.0
+671,Groups,Corporate,Non Refund,Unknown,504.0
+672,Groups,Corporate,Non Refund,Unknown,Unknown
+673,Groups,Direct,No Deposit,223.0,223.0
+674,Groups,Direct,No Deposit,273.0,Unknown
+675,Groups,Direct,No Deposit,305.0,Unknown
+676,Groups,Direct,No Deposit,315.0,Unknown
+677,Groups,Direct,No Deposit,38.0,Unknown
+678,Groups,Direct,No Deposit,385.0,Unknown
+679,Groups,Direct,No Deposit,Unknown,223.0
+680,Groups,Direct,No Deposit,Unknown,346.0
+681,Groups,Direct,No Deposit,Unknown,487.0
+682,Groups,Direct,No Deposit,Unknown,Unknown
+683,Groups,Direct,Non Refund,273.0,Unknown
+684,Groups,Direct,Non Refund,305.0,Unknown
+685,Groups,Direct,Non Refund,68.0,Unknown
+686,Groups,Direct,Non Refund,Unknown,223.0
+687,Groups,Direct,Non Refund,Unknown,Unknown
+688,Groups,Direct,Refundable,273.0,Unknown
+689,Groups,Direct,Refundable,Unknown,223.0
+690,Groups,Direct,Refundable,Unknown,Unknown
+691,Groups,TA/TO,No Deposit,1.0,Unknown
+692,Groups,TA/TO,No Deposit,111.0,Unknown
+693,Groups,TA/TO,No Deposit,115.0,Unknown
+694,Groups,TA/TO,No Deposit,12.0,Unknown
+695,Groups,TA/TO,No Deposit,132.0,Unknown
+696,Groups,TA/TO,No Deposit,133.0,Unknown
+697,Groups,TA/TO,No Deposit,134.0,Unknown
+698,Groups,TA/TO,No Deposit,142.0,Unknown
+699,Groups,TA/TO,No Deposit,146.0,Unknown
+700,Groups,TA/TO,No Deposit,147.0,Unknown
+701,Groups,TA/TO,No Deposit,15.0,Unknown
+702,Groups,TA/TO,No Deposit,152.0,Unknown
+703,Groups,TA/TO,No Deposit,154.0,Unknown
+704,Groups,TA/TO,No Deposit,155.0,Unknown
+705,Groups,TA/TO,No Deposit,168.0,Unknown
+706,Groups,TA/TO,No Deposit,171.0,Unknown
+707,Groups,TA/TO,No Deposit,177.0,Unknown
+708,Groups,TA/TO,No Deposit,19.0,Unknown
+709,Groups,TA/TO,No Deposit,2.0,Unknown
+710,Groups,TA/TO,No Deposit,20.0,Unknown
+711,Groups,TA/TO,No Deposit,201.0,Unknown
+712,Groups,TA/TO,No Deposit,205.0,Unknown
+713,Groups,TA/TO,No Deposit,208.0,Unknown
+714,Groups,TA/TO,No Deposit,21.0,Unknown
+715,Groups,TA/TO,No Deposit,229.0,Unknown
+716,Groups,TA/TO,No Deposit,234.0,Unknown
+717,Groups,TA/TO,No Deposit,240.0,Unknown
+718,Groups,TA/TO,No Deposit,245.0,Unknown
+719,Groups,TA/TO,No Deposit,248.0,Unknown
+720,Groups,TA/TO,No Deposit,249.0,Unknown
+721,Groups,TA/TO,No Deposit,251.0,Unknown
+722,Groups,TA/TO,No Deposit,253.0,Unknown
+723,Groups,TA/TO,No Deposit,254.0,Unknown
+724,Groups,TA/TO,No Deposit,273.0,Unknown
+725,Groups,TA/TO,No Deposit,276.0,Unknown
+726,Groups,TA/TO,No Deposit,29.0,Unknown
+727,Groups,TA/TO,No Deposit,296.0,Unknown
+728,Groups,TA/TO,No Deposit,298.0,Unknown
+729,Groups,TA/TO,No Deposit,3.0,Unknown
+730,Groups,TA/TO,No Deposit,30.0,Unknown
+731,Groups,TA/TO,No Deposit,308.0,Unknown
+732,Groups,TA/TO,No Deposit,315.0,Unknown
+733,Groups,TA/TO,No Deposit,32.0,Unknown
+734,Groups,TA/TO,No Deposit,33.0,Unknown
+735,Groups,TA/TO,No Deposit,330.0,Unknown
+736,Groups,TA/TO,No Deposit,332.0,Unknown
+737,Groups,TA/TO,No Deposit,335.0,Unknown
+738,Groups,TA/TO,No Deposit,35.0,Unknown
+739,Groups,TA/TO,No Deposit,350.0,Unknown
+740,Groups,TA/TO,No Deposit,36.0,Unknown
+741,Groups,TA/TO,No Deposit,368.0,Unknown
+742,Groups,TA/TO,No Deposit,37.0,Unknown
+743,Groups,TA/TO,No Deposit,38.0,Unknown
+744,Groups,TA/TO,No Deposit,385.0,Unknown
+745,Groups,TA/TO,No Deposit,39.0,Unknown
+746,Groups,TA/TO,No Deposit,411.0,Unknown
+747,Groups,TA/TO,No Deposit,418.0,Unknown
+748,Groups,TA/TO,No Deposit,434.0,Unknown
+749,Groups,TA/TO,No Deposit,44.0,Unknown
+750,Groups,TA/TO,No Deposit,440.0,Unknown
+751,Groups,TA/TO,No Deposit,493.0,Unknown
+752,Groups,TA/TO,No Deposit,502.0,Unknown
+753,Groups,TA/TO,No Deposit,509.0,Unknown
+754,Groups,TA/TO,No Deposit,527.0,Unknown
+755,Groups,TA/TO,No Deposit,58.0,Unknown
+756,Groups,TA/TO,No Deposit,6.0,Unknown
+757,Groups,TA/TO,No Deposit,66.0,Unknown
+758,Groups,TA/TO,No Deposit,67.0,Unknown
+759,Groups,TA/TO,No Deposit,68.0,Unknown
+760,Groups,TA/TO,No Deposit,74.0,Unknown
+761,Groups,TA/TO,No Deposit,86.0,Unknown
+762,Groups,TA/TO,No Deposit,87.0,Unknown
+763,Groups,TA/TO,No Deposit,91.0,Unknown
+764,Groups,TA/TO,No Deposit,95.0,Unknown
+765,Groups,TA/TO,No Deposit,96.0,Unknown
+766,Groups,TA/TO,No Deposit,98.0,Unknown
+767,Groups,TA/TO,No Deposit,Unknown,223.0
+768,Groups,TA/TO,No Deposit,Unknown,242.0
+769,Groups,TA/TO,No Deposit,Unknown,308.0
+770,Groups,TA/TO,No Deposit,Unknown,35.0
+771,Groups,TA/TO,No Deposit,Unknown,365.0
+772,Groups,TA/TO,No Deposit,Unknown,366.0
+773,Groups,TA/TO,No Deposit,Unknown,396.0
+774,Groups,TA/TO,No Deposit,Unknown,405.0
+775,Groups,TA/TO,No Deposit,Unknown,407.0
+776,Groups,TA/TO,No Deposit,Unknown,418.0
+777,Groups,TA/TO,No Deposit,Unknown,424.0
+778,Groups,TA/TO,No Deposit,Unknown,Unknown
+779,Groups,TA/TO,Non Refund,1.0,Unknown
+780,Groups,TA/TO,Non Refund,11.0,Unknown
+781,Groups,TA/TO,Non Refund,12.0,Unknown
+782,Groups,TA/TO,Non Refund,133.0,Unknown
+783,Groups,TA/TO,Non Refund,134.0,Unknown
+784,Groups,TA/TO,Non Refund,15.0,Unknown
+785,Groups,TA/TO,Non Refund,151.0,Unknown
+786,Groups,TA/TO,Non Refund,154.0,Unknown
+787,Groups,TA/TO,Non Refund,155.0,Unknown
+788,Groups,TA/TO,Non Refund,170.0,Unknown
+789,Groups,TA/TO,Non Refund,171.0,Unknown
+790,Groups,TA/TO,Non Refund,19.0,Unknown
+791,Groups,TA/TO,Non Refund,20.0,Unknown
+792,Groups,TA/TO,Non Refund,229.0,Unknown
+793,Groups,TA/TO,Non Refund,245.0,Unknown
+794,Groups,TA/TO,Non Refund,248.0,Unknown
+795,Groups,TA/TO,Non Refund,253.0,Unknown
+796,Groups,TA/TO,Non Refund,257.0,Unknown
+797,Groups,TA/TO,Non Refund,286.0,Unknown
+798,Groups,TA/TO,Non Refund,29.0,Unknown
+799,Groups,TA/TO,Non Refund,298.0,Unknown
+800,Groups,TA/TO,Non Refund,3.0,Unknown
+801,Groups,TA/TO,Non Refund,30.0,Unknown
+802,Groups,TA/TO,Non Refund,323.0,Unknown
+803,Groups,TA/TO,Non Refund,326.0,Unknown
+804,Groups,TA/TO,Non Refund,33.0,Unknown
+805,Groups,TA/TO,Non Refund,332.0,Unknown
+806,Groups,TA/TO,Non Refund,34.0,Unknown
+807,Groups,TA/TO,Non Refund,35.0,Unknown
+808,Groups,TA/TO,Non Refund,37.0,Unknown
+809,Groups,TA/TO,Non Refund,378.0,Unknown
+810,Groups,TA/TO,Non Refund,38.0,Unknown
+811,Groups,TA/TO,Non Refund,41.0,Unknown
+812,Groups,TA/TO,Non Refund,44.0,Unknown
+813,Groups,TA/TO,Non Refund,492.0,Unknown
+814,Groups,TA/TO,Non Refund,56.0,Unknown
+815,Groups,TA/TO,Non Refund,58.0,Unknown
+816,Groups,TA/TO,Non Refund,6.0,Unknown
+817,Groups,TA/TO,Non Refund,67.0,Unknown
+818,Groups,TA/TO,Non Refund,68.0,Unknown
+819,Groups,TA/TO,Non Refund,71.0,Unknown
+820,Groups,TA/TO,Non Refund,86.0,Unknown
+821,Groups,TA/TO,Non Refund,87.0,Unknown
+822,Groups,TA/TO,Non Refund,96.0,Unknown
+823,Groups,TA/TO,Non Refund,Unknown,348.0
+824,Groups,TA/TO,Non Refund,Unknown,37.0
+825,Groups,TA/TO,Non Refund,Unknown,43.0
+826,Groups,TA/TO,Non Refund,Unknown,Unknown
+827,Groups,TA/TO,Refundable,30.0,Unknown
+828,Groups,TA/TO,Refundable,315.0,Unknown
+829,Groups,TA/TO,Refundable,418.0,Unknown
+830,Groups,TA/TO,Refundable,96.0,Unknown
+831,Groups,TA/TO,Refundable,Unknown,223.0
+832,Groups,TA/TO,Refundable,Unknown,Unknown
+833,Offline TA/TO,Corporate,No Deposit,10.0,Unknown
+834,Offline TA/TO,Corporate,No Deposit,104.0,Unknown
+835,Offline TA/TO,Corporate,No Deposit,146.0,Unknown
+836,Offline TA/TO,Corporate,No Deposit,191.0,Unknown
+837,Offline TA/TO,Corporate,No Deposit,327.0,Unknown
+838,Offline TA/TO,Corporate,No Deposit,336.0,Unknown
+839,Offline TA/TO,Corporate,No Deposit,6.0,Unknown
+840,Offline TA/TO,Corporate,No Deposit,78.0,Unknown
+841,Offline TA/TO,Corporate,No Deposit,8.0,Unknown
+842,Offline TA/TO,Corporate,No Deposit,98.0,Unknown
+843,Offline TA/TO,Corporate,No Deposit,Unknown,78.0
+844,Offline TA/TO,Corporate,Non Refund,191.0,Unknown
+845,Offline TA/TO,Direct,No Deposit,115.0,Unknown
+846,Offline TA/TO,Direct,No Deposit,126.0,Unknown
+847,Offline TA/TO,Direct,No Deposit,191.0,Unknown
+848,Offline TA/TO,Direct,No Deposit,34.0,Unknown
+849,Offline TA/TO,Direct,No Deposit,40.0,Unknown
+850,Offline TA/TO,Direct,No Deposit,42.0,Unknown
+851,Offline TA/TO,Direct,No Deposit,6.0,Unknown
+852,Offline TA/TO,Direct,No Deposit,8.0,Unknown
+853,Offline TA/TO,Direct,No Deposit,85.0,Unknown
+854,Offline TA/TO,Direct,No Deposit,Unknown,Unknown
+855,Offline TA/TO,GDS,No Deposit,195.0,Unknown
+856,Offline TA/TO,TA/TO,No Deposit,1.0,Unknown
+857,Offline TA/TO,TA/TO,No Deposit,10.0,Unknown
+858,Offline TA/TO,TA/TO,No Deposit,103.0,Unknown
+859,Offline TA/TO,TA/TO,No Deposit,104.0,Unknown
+860,Offline TA/TO,TA/TO,No Deposit,105.0,Unknown
+861,Offline TA/TO,TA/TO,No Deposit,11.0,Unknown
+862,Offline TA/TO,TA/TO,No Deposit,111.0,Unknown
+863,Offline TA/TO,TA/TO,No Deposit,112.0,Unknown
+864,Offline TA/TO,TA/TO,No Deposit,114.0,Unknown
+865,Offline TA/TO,TA/TO,No Deposit,115.0,Unknown
+866,Offline TA/TO,TA/TO,No Deposit,117.0,Unknown
+867,Offline TA/TO,TA/TO,No Deposit,118.0,Unknown
+868,Offline TA/TO,TA/TO,No Deposit,119.0,Unknown
+869,Offline TA/TO,TA/TO,No Deposit,12.0,Unknown
+870,Offline TA/TO,TA/TO,No Deposit,121.0,Unknown
+871,Offline TA/TO,TA/TO,No Deposit,126.0,Unknown
+872,Offline TA/TO,TA/TO,No Deposit,127.0,Unknown
+873,Offline TA/TO,TA/TO,No Deposit,128.0,Unknown
+874,Offline TA/TO,TA/TO,No Deposit,129.0,Unknown
+875,Offline TA/TO,TA/TO,No Deposit,13.0,Unknown
+876,Offline TA/TO,TA/TO,No Deposit,132.0,Unknown
+877,Offline TA/TO,TA/TO,No Deposit,134.0,Unknown
+878,Offline TA/TO,TA/TO,No Deposit,138.0,Unknown
+879,Offline TA/TO,TA/TO,No Deposit,139.0,Unknown
+880,Offline TA/TO,TA/TO,No Deposit,141.0,Unknown
+881,Offline TA/TO,TA/TO,No Deposit,142.0,Unknown
+882,Offline TA/TO,TA/TO,No Deposit,143.0,436.0
+883,Offline TA/TO,TA/TO,No Deposit,143.0,Unknown
+884,Offline TA/TO,TA/TO,No Deposit,146.0,184.0
+885,Offline TA/TO,TA/TO,No Deposit,146.0,Unknown
+886,Offline TA/TO,TA/TO,No Deposit,147.0,Unknown
+887,Offline TA/TO,TA/TO,No Deposit,149.0,Unknown
+888,Offline TA/TO,TA/TO,No Deposit,15.0,Unknown
+889,Offline TA/TO,TA/TO,No Deposit,151.0,Unknown
+890,Offline TA/TO,TA/TO,No Deposit,152.0,Unknown
+891,Offline TA/TO,TA/TO,No Deposit,154.0,Unknown
+892,Offline TA/TO,TA/TO,No Deposit,156.0,Unknown
+893,Offline TA/TO,TA/TO,No Deposit,157.0,Unknown
+894,Offline TA/TO,TA/TO,No Deposit,159.0,Unknown
+895,Offline TA/TO,TA/TO,No Deposit,16.0,Unknown
+896,Offline TA/TO,TA/TO,No Deposit,163.0,Unknown
+897,Offline TA/TO,TA/TO,No Deposit,167.0,Unknown
+898,Offline TA/TO,TA/TO,No Deposit,168.0,Unknown
+899,Offline TA/TO,TA/TO,No Deposit,17.0,Unknown
+900,Offline TA/TO,TA/TO,No Deposit,171.0,Unknown
+901,Offline TA/TO,TA/TO,No Deposit,173.0,Unknown
+902,Offline TA/TO,TA/TO,No Deposit,175.0,Unknown
+903,Offline TA/TO,TA/TO,No Deposit,177.0,Unknown
+904,Offline TA/TO,TA/TO,No Deposit,181.0,Unknown
+905,Offline TA/TO,TA/TO,No Deposit,182.0,Unknown
+906,Offline TA/TO,TA/TO,No Deposit,187.0,Unknown
+907,Offline TA/TO,TA/TO,No Deposit,19.0,Unknown
+908,Offline TA/TO,TA/TO,No Deposit,192.0,Unknown
+909,Offline TA/TO,TA/TO,No Deposit,196.0,61.0
+910,Offline TA/TO,TA/TO,No Deposit,196.0,Unknown
+911,Offline TA/TO,TA/TO,No Deposit,2.0,Unknown
+912,Offline TA/TO,TA/TO,No Deposit,20.0,Unknown
+913,Offline TA/TO,TA/TO,No Deposit,201.0,Unknown
+914,Offline TA/TO,TA/TO,No Deposit,205.0,Unknown
+915,Offline TA/TO,TA/TO,No Deposit,208.0,Unknown
+916,Offline TA/TO,TA/TO,No Deposit,21.0,Unknown
+917,Offline TA/TO,TA/TO,No Deposit,211.0,Unknown
+918,Offline TA/TO,TA/TO,No Deposit,214.0,Unknown
+919,Offline TA/TO,TA/TO,No Deposit,22.0,Unknown
+920,Offline TA/TO,TA/TO,No Deposit,220.0,Unknown
+921,Offline TA/TO,TA/TO,No Deposit,229.0,Unknown
+922,Offline TA/TO,TA/TO,No Deposit,23.0,Unknown
+923,Offline TA/TO,TA/TO,No Deposit,232.0,Unknown
+924,Offline TA/TO,TA/TO,No Deposit,234.0,Unknown
+925,Offline TA/TO,TA/TO,No Deposit,24.0,Unknown
+926,Offline TA/TO,TA/TO,No Deposit,240.0,Unknown
+927,Offline TA/TO,TA/TO,No Deposit,241.0,Unknown
+928,Offline TA/TO,TA/TO,No Deposit,242.0,Unknown
+929,Offline TA/TO,TA/TO,No Deposit,243.0,Unknown
+930,Offline TA/TO,TA/TO,No Deposit,244.0,Unknown
+931,Offline TA/TO,TA/TO,No Deposit,248.0,Unknown
+932,Offline TA/TO,TA/TO,No Deposit,25.0,Unknown
+933,Offline TA/TO,TA/TO,No Deposit,250.0,Unknown
+934,Offline TA/TO,TA/TO,No Deposit,251.0,Unknown
+935,Offline TA/TO,TA/TO,No Deposit,252.0,Unknown
+936,Offline TA/TO,TA/TO,No Deposit,253.0,Unknown
+937,Offline TA/TO,TA/TO,No Deposit,256.0,Unknown
+938,Offline TA/TO,TA/TO,No Deposit,258.0,Unknown
+939,Offline TA/TO,TA/TO,No Deposit,26.0,Unknown
+940,Offline TA/TO,TA/TO,No Deposit,261.0,Unknown
+941,Offline TA/TO,TA/TO,No Deposit,262.0,Unknown
+942,Offline TA/TO,TA/TO,No Deposit,265.0,Unknown
+943,Offline TA/TO,TA/TO,No Deposit,267.0,Unknown
+944,Offline TA/TO,TA/TO,No Deposit,269.0,Unknown
+945,Offline TA/TO,TA/TO,No Deposit,27.0,132.0
+946,Offline TA/TO,TA/TO,No Deposit,27.0,Unknown
+947,Offline TA/TO,TA/TO,No Deposit,270.0,Unknown
+948,Offline TA/TO,TA/TO,No Deposit,275.0,Unknown
+949,Offline TA/TO,TA/TO,No Deposit,276.0,Unknown
+950,Offline TA/TO,TA/TO,No Deposit,28.0,Unknown
+951,Offline TA/TO,TA/TO,No Deposit,281.0,Unknown
+952,Offline TA/TO,TA/TO,No Deposit,285.0,Unknown
+953,Offline TA/TO,TA/TO,No Deposit,289.0,Unknown
+954,Offline TA/TO,TA/TO,No Deposit,29.0,Unknown
+955,Offline TA/TO,TA/TO,No Deposit,290.0,148.0
+956,Offline TA/TO,TA/TO,No Deposit,290.0,186.0
+957,Offline TA/TO,TA/TO,No Deposit,290.0,Unknown
+958,Offline TA/TO,TA/TO,No Deposit,294.0,Unknown
+959,Offline TA/TO,TA/TO,No Deposit,295.0,Unknown
+960,Offline TA/TO,TA/TO,No Deposit,298.0,Unknown
+961,Offline TA/TO,TA/TO,No Deposit,299.0,Unknown
+962,Offline TA/TO,TA/TO,No Deposit,3.0,Unknown
+963,Offline TA/TO,TA/TO,No Deposit,300.0,Unknown
+964,Offline TA/TO,TA/TO,No Deposit,301.0,Unknown
+965,Offline TA/TO,TA/TO,No Deposit,306.0,Unknown
+966,Offline TA/TO,TA/TO,No Deposit,31.0,Unknown
+967,Offline TA/TO,TA/TO,No Deposit,310.0,Unknown
+968,Offline TA/TO,TA/TO,No Deposit,313.0,Unknown
+969,Offline TA/TO,TA/TO,No Deposit,314.0,Unknown
+970,Offline TA/TO,TA/TO,No Deposit,315.0,Unknown
+971,Offline TA/TO,TA/TO,No Deposit,321.0,Unknown
+972,Offline TA/TO,TA/TO,No Deposit,327.0,Unknown
+973,Offline TA/TO,TA/TO,No Deposit,330.0,Unknown
+974,Offline TA/TO,TA/TO,No Deposit,332.0,Unknown
+975,Offline TA/TO,TA/TO,No Deposit,333.0,Unknown
+976,Offline TA/TO,TA/TO,No Deposit,336.0,Unknown
+977,Offline TA/TO,TA/TO,No Deposit,339.0,Unknown
+978,Offline TA/TO,TA/TO,No Deposit,34.0,Unknown
+979,Offline TA/TO,TA/TO,No Deposit,344.0,Unknown
+980,Offline TA/TO,TA/TO,No Deposit,346.0,Unknown
+981,Offline TA/TO,TA/TO,No Deposit,348.0,Unknown
+982,Offline TA/TO,TA/TO,No Deposit,355.0,Unknown
+983,Offline TA/TO,TA/TO,No Deposit,359.0,Unknown
+984,Offline TA/TO,TA/TO,No Deposit,36.0,Unknown
+985,Offline TA/TO,TA/TO,No Deposit,360.0,Unknown
+986,Offline TA/TO,TA/TO,No Deposit,363.0,Unknown
+987,Offline TA/TO,TA/TO,No Deposit,364.0,Unknown
+988,Offline TA/TO,TA/TO,No Deposit,37.0,Unknown
+989,Offline TA/TO,TA/TO,No Deposit,371.0,Unknown
+990,Offline TA/TO,TA/TO,No Deposit,375.0,Unknown
+991,Offline TA/TO,TA/TO,No Deposit,378.0,Unknown
+992,Offline TA/TO,TA/TO,No Deposit,387.0,Unknown
+993,Offline TA/TO,TA/TO,No Deposit,388.0,Unknown
+994,Offline TA/TO,TA/TO,No Deposit,39.0,Unknown
+995,Offline TA/TO,TA/TO,No Deposit,390.0,Unknown
+996,Offline TA/TO,TA/TO,No Deposit,391.0,Unknown
+997,Offline TA/TO,TA/TO,No Deposit,393.0,Unknown
+998,Offline TA/TO,TA/TO,No Deposit,394.0,Unknown
+999,Offline TA/TO,TA/TO,No Deposit,4.0,Unknown
+1000,Offline TA/TO,TA/TO,No Deposit,40.0,40.0
+1001,Offline TA/TO,TA/TO,No Deposit,40.0,Unknown
+1002,Offline TA/TO,TA/TO,No Deposit,403.0,Unknown
+1003,Offline TA/TO,TA/TO,No Deposit,404.0,Unknown
+1004,Offline TA/TO,TA/TO,No Deposit,406.0,Unknown
+1005,Offline TA/TO,TA/TO,No Deposit,410.0,Unknown
+1006,Offline TA/TO,TA/TO,No Deposit,414.0,Unknown
+1007,Offline TA/TO,TA/TO,No Deposit,416.0,Unknown
+1008,Offline TA/TO,TA/TO,No Deposit,418.0,Unknown
+1009,Offline TA/TO,TA/TO,No Deposit,42.0,Unknown
+1010,Offline TA/TO,TA/TO,No Deposit,420.0,Unknown
+1011,Offline TA/TO,TA/TO,No Deposit,426.0,Unknown
+1012,Offline TA/TO,TA/TO,No Deposit,427.0,Unknown
+1013,Offline TA/TO,TA/TO,No Deposit,429.0,Unknown
+1014,Offline TA/TO,TA/TO,No Deposit,430.0,Unknown
+1015,Offline TA/TO,TA/TO,No Deposit,431.0,Unknown
+1016,Offline TA/TO,TA/TO,No Deposit,432.0,Unknown
+1017,Offline TA/TO,TA/TO,No Deposit,433.0,Unknown
+1018,Offline TA/TO,TA/TO,No Deposit,434.0,Unknown
+1019,Offline TA/TO,TA/TO,No Deposit,436.0,Unknown
+1020,Offline TA/TO,TA/TO,No Deposit,438.0,Unknown
+1021,Offline TA/TO,TA/TO,No Deposit,44.0,Unknown
+1022,Offline TA/TO,TA/TO,No Deposit,441.0,Unknown
+1023,Offline TA/TO,TA/TO,No Deposit,446.0,Unknown
+1024,Offline TA/TO,TA/TO,No Deposit,449.0,Unknown
+1025,Offline TA/TO,TA/TO,No Deposit,450.0,Unknown
+1026,Offline TA/TO,TA/TO,No Deposit,453.0,Unknown
+1027,Offline TA/TO,TA/TO,No Deposit,455.0,Unknown
+1028,Offline TA/TO,TA/TO,No Deposit,461.0,Unknown
+1029,Offline TA/TO,TA/TO,No Deposit,464.0,Unknown
+1030,Offline TA/TO,TA/TO,No Deposit,467.0,Unknown
+1031,Offline TA/TO,TA/TO,No Deposit,468.0,Unknown
+1032,Offline TA/TO,TA/TO,No Deposit,472.0,Unknown
+1033,Offline TA/TO,TA/TO,No Deposit,474.0,Unknown
+1034,Offline TA/TO,TA/TO,No Deposit,475.0,Unknown
+1035,Offline TA/TO,TA/TO,No Deposit,476.0,Unknown
+1036,Offline TA/TO,TA/TO,No Deposit,479.0,Unknown
+1037,Offline TA/TO,TA/TO,No Deposit,480.0,Unknown
+1038,Offline TA/TO,TA/TO,No Deposit,483.0,Unknown
+1039,Offline TA/TO,TA/TO,No Deposit,484.0,Unknown
+1040,Offline TA/TO,TA/TO,No Deposit,497.0,Unknown
+1041,Offline TA/TO,TA/TO,No Deposit,5.0,250.0
+1042,Offline TA/TO,TA/TO,No Deposit,5.0,Unknown
+1043,Offline TA/TO,TA/TO,No Deposit,50.0,Unknown
+1044,Offline TA/TO,TA/TO,No Deposit,52.0,Unknown
+1045,Offline TA/TO,TA/TO,No Deposit,53.0,Unknown
+1046,Offline TA/TO,TA/TO,No Deposit,531.0,Unknown
+1047,Offline TA/TO,TA/TO,No Deposit,56.0,Unknown
+1048,Offline TA/TO,TA/TO,No Deposit,57.0,Unknown
+1049,Offline TA/TO,TA/TO,No Deposit,58.0,Unknown
+1050,Offline TA/TO,TA/TO,No Deposit,6.0,Unknown
+1051,Offline TA/TO,TA/TO,No Deposit,61.0,Unknown
+1052,Offline TA/TO,TA/TO,No Deposit,63.0,Unknown
+1053,Offline TA/TO,TA/TO,No Deposit,66.0,Unknown
+1054,Offline TA/TO,TA/TO,No Deposit,67.0,Unknown
+1055,Offline TA/TO,TA/TO,No Deposit,69.0,Unknown
+1056,Offline TA/TO,TA/TO,No Deposit,70.0,Unknown
+1057,Offline TA/TO,TA/TO,No Deposit,71.0,Unknown
+1058,Offline TA/TO,TA/TO,No Deposit,75.0,Unknown
+1059,Offline TA/TO,TA/TO,No Deposit,77.0,Unknown
+1060,Offline TA/TO,TA/TO,No Deposit,78.0,Unknown
+1061,Offline TA/TO,TA/TO,No Deposit,79.0,Unknown
+1062,Offline TA/TO,TA/TO,No Deposit,8.0,Unknown
+1063,Offline TA/TO,TA/TO,No Deposit,82.0,Unknown
+1064,Offline TA/TO,TA/TO,No Deposit,83.0,Unknown
+1065,Offline TA/TO,TA/TO,No Deposit,85.0,85.0
+1066,Offline TA/TO,TA/TO,No Deposit,85.0,Unknown
+1067,Offline TA/TO,TA/TO,No Deposit,86.0,Unknown
+1068,Offline TA/TO,TA/TO,No Deposit,87.0,Unknown
+1069,Offline TA/TO,TA/TO,No Deposit,90.0,Unknown
+1070,Offline TA/TO,TA/TO,No Deposit,91.0,Unknown
+1071,Offline TA/TO,TA/TO,No Deposit,94.0,Unknown
+1072,Offline TA/TO,TA/TO,No Deposit,95.0,Unknown
+1073,Offline TA/TO,TA/TO,No Deposit,96.0,Unknown
+1074,Offline TA/TO,TA/TO,No Deposit,98.0,Unknown
+1075,Offline TA/TO,TA/TO,No Deposit,99.0,Unknown
+1076,Offline TA/TO,TA/TO,No Deposit,Unknown,104.0
+1077,Offline TA/TO,TA/TO,No Deposit,Unknown,148.0
+1078,Offline TA/TO,TA/TO,No Deposit,Unknown,168.0
+1079,Offline TA/TO,TA/TO,No Deposit,Unknown,220.0
+1080,Offline TA/TO,TA/TO,No Deposit,Unknown,234.0
+1081,Offline TA/TO,TA/TO,No Deposit,Unknown,251.0
+1082,Offline TA/TO,TA/TO,No Deposit,Unknown,290.0
+1083,Offline TA/TO,TA/TO,No Deposit,Unknown,330.0
+1084,Offline TA/TO,TA/TO,No Deposit,Unknown,360.0
+1085,Offline TA/TO,TA/TO,No Deposit,Unknown,371.0
+1086,Offline TA/TO,TA/TO,No Deposit,Unknown,383.0
+1087,Offline TA/TO,TA/TO,No Deposit,Unknown,384.0
+1088,Offline TA/TO,TA/TO,No Deposit,Unknown,386.0
+1089,Offline TA/TO,TA/TO,No Deposit,Unknown,410.0
+1090,Offline TA/TO,TA/TO,No Deposit,Unknown,418.0
+1091,Offline TA/TO,TA/TO,No Deposit,Unknown,6.0
+1092,Offline TA/TO,TA/TO,No Deposit,Unknown,78.0
+1093,Offline TA/TO,TA/TO,No Deposit,Unknown,85.0
+1094,Offline TA/TO,TA/TO,No Deposit,Unknown,86.0
+1095,Offline TA/TO,TA/TO,No Deposit,Unknown,Unknown
+1096,Offline TA/TO,TA/TO,Non Refund,119.0,Unknown
+1097,Offline TA/TO,TA/TO,Non Refund,12.0,Unknown
+1098,Offline TA/TO,TA/TO,Non Refund,132.0,Unknown
+1099,Offline TA/TO,TA/TO,Non Refund,147.0,Unknown
+1100,Offline TA/TO,TA/TO,Non Refund,154.0,Unknown
+1101,Offline TA/TO,TA/TO,Non Refund,162.0,Unknown
+1102,Offline TA/TO,TA/TO,Non Refund,170.0,Unknown
+1103,Offline TA/TO,TA/TO,Non Refund,171.0,Unknown
+1104,Offline TA/TO,TA/TO,Non Refund,182.0,Unknown
+1105,Offline TA/TO,TA/TO,Non Refund,19.0,Unknown
+1106,Offline TA/TO,TA/TO,Non Refund,192.0,Unknown
+1107,Offline TA/TO,TA/TO,Non Refund,20.0,Unknown
+1108,Offline TA/TO,TA/TO,Non Refund,208.0,Unknown
+1109,Offline TA/TO,TA/TO,Non Refund,21.0,Unknown
+1110,Offline TA/TO,TA/TO,Non Refund,22.0,Unknown
+1111,Offline TA/TO,TA/TO,Non Refund,229.0,Unknown
+1112,Offline TA/TO,TA/TO,Non Refund,235.0,Unknown
+1113,Offline TA/TO,TA/TO,Non Refund,236.0,Unknown
+1114,Offline TA/TO,TA/TO,Non Refund,26.0,Unknown
+1115,Offline TA/TO,TA/TO,Non Refund,28.0,Unknown
+1116,Offline TA/TO,TA/TO,Non Refund,287.0,Unknown
+1117,Offline TA/TO,TA/TO,Non Refund,3.0,Unknown
+1118,Offline TA/TO,TA/TO,Non Refund,31.0,Unknown
+1119,Offline TA/TO,TA/TO,Non Refund,310.0,Unknown
+1120,Offline TA/TO,TA/TO,Non Refund,34.0,Unknown
+1121,Offline TA/TO,TA/TO,Non Refund,375.0,Unknown
+1122,Offline TA/TO,TA/TO,Non Refund,39.0,Unknown
+1123,Offline TA/TO,TA/TO,Non Refund,4.0,Unknown
+1124,Offline TA/TO,TA/TO,Non Refund,42.0,Unknown
+1125,Offline TA/TO,TA/TO,Non Refund,44.0,Unknown
+1126,Offline TA/TO,TA/TO,Non Refund,5.0,Unknown
+1127,Offline TA/TO,TA/TO,Non Refund,50.0,Unknown
+1128,Offline TA/TO,TA/TO,Non Refund,52.0,Unknown
+1129,Offline TA/TO,TA/TO,Non Refund,53.0,Unknown
+1130,Offline TA/TO,TA/TO,Non Refund,55.0,Unknown
+1131,Offline TA/TO,TA/TO,Non Refund,56.0,Unknown
+1132,Offline TA/TO,TA/TO,Non Refund,58.0,Unknown
+1133,Offline TA/TO,TA/TO,Non Refund,6.0,Unknown
+1134,Offline TA/TO,TA/TO,Non Refund,60.0,Unknown
+1135,Offline TA/TO,TA/TO,Non Refund,64.0,Unknown
+1136,Offline TA/TO,TA/TO,Non Refund,82.0,Unknown
+1137,Offline TA/TO,TA/TO,Non Refund,86.0,Unknown
+1138,Offline TA/TO,TA/TO,Non Refund,96.0,Unknown
+1139,Offline TA/TO,TA/TO,Non Refund,98.0,Unknown
+1140,Offline TA/TO,TA/TO,Non Refund,Unknown,385.0
+1141,Offline TA/TO,TA/TO,Non Refund,Unknown,Unknown
+1142,Offline TA/TO,TA/TO,Refundable,22.0,Unknown
+1143,Offline TA/TO,TA/TO,Refundable,40.0,Unknown
+1144,Offline TA/TO,TA/TO,Refundable,63.0,Unknown
+1145,Online TA,Corporate,No Deposit,240.0,Unknown
+1146,Online TA,Corporate,No Deposit,241.0,Unknown
+1147,Online TA,Corporate,No Deposit,468.0,Unknown
+1148,Online TA,Corporate,No Deposit,47.0,Unknown
+1149,Online TA,Corporate,No Deposit,Unknown,120.0
+1150,Online TA,Corporate,No Deposit,Unknown,263.0
+1151,Online TA,Corporate,No Deposit,Unknown,47.0
+1152,Online TA,Corporate,No Deposit,Unknown,Unknown
+1153,Online TA,Corporate,Non Refund,Unknown,47.0
+1154,Online TA,Direct,No Deposit,240.0,268.0
+1155,Online TA,Direct,No Deposit,240.0,Unknown
+1156,Online TA,Direct,No Deposit,241.0,Unknown
+1157,Online TA,Direct,No Deposit,242.0,Unknown
+1158,Online TA,Direct,No Deposit,314.0,Unknown
+1159,Online TA,Direct,No Deposit,5.0,Unknown
+1160,Online TA,Direct,No Deposit,9.0,Unknown
+1161,Online TA,Direct,No Deposit,Unknown,47.0
+1162,Online TA,Direct,No Deposit,Unknown,49.0
+1163,Online TA,Direct,No Deposit,Unknown,Unknown
+1164,Online TA,GDS,No Deposit,10.0,Unknown
+1165,Online TA,GDS,No Deposit,195.0,417.0
+1166,Online TA,GDS,No Deposit,195.0,Unknown
+1167,Online TA,GDS,No Deposit,54.0,Unknown
+1168,Online TA,GDS,No Deposit,Unknown,Unknown
+1169,Online TA,TA/TO,No Deposit,10.0,Unknown
+1170,Online TA,TA/TO,No Deposit,105.0,Unknown
+1171,Online TA,TA/TO,No Deposit,11.0,Unknown
+1172,Online TA,TA/TO,No Deposit,115.0,Unknown
+1173,Online TA,TA/TO,No Deposit,127.0,Unknown
+1174,Online TA,TA/TO,No Deposit,147.0,Unknown
+1175,Online TA,TA/TO,No Deposit,15.0,Unknown
+1176,Online TA,TA/TO,No Deposit,152.0,Unknown
+1177,Online TA,TA/TO,No Deposit,155.0,Unknown
+1178,Online TA,TA/TO,No Deposit,157.0,Unknown
+1179,Online TA,TA/TO,No Deposit,159.0,412.0
+1180,Online TA,TA/TO,No Deposit,159.0,Unknown
+1181,Online TA,TA/TO,No Deposit,175.0,Unknown
+1182,Online TA,TA/TO,No Deposit,177.0,Unknown
+1183,Online TA,TA/TO,No Deposit,184.0,126.0
+1184,Online TA,TA/TO,No Deposit,184.0,146.0
+1185,Online TA,TA/TO,No Deposit,184.0,Unknown
+1186,Online TA,TA/TO,No Deposit,196.0,Unknown
+1187,Online TA,TA/TO,No Deposit,240.0,113.0
+1188,Online TA,TA/TO,No Deposit,240.0,268.0
+1189,Online TA,TA/TO,No Deposit,240.0,331.0
+1190,Online TA,TA/TO,No Deposit,240.0,360.0
+1191,Online TA,TA/TO,No Deposit,240.0,Unknown
+1192,Online TA,TA/TO,No Deposit,241.0,Unknown
+1193,Online TA,TA/TO,No Deposit,242.0,242.0
+1194,Online TA,TA/TO,No Deposit,242.0,Unknown
+1195,Online TA,TA/TO,No Deposit,250.0,Unknown
+1196,Online TA,TA/TO,No Deposit,306.0,Unknown
+1197,Online TA,TA/TO,No Deposit,314.0,29.0
+1198,Online TA,TA/TO,No Deposit,314.0,Unknown
+1199,Online TA,TA/TO,No Deposit,339.0,Unknown
+1200,Online TA,TA/TO,No Deposit,348.0,Unknown
+1201,Online TA,TA/TO,No Deposit,354.0,Unknown
+1202,Online TA,TA/TO,No Deposit,36.0,Unknown
+1203,Online TA,TA/TO,No Deposit,42.0,Unknown
+1204,Online TA,TA/TO,No Deposit,423.0,Unknown
+1205,Online TA,TA/TO,No Deposit,425.0,Unknown
+1206,Online TA,TA/TO,No Deposit,429.0,Unknown
+1207,Online TA,TA/TO,No Deposit,467.0,Unknown
+1208,Online TA,TA/TO,No Deposit,468.0,Unknown
+1209,Online TA,TA/TO,No Deposit,469.0,Unknown
+1210,Online TA,TA/TO,No Deposit,5.0,Unknown
+1211,Online TA,TA/TO,No Deposit,508.0,Unknown
+1212,Online TA,TA/TO,No Deposit,526.0,Unknown
+1213,Online TA,TA/TO,No Deposit,6.0,Unknown
+1214,Online TA,TA/TO,No Deposit,7.0,395.0
+1215,Online TA,TA/TO,No Deposit,7.0,Unknown
+1216,Online TA,TA/TO,No Deposit,79.0,Unknown
+1217,Online TA,TA/TO,No Deposit,8.0,Unknown
+1218,Online TA,TA/TO,No Deposit,83.0,Unknown
+1219,Online TA,TA/TO,No Deposit,85.0,Unknown
+1220,Online TA,TA/TO,No Deposit,86.0,Unknown
+1221,Online TA,TA/TO,No Deposit,89.0,Unknown
+1222,Online TA,TA/TO,No Deposit,9.0,273.0
+1223,Online TA,TA/TO,No Deposit,9.0,301.0
+1224,Online TA,TA/TO,No Deposit,9.0,312.0
+1225,Online TA,TA/TO,No Deposit,9.0,313.0
+1226,Online TA,TA/TO,No Deposit,9.0,333.0
+1227,Online TA,TA/TO,No Deposit,9.0,379.0
+1228,Online TA,TA/TO,No Deposit,9.0,421.0
+1229,Online TA,TA/TO,No Deposit,9.0,478.0
+1230,Online TA,TA/TO,No Deposit,9.0,9.0
+1231,Online TA,TA/TO,No Deposit,9.0,Unknown
+1232,Online TA,TA/TO,No Deposit,Unknown,11.0
+1233,Online TA,TA/TO,No Deposit,Unknown,223.0
+1234,Online TA,TA/TO,No Deposit,Unknown,240.0
+1235,Online TA,TA/TO,No Deposit,Unknown,331.0
+1236,Online TA,TA/TO,No Deposit,Unknown,333.0
+1237,Online TA,TA/TO,No Deposit,Unknown,388.0
+1238,Online TA,TA/TO,No Deposit,Unknown,422.0
+1239,Online TA,TA/TO,No Deposit,Unknown,8.0
+1240,Online TA,TA/TO,No Deposit,Unknown,9.0
+1241,Online TA,TA/TO,No Deposit,Unknown,Unknown
+1242,Online TA,TA/TO,Non Refund,10.0,Unknown
+1243,Online TA,TA/TO,Non Refund,240.0,Unknown
+1244,Online TA,TA/TO,Non Refund,83.0,Unknown
+1245,Online TA,TA/TO,Non Refund,9.0,Unknown
+1246,Online TA,TA/TO,Non Refund,Unknown,Unknown
+1247,Online TA,TA/TO,Refundable,10.0,Unknown
+1248,Online TA,TA/TO,Refundable,147.0,Unknown
+1249,Online TA,TA/TO,Refundable,240.0,Unknown
+1250,Online TA,TA/TO,Refundable,242.0,Unknown
+1251,Online TA,TA/TO,Refundable,8.0,Unknown
+1252,Online TA,TA/TO,Refundable,9.0,Unknown
+1253,Online TA,Undefined,No Deposit,9.0,Unknown
+1254,Undefined,Undefined,No Deposit,Unknown,Unknown

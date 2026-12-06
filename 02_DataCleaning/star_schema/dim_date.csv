@@ -1,0 +1,794 @@
+date_key,full_date,year,quarter,month_num,month_name,week_number,day_of_month,day_of_week,season_tier
+20150701,2015-07-01,2015,Q3,7,July,27,1,Wednesday,Peak Season (Jul-Aug)
+20150702,2015-07-02,2015,Q3,7,July,27,2,Thursday,Peak Season (Jul-Aug)
+20150703,2015-07-03,2015,Q3,7,July,27,3,Friday,Peak Season (Jul-Aug)
+20150704,2015-07-04,2015,Q3,7,July,27,4,Saturday,Peak Season (Jul-Aug)
+20150705,2015-07-05,2015,Q3,7,July,28,5,Sunday,Peak Season (Jul-Aug)
+20150706,2015-07-06,2015,Q3,7,July,28,6,Monday,Peak Season (Jul-Aug)
+20150707,2015-07-07,2015,Q3,7,July,28,7,Tuesday,Peak Season (Jul-Aug)
+20150708,2015-07-08,2015,Q3,7,July,28,8,Wednesday,Peak Season (Jul-Aug)
+20150709,2015-07-09,2015,Q3,7,July,28,9,Thursday,Peak Season (Jul-Aug)
+20150710,2015-07-10,2015,Q3,7,July,28,10,Friday,Peak Season (Jul-Aug)
+20150711,2015-07-11,2015,Q3,7,July,28,11,Saturday,Peak Season (Jul-Aug)
+20150712,2015-07-12,2015,Q3,7,July,29,12,Sunday,Peak Season (Jul-Aug)
+20150713,2015-07-13,2015,Q3,7,July,29,13,Monday,Peak Season (Jul-Aug)
+20150714,2015-07-14,2015,Q3,7,July,29,14,Tuesday,Peak Season (Jul-Aug)
+20150715,2015-07-15,2015,Q3,7,July,29,15,Wednesday,Peak Season (Jul-Aug)
+20150716,2015-07-16,2015,Q3,7,July,29,16,Thursday,Peak Season (Jul-Aug)
+20150717,2015-07-17,2015,Q3,7,July,29,17,Friday,Peak Season (Jul-Aug)
+20150718,2015-07-18,2015,Q3,7,July,29,18,Saturday,Peak Season (Jul-Aug)
+20150719,2015-07-19,2015,Q3,7,July,30,19,Sunday,Peak Season (Jul-Aug)
+20150720,2015-07-20,2015,Q3,7,July,30,20,Monday,Peak Season (Jul-Aug)
+20150721,2015-07-21,2015,Q3,7,July,30,21,Tuesday,Peak Season (Jul-Aug)
+20150722,2015-07-22,2015,Q3,7,July,30,22,Wednesday,Peak Season (Jul-Aug)
+20150723,2015-07-23,2015,Q3,7,July,30,23,Thursday,Peak Season (Jul-Aug)
+20150724,2015-07-24,2015,Q3,7,July,30,24,Friday,Peak Season (Jul-Aug)
+20150725,2015-07-25,2015,Q3,7,July,30,25,Saturday,Peak Season (Jul-Aug)
+20150726,2015-07-26,2015,Q3,7,July,31,26,Sunday,Peak Season (Jul-Aug)
+20150727,2015-07-27,2015,Q3,7,July,31,27,Monday,Peak Season (Jul-Aug)
+20150728,2015-07-28,2015,Q3,7,July,31,28,Tuesday,Peak Season (Jul-Aug)
+20150729,2015-07-29,2015,Q3,7,July,31,29,Wednesday,Peak Season (Jul-Aug)
+20150730,2015-07-30,2015,Q3,7,July,31,30,Thursday,Peak Season (Jul-Aug)
+20150731,2015-07-31,2015,Q3,7,July,31,31,Friday,Peak Season (Jul-Aug)
+20150801,2015-08-01,2015,Q3,8,August,31,1,Saturday,Peak Season (Jul-Aug)
+20150802,2015-08-02,2015,Q3,8,August,32,2,Sunday,Peak Season (Jul-Aug)
+20150803,2015-08-03,2015,Q3,8,August,32,3,Monday,Peak Season (Jul-Aug)
+20150804,2015-08-04,2015,Q3,8,August,32,4,Tuesday,Peak Season (Jul-Aug)
+20150805,2015-08-05,2015,Q3,8,August,32,5,Wednesday,Peak Season (Jul-Aug)
+20150806,2015-08-06,2015,Q3,8,August,32,6,Thursday,Peak Season (Jul-Aug)
+20150807,2015-08-07,2015,Q3,8,August,32,7,Friday,Peak Season (Jul-Aug)
+20150808,2015-08-08,2015,Q3,8,August,32,8,Saturday,Peak Season (Jul-Aug)
+20150809,2015-08-09,2015,Q3,8,August,33,9,Sunday,Peak Season (Jul-Aug)
+20150810,2015-08-10,2015,Q3,8,August,33,10,Monday,Peak Season (Jul-Aug)
+20150811,2015-08-11,2015,Q3,8,August,33,11,Tuesday,Peak Season (Jul-Aug)
+20150812,2015-08-12,2015,Q3,8,August,33,12,Wednesday,Peak Season (Jul-Aug)
+20150813,2015-08-13,2015,Q3,8,August,33,13,Thursday,Peak Season (Jul-Aug)
+20150814,2015-08-14,2015,Q3,8,August,33,14,Friday,Peak Season (Jul-Aug)
+20150815,2015-08-15,2015,Q3,8,August,33,15,Saturday,Peak Season (Jul-Aug)
+20150816,2015-08-16,2015,Q3,8,August,34,16,Sunday,Peak Season (Jul-Aug)
+20150817,2015-08-17,2015,Q3,8,August,34,17,Monday,Peak Season (Jul-Aug)
+20150818,2015-08-18,2015,Q3,8,August,34,18,Tuesday,Peak Season (Jul-Aug)
+20150819,2015-08-19,2015,Q3,8,August,34,19,Wednesday,Peak Season (Jul-Aug)
+20150820,2015-08-20,2015,Q3,8,August,34,20,Thursday,Peak Season (Jul-Aug)
+20150821,2015-08-21,2015,Q3,8,August,34,21,Friday,Peak Season (Jul-Aug)
+20150822,2015-08-22,2015,Q3,8,August,34,22,Saturday,Peak Season (Jul-Aug)
+20150823,2015-08-23,2015,Q3,8,August,35,23,Sunday,Peak Season (Jul-Aug)
+20150824,2015-08-24,2015,Q3,8,August,35,24,Monday,Peak Season (Jul-Aug)
+20150825,2015-08-25,2015,Q3,8,August,35,25,Tuesday,Peak Season (Jul-Aug)
+20150826,2015-08-26,2015,Q3,8,August,35,26,Wednesday,Peak Season (Jul-Aug)
+20150827,2015-08-27,2015,Q3,8,August,35,27,Thursday,Peak Season (Jul-Aug)
+20150828,2015-08-28,2015,Q3,8,August,35,28,Friday,Peak Season (Jul-Aug)
+20150829,2015-08-29,2015,Q3,8,August,35,29,Saturday,Peak Season (Jul-Aug)
+20150830,2015-08-30,2015,Q3,8,August,36,30,Sunday,Peak Season (Jul-Aug)
+20150831,2015-08-31,2015,Q3,8,August,36,31,Monday,Peak Season (Jul-Aug)
+20150901,2015-09-01,2015,Q3,9,September,36,1,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150902,2015-09-02,2015,Q3,9,September,36,2,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150903,2015-09-03,2015,Q3,9,September,36,3,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150904,2015-09-04,2015,Q3,9,September,36,4,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150905,2015-09-05,2015,Q3,9,September,36,5,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150906,2015-09-06,2015,Q3,9,September,37,6,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150907,2015-09-07,2015,Q3,9,September,37,7,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150908,2015-09-08,2015,Q3,9,September,37,8,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150909,2015-09-09,2015,Q3,9,September,37,9,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150910,2015-09-10,2015,Q3,9,September,37,10,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150911,2015-09-11,2015,Q3,9,September,37,11,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150912,2015-09-12,2015,Q3,9,September,37,12,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150913,2015-09-13,2015,Q3,9,September,38,13,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150914,2015-09-14,2015,Q3,9,September,38,14,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150915,2015-09-15,2015,Q3,9,September,38,15,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150916,2015-09-16,2015,Q3,9,September,38,16,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150917,2015-09-17,2015,Q3,9,September,38,17,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150918,2015-09-18,2015,Q3,9,September,38,18,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150919,2015-09-19,2015,Q3,9,September,38,19,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150920,2015-09-20,2015,Q3,9,September,39,20,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150921,2015-09-21,2015,Q3,9,September,39,21,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150922,2015-09-22,2015,Q3,9,September,39,22,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150923,2015-09-23,2015,Q3,9,September,39,23,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150924,2015-09-24,2015,Q3,9,September,39,24,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150925,2015-09-25,2015,Q3,9,September,39,25,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150926,2015-09-26,2015,Q3,9,September,39,26,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150927,2015-09-27,2015,Q3,9,September,40,27,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150928,2015-09-28,2015,Q3,9,September,40,28,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150929,2015-09-29,2015,Q3,9,September,40,29,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20150930,2015-09-30,2015,Q3,9,September,40,30,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151001,2015-10-01,2015,Q4,10,October,40,1,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151002,2015-10-02,2015,Q4,10,October,40,2,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151003,2015-10-03,2015,Q4,10,October,40,3,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151004,2015-10-04,2015,Q4,10,October,41,4,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151005,2015-10-05,2015,Q4,10,October,41,5,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151006,2015-10-06,2015,Q4,10,October,41,6,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151007,2015-10-07,2015,Q4,10,October,41,7,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151008,2015-10-08,2015,Q4,10,October,41,8,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151009,2015-10-09,2015,Q4,10,October,41,9,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151010,2015-10-10,2015,Q4,10,October,41,10,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151011,2015-10-11,2015,Q4,10,October,42,11,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151012,2015-10-12,2015,Q4,10,October,42,12,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151013,2015-10-13,2015,Q4,10,October,42,13,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151014,2015-10-14,2015,Q4,10,October,42,14,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151015,2015-10-15,2015,Q4,10,October,42,15,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151016,2015-10-16,2015,Q4,10,October,42,16,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151017,2015-10-17,2015,Q4,10,October,42,17,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151018,2015-10-18,2015,Q4,10,October,43,18,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151019,2015-10-19,2015,Q4,10,October,43,19,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151020,2015-10-20,2015,Q4,10,October,43,20,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151021,2015-10-21,2015,Q4,10,October,43,21,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151022,2015-10-22,2015,Q4,10,October,43,22,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151023,2015-10-23,2015,Q4,10,October,43,23,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151024,2015-10-24,2015,Q4,10,October,43,24,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151025,2015-10-25,2015,Q4,10,October,44,25,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151026,2015-10-26,2015,Q4,10,October,44,26,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151027,2015-10-27,2015,Q4,10,October,44,27,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151028,2015-10-28,2015,Q4,10,October,44,28,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151029,2015-10-29,2015,Q4,10,October,44,29,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151030,2015-10-30,2015,Q4,10,October,44,30,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151031,2015-10-31,2015,Q4,10,October,44,31,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20151101,2015-11-01,2015,Q4,11,November,45,1,Sunday,Off-Peak Season (Nov-Mar)
+20151102,2015-11-02,2015,Q4,11,November,45,2,Monday,Off-Peak Season (Nov-Mar)
+20151103,2015-11-03,2015,Q4,11,November,45,3,Tuesday,Off-Peak Season (Nov-Mar)
+20151104,2015-11-04,2015,Q4,11,November,45,4,Wednesday,Off-Peak Season (Nov-Mar)
+20151105,2015-11-05,2015,Q4,11,November,45,5,Thursday,Off-Peak Season (Nov-Mar)
+20151106,2015-11-06,2015,Q4,11,November,45,6,Friday,Off-Peak Season (Nov-Mar)
+20151107,2015-11-07,2015,Q4,11,November,45,7,Saturday,Off-Peak Season (Nov-Mar)
+20151108,2015-11-08,2015,Q4,11,November,46,8,Sunday,Off-Peak Season (Nov-Mar)
+20151109,2015-11-09,2015,Q4,11,November,46,9,Monday,Off-Peak Season (Nov-Mar)
+20151110,2015-11-10,2015,Q4,11,November,46,10,Tuesday,Off-Peak Season (Nov-Mar)
+20151111,2015-11-11,2015,Q4,11,November,46,11,Wednesday,Off-Peak Season (Nov-Mar)
+20151112,2015-11-12,2015,Q4,11,November,46,12,Thursday,Off-Peak Season (Nov-Mar)
+20151113,2015-11-13,2015,Q4,11,November,46,13,Friday,Off-Peak Season (Nov-Mar)
+20151114,2015-11-14,2015,Q4,11,November,46,14,Saturday,Off-Peak Season (Nov-Mar)
+20151115,2015-11-15,2015,Q4,11,November,47,15,Sunday,Off-Peak Season (Nov-Mar)
+20151116,2015-11-16,2015,Q4,11,November,47,16,Monday,Off-Peak Season (Nov-Mar)
+20151117,2015-11-17,2015,Q4,11,November,47,17,Tuesday,Off-Peak Season (Nov-Mar)
+20151118,2015-11-18,2015,Q4,11,November,47,18,Wednesday,Off-Peak Season (Nov-Mar)
+20151119,2015-11-19,2015,Q4,11,November,47,19,Thursday,Off-Peak Season (Nov-Mar)
+20151120,2015-11-20,2015,Q4,11,November,47,20,Friday,Off-Peak Season (Nov-Mar)
+20151121,2015-11-21,2015,Q4,11,November,47,21,Saturday,Off-Peak Season (Nov-Mar)
+20151122,2015-11-22,2015,Q4,11,November,48,22,Sunday,Off-Peak Season (Nov-Mar)
+20151123,2015-11-23,2015,Q4,11,November,48,23,Monday,Off-Peak Season (Nov-Mar)
+20151124,2015-11-24,2015,Q4,11,November,48,24,Tuesday,Off-Peak Season (Nov-Mar)
+20151125,2015-11-25,2015,Q4,11,November,48,25,Wednesday,Off-Peak Season (Nov-Mar)
+20151126,2015-11-26,2015,Q4,11,November,48,26,Thursday,Off-Peak Season (Nov-Mar)
+20151127,2015-11-27,2015,Q4,11,November,48,27,Friday,Off-Peak Season (Nov-Mar)
+20151128,2015-11-28,2015,Q4,11,November,48,28,Saturday,Off-Peak Season (Nov-Mar)
+20151129,2015-11-29,2015,Q4,11,November,49,29,Sunday,Off-Peak Season (Nov-Mar)
+20151130,2015-11-30,2015,Q4,11,November,49,30,Monday,Off-Peak Season (Nov-Mar)
+20151201,2015-12-01,2015,Q4,12,December,49,1,Tuesday,Off-Peak Season (Nov-Mar)
+20151202,2015-12-02,2015,Q4,12,December,49,2,Wednesday,Off-Peak Season (Nov-Mar)
+20151203,2015-12-03,2015,Q4,12,December,49,3,Thursday,Off-Peak Season (Nov-Mar)
+20151204,2015-12-04,2015,Q4,12,December,49,4,Friday,Off-Peak Season (Nov-Mar)
+20151205,2015-12-05,2015,Q4,12,December,49,5,Saturday,Off-Peak Season (Nov-Mar)
+20151206,2015-12-06,2015,Q4,12,December,50,6,Sunday,Off-Peak Season (Nov-Mar)
+20151207,2015-12-07,2015,Q4,12,December,50,7,Monday,Off-Peak Season (Nov-Mar)
+20151208,2015-12-08,2015,Q4,12,December,50,8,Tuesday,Off-Peak Season (Nov-Mar)
+20151209,2015-12-09,2015,Q4,12,December,50,9,Wednesday,Off-Peak Season (Nov-Mar)
+20151210,2015-12-10,2015,Q4,12,December,50,10,Thursday,Off-Peak Season (Nov-Mar)
+20151211,2015-12-11,2015,Q4,12,December,50,11,Friday,Off-Peak Season (Nov-Mar)
+20151212,2015-12-12,2015,Q4,12,December,50,12,Saturday,Off-Peak Season (Nov-Mar)
+20151213,2015-12-13,2015,Q4,12,December,51,13,Sunday,Off-Peak Season (Nov-Mar)
+20151214,2015-12-14,2015,Q4,12,December,51,14,Monday,Off-Peak Season (Nov-Mar)
+20151215,2015-12-15,2015,Q4,12,December,51,15,Tuesday,Off-Peak Season (Nov-Mar)
+20151216,2015-12-16,2015,Q4,12,December,51,16,Wednesday,Off-Peak Season (Nov-Mar)
+20151217,2015-12-17,2015,Q4,12,December,51,17,Thursday,Off-Peak Season (Nov-Mar)
+20151218,2015-12-18,2015,Q4,12,December,51,18,Friday,Off-Peak Season (Nov-Mar)
+20151219,2015-12-19,2015,Q4,12,December,51,19,Saturday,Off-Peak Season (Nov-Mar)
+20151220,2015-12-20,2015,Q4,12,December,52,20,Sunday,Off-Peak Season (Nov-Mar)
+20151221,2015-12-21,2015,Q4,12,December,52,21,Monday,Off-Peak Season (Nov-Mar)
+20151222,2015-12-22,2015,Q4,12,December,52,22,Tuesday,Off-Peak Season (Nov-Mar)
+20151223,2015-12-23,2015,Q4,12,December,52,23,Wednesday,Off-Peak Season (Nov-Mar)
+20151224,2015-12-24,2015,Q4,12,December,52,24,Thursday,Off-Peak Season (Nov-Mar)
+20151225,2015-12-25,2015,Q4,12,December,52,25,Friday,Off-Peak Season (Nov-Mar)
+20151226,2015-12-26,2015,Q4,12,December,52,26,Saturday,Off-Peak Season (Nov-Mar)
+20151227,2015-12-27,2015,Q4,12,December,53,27,Sunday,Off-Peak Season (Nov-Mar)
+20151228,2015-12-28,2015,Q4,12,December,53,28,Monday,Off-Peak Season (Nov-Mar)
+20151229,2015-12-29,2015,Q4,12,December,53,29,Tuesday,Off-Peak Season (Nov-Mar)
+20151230,2015-12-30,2015,Q4,12,December,53,30,Wednesday,Off-Peak Season (Nov-Mar)
+20151231,2015-12-31,2015,Q4,12,December,53,31,Thursday,Off-Peak Season (Nov-Mar)
+20160101,2016-01-01,2016,Q1,1,January,1,1,Friday,Off-Peak Season (Nov-Mar)
+20160102,2016-01-02,2016,Q1,1,January,1,2,Saturday,Off-Peak Season (Nov-Mar)
+20160103,2016-01-03,2016,Q1,1,January,2,3,Sunday,Off-Peak Season (Nov-Mar)
+20160104,2016-01-04,2016,Q1,1,January,2,4,Monday,Off-Peak Season (Nov-Mar)
+20160105,2016-01-05,2016,Q1,1,January,2,5,Tuesday,Off-Peak Season (Nov-Mar)
+20160106,2016-01-06,2016,Q1,1,January,2,6,Wednesday,Off-Peak Season (Nov-Mar)
+20160107,2016-01-07,2016,Q1,1,January,2,7,Thursday,Off-Peak Season (Nov-Mar)
+20160108,2016-01-08,2016,Q1,1,January,2,8,Friday,Off-Peak Season (Nov-Mar)
+20160109,2016-01-09,2016,Q1,1,January,2,9,Saturday,Off-Peak Season (Nov-Mar)
+20160110,2016-01-10,2016,Q1,1,January,3,10,Sunday,Off-Peak Season (Nov-Mar)
+20160111,2016-01-11,2016,Q1,1,January,3,11,Monday,Off-Peak Season (Nov-Mar)
+20160112,2016-01-12,2016,Q1,1,January,3,12,Tuesday,Off-Peak Season (Nov-Mar)
+20160113,2016-01-13,2016,Q1,1,January,3,13,Wednesday,Off-Peak Season (Nov-Mar)
+20160114,2016-01-14,2016,Q1,1,January,3,14,Thursday,Off-Peak Season (Nov-Mar)
+20160115,2016-01-15,2016,Q1,1,January,3,15,Friday,Off-Peak Season (Nov-Mar)
+20160116,2016-01-16,2016,Q1,1,January,3,16,Saturday,Off-Peak Season (Nov-Mar)
+20160117,2016-01-17,2016,Q1,1,January,4,17,Sunday,Off-Peak Season (Nov-Mar)
+20160118,2016-01-18,2016,Q1,1,January,4,18,Monday,Off-Peak Season (Nov-Mar)
+20160119,2016-01-19,2016,Q1,1,January,4,19,Tuesday,Off-Peak Season (Nov-Mar)
+20160120,2016-01-20,2016,Q1,1,January,4,20,Wednesday,Off-Peak Season (Nov-Mar)
+20160121,2016-01-21,2016,Q1,1,January,4,21,Thursday,Off-Peak Season (Nov-Mar)
+20160122,2016-01-22,2016,Q1,1,January,4,22,Friday,Off-Peak Season (Nov-Mar)
+20160123,2016-01-23,2016,Q1,1,January,4,23,Saturday,Off-Peak Season (Nov-Mar)
+20160124,2016-01-24,2016,Q1,1,January,5,24,Sunday,Off-Peak Season (Nov-Mar)
+20160125,2016-01-25,2016,Q1,1,January,5,25,Monday,Off-Peak Season (Nov-Mar)
+20160126,2016-01-26,2016,Q1,1,January,5,26,Tuesday,Off-Peak Season (Nov-Mar)
+20160127,2016-01-27,2016,Q1,1,January,5,27,Wednesday,Off-Peak Season (Nov-Mar)
+20160128,2016-01-28,2016,Q1,1,January,5,28,Thursday,Off-Peak Season (Nov-Mar)
+20160129,2016-01-29,2016,Q1,1,January,5,29,Friday,Off-Peak Season (Nov-Mar)
+20160130,2016-01-30,2016,Q1,1,January,5,30,Saturday,Off-Peak Season (Nov-Mar)
+20160131,2016-01-31,2016,Q1,1,January,6,31,Sunday,Off-Peak Season (Nov-Mar)
+20160201,2016-02-01,2016,Q1,2,February,6,1,Monday,Off-Peak Season (Nov-Mar)
+20160202,2016-02-02,2016,Q1,2,February,6,2,Tuesday,Off-Peak Season (Nov-Mar)
+20160203,2016-02-03,2016,Q1,2,February,6,3,Wednesday,Off-Peak Season (Nov-Mar)
+20160204,2016-02-04,2016,Q1,2,February,6,4,Thursday,Off-Peak Season (Nov-Mar)
+20160205,2016-02-05,2016,Q1,2,February,6,5,Friday,Off-Peak Season (Nov-Mar)
+20160206,2016-02-06,2016,Q1,2,February,6,6,Saturday,Off-Peak Season (Nov-Mar)
+20160207,2016-02-07,2016,Q1,2,February,7,7,Sunday,Off-Peak Season (Nov-Mar)
+20160208,2016-02-08,2016,Q1,2,February,7,8,Monday,Off-Peak Season (Nov-Mar)
+20160209,2016-02-09,2016,Q1,2,February,7,9,Tuesday,Off-Peak Season (Nov-Mar)
+20160210,2016-02-10,2016,Q1,2,February,7,10,Wednesday,Off-Peak Season (Nov-Mar)
+20160211,2016-02-11,2016,Q1,2,February,7,11,Thursday,Off-Peak Season (Nov-Mar)
+20160212,2016-02-12,2016,Q1,2,February,7,12,Friday,Off-Peak Season (Nov-Mar)
+20160213,2016-02-13,2016,Q1,2,February,7,13,Saturday,Off-Peak Season (Nov-Mar)
+20160214,2016-02-14,2016,Q1,2,February,8,14,Sunday,Off-Peak Season (Nov-Mar)
+20160215,2016-02-15,2016,Q1,2,February,8,15,Monday,Off-Peak Season (Nov-Mar)
+20160216,2016-02-16,2016,Q1,2,February,8,16,Tuesday,Off-Peak Season (Nov-Mar)
+20160217,2016-02-17,2016,Q1,2,February,8,17,Wednesday,Off-Peak Season (Nov-Mar)
+20160218,2016-02-18,2016,Q1,2,February,8,18,Thursday,Off-Peak Season (Nov-Mar)
+20160219,2016-02-19,2016,Q1,2,February,8,19,Friday,Off-Peak Season (Nov-Mar)
+20160220,2016-02-20,2016,Q1,2,February,8,20,Saturday,Off-Peak Season (Nov-Mar)
+20160221,2016-02-21,2016,Q1,2,February,9,21,Sunday,Off-Peak Season (Nov-Mar)
+20160222,2016-02-22,2016,Q1,2,February,9,22,Monday,Off-Peak Season (Nov-Mar)
+20160223,2016-02-23,2016,Q1,2,February,9,23,Tuesday,Off-Peak Season (Nov-Mar)
+20160224,2016-02-24,2016,Q1,2,February,9,24,Wednesday,Off-Peak Season (Nov-Mar)
+20160225,2016-02-25,2016,Q1,2,February,9,25,Thursday,Off-Peak Season (Nov-Mar)
+20160226,2016-02-26,2016,Q1,2,February,9,26,Friday,Off-Peak Season (Nov-Mar)
+20160227,2016-02-27,2016,Q1,2,February,9,27,Saturday,Off-Peak Season (Nov-Mar)
+20160228,2016-02-28,2016,Q1,2,February,10,28,Sunday,Off-Peak Season (Nov-Mar)
+20160229,2016-02-29,2016,Q1,2,February,10,29,Monday,Off-Peak Season (Nov-Mar)
+20160301,2016-03-01,2016,Q1,3,March,10,1,Tuesday,Off-Peak Season (Nov-Mar)
+20160302,2016-03-02,2016,Q1,3,March,10,2,Wednesday,Off-Peak Season (Nov-Mar)
+20160303,2016-03-03,2016,Q1,3,March,10,3,Thursday,Off-Peak Season (Nov-Mar)
+20160304,2016-03-04,2016,Q1,3,March,10,4,Friday,Off-Peak Season (Nov-Mar)
+20160305,2016-03-05,2016,Q1,3,March,10,5,Saturday,Off-Peak Season (Nov-Mar)
+20160306,2016-03-06,2016,Q1,3,March,11,6,Sunday,Off-Peak Season (Nov-Mar)
+20160307,2016-03-07,2016,Q1,3,March,11,7,Monday,Off-Peak Season (Nov-Mar)
+20160308,2016-03-08,2016,Q1,3,March,11,8,Tuesday,Off-Peak Season (Nov-Mar)
+20160309,2016-03-09,2016,Q1,3,March,11,9,Wednesday,Off-Peak Season (Nov-Mar)
+20160310,2016-03-10,2016,Q1,3,March,11,10,Thursday,Off-Peak Season (Nov-Mar)
+20160311,2016-03-11,2016,Q1,3,March,11,11,Friday,Off-Peak Season (Nov-Mar)
+20160312,2016-03-12,2016,Q1,3,March,11,12,Saturday,Off-Peak Season (Nov-Mar)
+20160313,2016-03-13,2016,Q1,3,March,12,13,Sunday,Off-Peak Season (Nov-Mar)
+20160314,2016-03-14,2016,Q1,3,March,12,14,Monday,Off-Peak Season (Nov-Mar)
+20160315,2016-03-15,2016,Q1,3,March,12,15,Tuesday,Off-Peak Season (Nov-Mar)
+20160316,2016-03-16,2016,Q1,3,March,12,16,Wednesday,Off-Peak Season (Nov-Mar)
+20160317,2016-03-17,2016,Q1,3,March,12,17,Thursday,Off-Peak Season (Nov-Mar)
+20160318,2016-03-18,2016,Q1,3,March,12,18,Friday,Off-Peak Season (Nov-Mar)
+20160319,2016-03-19,2016,Q1,3,March,12,19,Saturday,Off-Peak Season (Nov-Mar)
+20160320,2016-03-20,2016,Q1,3,March,13,20,Sunday,Off-Peak Season (Nov-Mar)
+20160321,2016-03-21,2016,Q1,3,March,13,21,Monday,Off-Peak Season (Nov-Mar)
+20160322,2016-03-22,2016,Q1,3,March,13,22,Tuesday,Off-Peak Season (Nov-Mar)
+20160323,2016-03-23,2016,Q1,3,March,13,23,Wednesday,Off-Peak Season (Nov-Mar)
+20160324,2016-03-24,2016,Q1,3,March,13,24,Thursday,Off-Peak Season (Nov-Mar)
+20160325,2016-03-25,2016,Q1,3,March,13,25,Friday,Off-Peak Season (Nov-Mar)
+20160326,2016-03-26,2016,Q1,3,March,13,26,Saturday,Off-Peak Season (Nov-Mar)
+20160327,2016-03-27,2016,Q1,3,March,14,27,Sunday,Off-Peak Season (Nov-Mar)
+20160328,2016-03-28,2016,Q1,3,March,14,28,Monday,Off-Peak Season (Nov-Mar)
+20160329,2016-03-29,2016,Q1,3,March,14,29,Tuesday,Off-Peak Season (Nov-Mar)
+20160330,2016-03-30,2016,Q1,3,March,14,30,Wednesday,Off-Peak Season (Nov-Mar)
+20160331,2016-03-31,2016,Q1,3,March,14,31,Thursday,Off-Peak Season (Nov-Mar)
+20160401,2016-04-01,2016,Q2,4,April,14,1,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160402,2016-04-02,2016,Q2,4,April,14,2,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160403,2016-04-03,2016,Q2,4,April,15,3,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160404,2016-04-04,2016,Q2,4,April,15,4,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160405,2016-04-05,2016,Q2,4,April,15,5,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160406,2016-04-06,2016,Q2,4,April,15,6,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160407,2016-04-07,2016,Q2,4,April,15,7,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160408,2016-04-08,2016,Q2,4,April,15,8,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160409,2016-04-09,2016,Q2,4,April,15,9,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160410,2016-04-10,2016,Q2,4,April,16,10,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160411,2016-04-11,2016,Q2,4,April,16,11,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160412,2016-04-12,2016,Q2,4,April,16,12,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160413,2016-04-13,2016,Q2,4,April,16,13,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160414,2016-04-14,2016,Q2,4,April,16,14,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160415,2016-04-15,2016,Q2,4,April,16,15,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160416,2016-04-16,2016,Q2,4,April,16,16,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160417,2016-04-17,2016,Q2,4,April,17,17,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160418,2016-04-18,2016,Q2,4,April,17,18,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160419,2016-04-19,2016,Q2,4,April,17,19,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160420,2016-04-20,2016,Q2,4,April,17,20,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160421,2016-04-21,2016,Q2,4,April,17,21,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160422,2016-04-22,2016,Q2,4,April,17,22,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160423,2016-04-23,2016,Q2,4,April,17,23,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160424,2016-04-24,2016,Q2,4,April,18,24,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160425,2016-04-25,2016,Q2,4,April,18,25,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160426,2016-04-26,2016,Q2,4,April,18,26,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160427,2016-04-27,2016,Q2,4,April,18,27,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160428,2016-04-28,2016,Q2,4,April,18,28,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160429,2016-04-29,2016,Q2,4,April,18,29,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160430,2016-04-30,2016,Q2,4,April,18,30,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160501,2016-05-01,2016,Q2,5,May,19,1,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160502,2016-05-02,2016,Q2,5,May,19,2,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160503,2016-05-03,2016,Q2,5,May,19,3,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160504,2016-05-04,2016,Q2,5,May,19,4,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160505,2016-05-05,2016,Q2,5,May,19,5,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160506,2016-05-06,2016,Q2,5,May,19,6,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160507,2016-05-07,2016,Q2,5,May,19,7,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160508,2016-05-08,2016,Q2,5,May,20,8,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160509,2016-05-09,2016,Q2,5,May,20,9,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160510,2016-05-10,2016,Q2,5,May,20,10,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160511,2016-05-11,2016,Q2,5,May,20,11,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160512,2016-05-12,2016,Q2,5,May,20,12,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160513,2016-05-13,2016,Q2,5,May,20,13,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160514,2016-05-14,2016,Q2,5,May,20,14,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160515,2016-05-15,2016,Q2,5,May,21,15,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160516,2016-05-16,2016,Q2,5,May,21,16,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160517,2016-05-17,2016,Q2,5,May,21,17,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160518,2016-05-18,2016,Q2,5,May,21,18,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160519,2016-05-19,2016,Q2,5,May,21,19,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160520,2016-05-20,2016,Q2,5,May,21,20,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160521,2016-05-21,2016,Q2,5,May,21,21,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160522,2016-05-22,2016,Q2,5,May,22,22,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160523,2016-05-23,2016,Q2,5,May,22,23,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160524,2016-05-24,2016,Q2,5,May,22,24,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160525,2016-05-25,2016,Q2,5,May,22,25,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160526,2016-05-26,2016,Q2,5,May,22,26,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160527,2016-05-27,2016,Q2,5,May,22,27,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160528,2016-05-28,2016,Q2,5,May,22,28,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160529,2016-05-29,2016,Q2,5,May,23,29,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160530,2016-05-30,2016,Q2,5,May,23,30,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160531,2016-05-31,2016,Q2,5,May,23,31,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160601,2016-06-01,2016,Q2,6,June,23,1,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160602,2016-06-02,2016,Q2,6,June,23,2,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160603,2016-06-03,2016,Q2,6,June,23,3,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160604,2016-06-04,2016,Q2,6,June,23,4,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160605,2016-06-05,2016,Q2,6,June,24,5,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160606,2016-06-06,2016,Q2,6,June,24,6,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160607,2016-06-07,2016,Q2,6,June,24,7,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160608,2016-06-08,2016,Q2,6,June,24,8,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160609,2016-06-09,2016,Q2,6,June,24,9,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160610,2016-06-10,2016,Q2,6,June,24,10,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160611,2016-06-11,2016,Q2,6,June,24,11,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160612,2016-06-12,2016,Q2,6,June,25,12,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160613,2016-06-13,2016,Q2,6,June,25,13,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160614,2016-06-14,2016,Q2,6,June,25,14,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160615,2016-06-15,2016,Q2,6,June,25,15,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160616,2016-06-16,2016,Q2,6,June,25,16,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160617,2016-06-17,2016,Q2,6,June,25,17,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160618,2016-06-18,2016,Q2,6,June,25,18,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160619,2016-06-19,2016,Q2,6,June,26,19,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160620,2016-06-20,2016,Q2,6,June,26,20,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160621,2016-06-21,2016,Q2,6,June,26,21,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160622,2016-06-22,2016,Q2,6,June,26,22,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160623,2016-06-23,2016,Q2,6,June,26,23,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160624,2016-06-24,2016,Q2,6,June,26,24,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160625,2016-06-25,2016,Q2,6,June,26,25,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160626,2016-06-26,2016,Q2,6,June,27,26,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160627,2016-06-27,2016,Q2,6,June,27,27,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160628,2016-06-28,2016,Q2,6,June,27,28,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160629,2016-06-29,2016,Q2,6,June,27,29,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160630,2016-06-30,2016,Q2,6,June,27,30,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160701,2016-07-01,2016,Q3,7,July,27,1,Friday,Peak Season (Jul-Aug)
+20160702,2016-07-02,2016,Q3,7,July,27,2,Saturday,Peak Season (Jul-Aug)
+20160703,2016-07-03,2016,Q3,7,July,28,3,Sunday,Peak Season (Jul-Aug)
+20160704,2016-07-04,2016,Q3,7,July,28,4,Monday,Peak Season (Jul-Aug)
+20160705,2016-07-05,2016,Q3,7,July,28,5,Tuesday,Peak Season (Jul-Aug)
+20160706,2016-07-06,2016,Q3,7,July,28,6,Wednesday,Peak Season (Jul-Aug)
+20160707,2016-07-07,2016,Q3,7,July,28,7,Thursday,Peak Season (Jul-Aug)
+20160708,2016-07-08,2016,Q3,7,July,28,8,Friday,Peak Season (Jul-Aug)
+20160709,2016-07-09,2016,Q3,7,July,28,9,Saturday,Peak Season (Jul-Aug)
+20160710,2016-07-10,2016,Q3,7,July,29,10,Sunday,Peak Season (Jul-Aug)
+20160711,2016-07-11,2016,Q3,7,July,29,11,Monday,Peak Season (Jul-Aug)
+20160712,2016-07-12,2016,Q3,7,July,29,12,Tuesday,Peak Season (Jul-Aug)
+20160713,2016-07-13,2016,Q3,7,July,29,13,Wednesday,Peak Season (Jul-Aug)
+20160714,2016-07-14,2016,Q3,7,July,29,14,Thursday,Peak Season (Jul-Aug)
+20160715,2016-07-15,2016,Q3,7,July,29,15,Friday,Peak Season (Jul-Aug)
+20160716,2016-07-16,2016,Q3,7,July,29,16,Saturday,Peak Season (Jul-Aug)
+20160717,2016-07-17,2016,Q3,7,July,30,17,Sunday,Peak Season (Jul-Aug)
+20160718,2016-07-18,2016,Q3,7,July,30,18,Monday,Peak Season (Jul-Aug)
+20160719,2016-07-19,2016,Q3,7,July,30,19,Tuesday,Peak Season (Jul-Aug)
+20160720,2016-07-20,2016,Q3,7,July,30,20,Wednesday,Peak Season (Jul-Aug)
+20160721,2016-07-21,2016,Q3,7,July,30,21,Thursday,Peak Season (Jul-Aug)
+20160722,2016-07-22,2016,Q3,7,July,30,22,Friday,Peak Season (Jul-Aug)
+20160723,2016-07-23,2016,Q3,7,July,30,23,Saturday,Peak Season (Jul-Aug)
+20160724,2016-07-24,2016,Q3,7,July,31,24,Sunday,Peak Season (Jul-Aug)
+20160725,2016-07-25,2016,Q3,7,July,31,25,Monday,Peak Season (Jul-Aug)
+20160726,2016-07-26,2016,Q3,7,July,31,26,Tuesday,Peak Season (Jul-Aug)
+20160727,2016-07-27,2016,Q3,7,July,31,27,Wednesday,Peak Season (Jul-Aug)
+20160728,2016-07-28,2016,Q3,7,July,31,28,Thursday,Peak Season (Jul-Aug)
+20160729,2016-07-29,2016,Q3,7,July,31,29,Friday,Peak Season (Jul-Aug)
+20160730,2016-07-30,2016,Q3,7,July,31,30,Saturday,Peak Season (Jul-Aug)
+20160731,2016-07-31,2016,Q3,7,July,32,31,Sunday,Peak Season (Jul-Aug)
+20160801,2016-08-01,2016,Q3,8,August,32,1,Monday,Peak Season (Jul-Aug)
+20160802,2016-08-02,2016,Q3,8,August,32,2,Tuesday,Peak Season (Jul-Aug)
+20160803,2016-08-03,2016,Q3,8,August,32,3,Wednesday,Peak Season (Jul-Aug)
+20160804,2016-08-04,2016,Q3,8,August,32,4,Thursday,Peak Season (Jul-Aug)
+20160805,2016-08-05,2016,Q3,8,August,32,5,Friday,Peak Season (Jul-Aug)
+20160806,2016-08-06,2016,Q3,8,August,32,6,Saturday,Peak Season (Jul-Aug)
+20160807,2016-08-07,2016,Q3,8,August,33,7,Sunday,Peak Season (Jul-Aug)
+20160808,2016-08-08,2016,Q3,8,August,33,8,Monday,Peak Season (Jul-Aug)
+20160809,2016-08-09,2016,Q3,8,August,33,9,Tuesday,Peak Season (Jul-Aug)
+20160810,2016-08-10,2016,Q3,8,August,33,10,Wednesday,Peak Season (Jul-Aug)
+20160811,2016-08-11,2016,Q3,8,August,33,11,Thursday,Peak Season (Jul-Aug)
+20160812,2016-08-12,2016,Q3,8,August,33,12,Friday,Peak Season (Jul-Aug)
+20160813,2016-08-13,2016,Q3,8,August,33,13,Saturday,Peak Season (Jul-Aug)
+20160814,2016-08-14,2016,Q3,8,August,34,14,Sunday,Peak Season (Jul-Aug)
+20160815,2016-08-15,2016,Q3,8,August,34,15,Monday,Peak Season (Jul-Aug)
+20160816,2016-08-16,2016,Q3,8,August,34,16,Tuesday,Peak Season (Jul-Aug)
+20160817,2016-08-17,2016,Q3,8,August,34,17,Wednesday,Peak Season (Jul-Aug)
+20160818,2016-08-18,2016,Q3,8,August,34,18,Thursday,Peak Season (Jul-Aug)
+20160819,2016-08-19,2016,Q3,8,August,34,19,Friday,Peak Season (Jul-Aug)
+20160820,2016-08-20,2016,Q3,8,August,34,20,Saturday,Peak Season (Jul-Aug)
+20160821,2016-08-21,2016,Q3,8,August,35,21,Sunday,Peak Season (Jul-Aug)
+20160822,2016-08-22,2016,Q3,8,August,35,22,Monday,Peak Season (Jul-Aug)
+20160823,2016-08-23,2016,Q3,8,August,35,23,Tuesday,Peak Season (Jul-Aug)
+20160824,2016-08-24,2016,Q3,8,August,35,24,Wednesday,Peak Season (Jul-Aug)
+20160825,2016-08-25,2016,Q3,8,August,35,25,Thursday,Peak Season (Jul-Aug)
+20160826,2016-08-26,2016,Q3,8,August,35,26,Friday,Peak Season (Jul-Aug)
+20160827,2016-08-27,2016,Q3,8,August,35,27,Saturday,Peak Season (Jul-Aug)
+20160828,2016-08-28,2016,Q3,8,August,36,28,Sunday,Peak Season (Jul-Aug)
+20160829,2016-08-29,2016,Q3,8,August,36,29,Monday,Peak Season (Jul-Aug)
+20160830,2016-08-30,2016,Q3,8,August,36,30,Tuesday,Peak Season (Jul-Aug)
+20160831,2016-08-31,2016,Q3,8,August,36,31,Wednesday,Peak Season (Jul-Aug)
+20160901,2016-09-01,2016,Q3,9,September,36,1,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160902,2016-09-02,2016,Q3,9,September,36,2,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160903,2016-09-03,2016,Q3,9,September,36,3,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160904,2016-09-04,2016,Q3,9,September,37,4,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160905,2016-09-05,2016,Q3,9,September,37,5,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160906,2016-09-06,2016,Q3,9,September,37,6,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160907,2016-09-07,2016,Q3,9,September,37,7,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160908,2016-09-08,2016,Q3,9,September,37,8,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160909,2016-09-09,2016,Q3,9,September,37,9,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160910,2016-09-10,2016,Q3,9,September,37,10,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160911,2016-09-11,2016,Q3,9,September,38,11,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160912,2016-09-12,2016,Q3,9,September,38,12,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160913,2016-09-13,2016,Q3,9,September,38,13,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160914,2016-09-14,2016,Q3,9,September,38,14,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160915,2016-09-15,2016,Q3,9,September,38,15,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160916,2016-09-16,2016,Q3,9,September,38,16,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160917,2016-09-17,2016,Q3,9,September,38,17,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160918,2016-09-18,2016,Q3,9,September,39,18,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160919,2016-09-19,2016,Q3,9,September,39,19,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160920,2016-09-20,2016,Q3,9,September,39,20,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160921,2016-09-21,2016,Q3,9,September,39,21,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160922,2016-09-22,2016,Q3,9,September,39,22,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160923,2016-09-23,2016,Q3,9,September,39,23,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160924,2016-09-24,2016,Q3,9,September,39,24,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160925,2016-09-25,2016,Q3,9,September,40,25,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160926,2016-09-26,2016,Q3,9,September,40,26,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160927,2016-09-27,2016,Q3,9,September,40,27,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160928,2016-09-28,2016,Q3,9,September,40,28,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160929,2016-09-29,2016,Q3,9,September,40,29,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20160930,2016-09-30,2016,Q3,9,September,40,30,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161001,2016-10-01,2016,Q4,10,October,40,1,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161002,2016-10-02,2016,Q4,10,October,41,2,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161003,2016-10-03,2016,Q4,10,October,41,3,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161004,2016-10-04,2016,Q4,10,October,41,4,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161005,2016-10-05,2016,Q4,10,October,41,5,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161006,2016-10-06,2016,Q4,10,October,41,6,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161007,2016-10-07,2016,Q4,10,October,41,7,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161008,2016-10-08,2016,Q4,10,October,41,8,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161009,2016-10-09,2016,Q4,10,October,42,9,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161010,2016-10-10,2016,Q4,10,October,42,10,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161011,2016-10-11,2016,Q4,10,October,42,11,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161012,2016-10-12,2016,Q4,10,October,42,12,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161013,2016-10-13,2016,Q4,10,October,42,13,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161014,2016-10-14,2016,Q4,10,October,42,14,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161015,2016-10-15,2016,Q4,10,October,42,15,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161016,2016-10-16,2016,Q4,10,October,43,16,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161017,2016-10-17,2016,Q4,10,October,43,17,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161018,2016-10-18,2016,Q4,10,October,43,18,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161019,2016-10-19,2016,Q4,10,October,43,19,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161020,2016-10-20,2016,Q4,10,October,43,20,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161021,2016-10-21,2016,Q4,10,October,43,21,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161022,2016-10-22,2016,Q4,10,October,43,22,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161023,2016-10-23,2016,Q4,10,October,44,23,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161024,2016-10-24,2016,Q4,10,October,44,24,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161025,2016-10-25,2016,Q4,10,October,44,25,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161026,2016-10-26,2016,Q4,10,October,44,26,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161027,2016-10-27,2016,Q4,10,October,44,27,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161028,2016-10-28,2016,Q4,10,October,44,28,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161029,2016-10-29,2016,Q4,10,October,44,29,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161030,2016-10-30,2016,Q4,10,October,45,30,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161031,2016-10-31,2016,Q4,10,October,45,31,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20161101,2016-11-01,2016,Q4,11,November,45,1,Tuesday,Off-Peak Season (Nov-Mar)
+20161102,2016-11-02,2016,Q4,11,November,45,2,Wednesday,Off-Peak Season (Nov-Mar)
+20161103,2016-11-03,2016,Q4,11,November,45,3,Thursday,Off-Peak Season (Nov-Mar)
+20161104,2016-11-04,2016,Q4,11,November,45,4,Friday,Off-Peak Season (Nov-Mar)
+20161105,2016-11-05,2016,Q4,11,November,45,5,Saturday,Off-Peak Season (Nov-Mar)
+20161106,2016-11-06,2016,Q4,11,November,46,6,Sunday,Off-Peak Season (Nov-Mar)
+20161107,2016-11-07,2016,Q4,11,November,46,7,Monday,Off-Peak Season (Nov-Mar)
+20161108,2016-11-08,2016,Q4,11,November,46,8,Tuesday,Off-Peak Season (Nov-Mar)
+20161109,2016-11-09,2016,Q4,11,November,46,9,Wednesday,Off-Peak Season (Nov-Mar)
+20161110,2016-11-10,2016,Q4,11,November,46,10,Thursday,Off-Peak Season (Nov-Mar)
+20161111,2016-11-11,2016,Q4,11,November,46,11,Friday,Off-Peak Season (Nov-Mar)
+20161112,2016-11-12,2016,Q4,11,November,46,12,Saturday,Off-Peak Season (Nov-Mar)
+20161113,2016-11-13,2016,Q4,11,November,47,13,Sunday,Off-Peak Season (Nov-Mar)
+20161114,2016-11-14,2016,Q4,11,November,47,14,Monday,Off-Peak Season (Nov-Mar)
+20161115,2016-11-15,2016,Q4,11,November,47,15,Tuesday,Off-Peak Season (Nov-Mar)
+20161116,2016-11-16,2016,Q4,11,November,47,16,Wednesday,Off-Peak Season (Nov-Mar)
+20161117,2016-11-17,2016,Q4,11,November,47,17,Thursday,Off-Peak Season (Nov-Mar)
+20161118,2016-11-18,2016,Q4,11,November,47,18,Friday,Off-Peak Season (Nov-Mar)
+20161119,2016-11-19,2016,Q4,11,November,47,19,Saturday,Off-Peak Season (Nov-Mar)
+20161120,2016-11-20,2016,Q4,11,November,48,20,Sunday,Off-Peak Season (Nov-Mar)
+20161121,2016-11-21,2016,Q4,11,November,48,21,Monday,Off-Peak Season (Nov-Mar)
+20161122,2016-11-22,2016,Q4,11,November,48,22,Tuesday,Off-Peak Season (Nov-Mar)
+20161123,2016-11-23,2016,Q4,11,November,48,23,Wednesday,Off-Peak Season (Nov-Mar)
+20161124,2016-11-24,2016,Q4,11,November,48,24,Thursday,Off-Peak Season (Nov-Mar)
+20161125,2016-11-25,2016,Q4,11,November,48,25,Friday,Off-Peak Season (Nov-Mar)
+20161126,2016-11-26,2016,Q4,11,November,48,26,Saturday,Off-Peak Season (Nov-Mar)
+20161127,2016-11-27,2016,Q4,11,November,49,27,Sunday,Off-Peak Season (Nov-Mar)
+20161128,2016-11-28,2016,Q4,11,November,49,28,Monday,Off-Peak Season (Nov-Mar)
+20161129,2016-11-29,2016,Q4,11,November,49,29,Tuesday,Off-Peak Season (Nov-Mar)
+20161130,2016-11-30,2016,Q4,11,November,49,30,Wednesday,Off-Peak Season (Nov-Mar)
+20161201,2016-12-01,2016,Q4,12,December,49,1,Thursday,Off-Peak Season (Nov-Mar)
+20161202,2016-12-02,2016,Q4,12,December,49,2,Friday,Off-Peak Season (Nov-Mar)
+20161203,2016-12-03,2016,Q4,12,December,49,3,Saturday,Off-Peak Season (Nov-Mar)
+20161204,2016-12-04,2016,Q4,12,December,50,4,Sunday,Off-Peak Season (Nov-Mar)
+20161205,2016-12-05,2016,Q4,12,December,50,5,Monday,Off-Peak Season (Nov-Mar)
+20161206,2016-12-06,2016,Q4,12,December,50,6,Tuesday,Off-Peak Season (Nov-Mar)
+20161207,2016-12-07,2016,Q4,12,December,50,7,Wednesday,Off-Peak Season (Nov-Mar)
+20161208,2016-12-08,2016,Q4,12,December,50,8,Thursday,Off-Peak Season (Nov-Mar)
+20161209,2016-12-09,2016,Q4,12,December,50,9,Friday,Off-Peak Season (Nov-Mar)
+20161210,2016-12-10,2016,Q4,12,December,50,10,Saturday,Off-Peak Season (Nov-Mar)
+20161211,2016-12-11,2016,Q4,12,December,51,11,Sunday,Off-Peak Season (Nov-Mar)
+20161212,2016-12-12,2016,Q4,12,December,51,12,Monday,Off-Peak Season (Nov-Mar)
+20161213,2016-12-13,2016,Q4,12,December,51,13,Tuesday,Off-Peak Season (Nov-Mar)
+20161214,2016-12-14,2016,Q4,12,December,51,14,Wednesday,Off-Peak Season (Nov-Mar)
+20161215,2016-12-15,2016,Q4,12,December,51,15,Thursday,Off-Peak Season (Nov-Mar)
+20161216,2016-12-16,2016,Q4,12,December,51,16,Friday,Off-Peak Season (Nov-Mar)
+20161217,2016-12-17,2016,Q4,12,December,51,17,Saturday,Off-Peak Season (Nov-Mar)
+20161218,2016-12-18,2016,Q4,12,December,52,18,Sunday,Off-Peak Season (Nov-Mar)
+20161219,2016-12-19,2016,Q4,12,December,52,19,Monday,Off-Peak Season (Nov-Mar)
+20161220,2016-12-20,2016,Q4,12,December,52,20,Tuesday,Off-Peak Season (Nov-Mar)
+20161221,2016-12-21,2016,Q4,12,December,52,21,Wednesday,Off-Peak Season (Nov-Mar)
+20161222,2016-12-22,2016,Q4,12,December,52,22,Thursday,Off-Peak Season (Nov-Mar)
+20161223,2016-12-23,2016,Q4,12,December,52,23,Friday,Off-Peak Season (Nov-Mar)
+20161224,2016-12-24,2016,Q4,12,December,52,24,Saturday,Off-Peak Season (Nov-Mar)
+20161225,2016-12-25,2016,Q4,12,December,53,25,Sunday,Off-Peak Season (Nov-Mar)
+20161226,2016-12-26,2016,Q4,12,December,53,26,Monday,Off-Peak Season (Nov-Mar)
+20161227,2016-12-27,2016,Q4,12,December,53,27,Tuesday,Off-Peak Season (Nov-Mar)
+20161228,2016-12-28,2016,Q4,12,December,53,28,Wednesday,Off-Peak Season (Nov-Mar)
+20161229,2016-12-29,2016,Q4,12,December,53,29,Thursday,Off-Peak Season (Nov-Mar)
+20161230,2016-12-30,2016,Q4,12,December,53,30,Friday,Off-Peak Season (Nov-Mar)
+20161231,2016-12-31,2016,Q4,12,December,53,31,Saturday,Off-Peak Season (Nov-Mar)
+20170101,2017-01-01,2017,Q1,1,January,1,1,Sunday,Off-Peak Season (Nov-Mar)
+20170102,2017-01-02,2017,Q1,1,January,1,2,Monday,Off-Peak Season (Nov-Mar)
+20170103,2017-01-03,2017,Q1,1,January,1,3,Tuesday,Off-Peak Season (Nov-Mar)
+20170104,2017-01-04,2017,Q1,1,January,1,4,Wednesday,Off-Peak Season (Nov-Mar)
+20170105,2017-01-05,2017,Q1,1,January,1,5,Thursday,Off-Peak Season (Nov-Mar)
+20170106,2017-01-06,2017,Q1,1,January,1,6,Friday,Off-Peak Season (Nov-Mar)
+20170107,2017-01-07,2017,Q1,1,January,1,7,Saturday,Off-Peak Season (Nov-Mar)
+20170108,2017-01-08,2017,Q1,1,January,2,8,Sunday,Off-Peak Season (Nov-Mar)
+20170109,2017-01-09,2017,Q1,1,January,2,9,Monday,Off-Peak Season (Nov-Mar)
+20170110,2017-01-10,2017,Q1,1,January,2,10,Tuesday,Off-Peak Season (Nov-Mar)
+20170111,2017-01-11,2017,Q1,1,January,2,11,Wednesday,Off-Peak Season (Nov-Mar)
+20170112,2017-01-12,2017,Q1,1,January,2,12,Thursday,Off-Peak Season (Nov-Mar)
+20170113,2017-01-13,2017,Q1,1,January,2,13,Friday,Off-Peak Season (Nov-Mar)
+20170114,2017-01-14,2017,Q1,1,January,2,14,Saturday,Off-Peak Season (Nov-Mar)
+20170115,2017-01-15,2017,Q1,1,January,3,15,Sunday,Off-Peak Season (Nov-Mar)
+20170116,2017-01-16,2017,Q1,1,January,3,16,Monday,Off-Peak Season (Nov-Mar)
+20170117,2017-01-17,2017,Q1,1,January,3,17,Tuesday,Off-Peak Season (Nov-Mar)
+20170118,2017-01-18,2017,Q1,1,January,3,18,Wednesday,Off-Peak Season (Nov-Mar)
+20170119,2017-01-19,2017,Q1,1,January,3,19,Thursday,Off-Peak Season (Nov-Mar)
+20170120,2017-01-20,2017,Q1,1,January,3,20,Friday,Off-Peak Season (Nov-Mar)
+20170121,2017-01-21,2017,Q1,1,January,3,21,Saturday,Off-Peak Season (Nov-Mar)
+20170122,2017-01-22,2017,Q1,1,January,4,22,Sunday,Off-Peak Season (Nov-Mar)
+20170123,2017-01-23,2017,Q1,1,January,4,23,Monday,Off-Peak Season (Nov-Mar)
+20170124,2017-01-24,2017,Q1,1,January,4,24,Tuesday,Off-Peak Season (Nov-Mar)
+20170125,2017-01-25,2017,Q1,1,January,4,25,Wednesday,Off-Peak Season (Nov-Mar)
+20170126,2017-01-26,2017,Q1,1,January,4,26,Thursday,Off-Peak Season (Nov-Mar)
+20170127,2017-01-27,2017,Q1,1,January,4,27,Friday,Off-Peak Season (Nov-Mar)
+20170128,2017-01-28,2017,Q1,1,January,4,28,Saturday,Off-Peak Season (Nov-Mar)
+20170129,2017-01-29,2017,Q1,1,January,5,29,Sunday,Off-Peak Season (Nov-Mar)
+20170130,2017-01-30,2017,Q1,1,January,5,30,Monday,Off-Peak Season (Nov-Mar)
+20170131,2017-01-31,2017,Q1,1,January,5,31,Tuesday,Off-Peak Season (Nov-Mar)
+20170201,2017-02-01,2017,Q1,2,February,5,1,Wednesday,Off-Peak Season (Nov-Mar)
+20170202,2017-02-02,2017,Q1,2,February,5,2,Thursday,Off-Peak Season (Nov-Mar)
+20170203,2017-02-03,2017,Q1,2,February,5,3,Friday,Off-Peak Season (Nov-Mar)
+20170204,2017-02-04,2017,Q1,2,February,5,4,Saturday,Off-Peak Season (Nov-Mar)
+20170205,2017-02-05,2017,Q1,2,February,6,5,Sunday,Off-Peak Season (Nov-Mar)
+20170206,2017-02-06,2017,Q1,2,February,6,6,Monday,Off-Peak Season (Nov-Mar)
+20170207,2017-02-07,2017,Q1,2,February,6,7,Tuesday,Off-Peak Season (Nov-Mar)
+20170208,2017-02-08,2017,Q1,2,February,6,8,Wednesday,Off-Peak Season (Nov-Mar)
+20170209,2017-02-09,2017,Q1,2,February,6,9,Thursday,Off-Peak Season (Nov-Mar)
+20170210,2017-02-10,2017,Q1,2,February,6,10,Friday,Off-Peak Season (Nov-Mar)
+20170211,2017-02-11,2017,Q1,2,February,6,11,Saturday,Off-Peak Season (Nov-Mar)
+20170212,2017-02-12,2017,Q1,2,February,7,12,Sunday,Off-Peak Season (Nov-Mar)
+20170213,2017-02-13,2017,Q1,2,February,7,13,Monday,Off-Peak Season (Nov-Mar)
+20170214,2017-02-14,2017,Q1,2,February,7,14,Tuesday,Off-Peak Season (Nov-Mar)
+20170215,2017-02-15,2017,Q1,2,February,7,15,Wednesday,Off-Peak Season (Nov-Mar)
+20170216,2017-02-16,2017,Q1,2,February,7,16,Thursday,Off-Peak Season (Nov-Mar)
+20170217,2017-02-17,2017,Q1,2,February,7,17,Friday,Off-Peak Season (Nov-Mar)
+20170218,2017-02-18,2017,Q1,2,February,7,18,Saturday,Off-Peak Season (Nov-Mar)
+20170219,2017-02-19,2017,Q1,2,February,8,19,Sunday,Off-Peak Season (Nov-Mar)
+20170220,2017-02-20,2017,Q1,2,February,8,20,Monday,Off-Peak Season (Nov-Mar)
+20170221,2017-02-21,2017,Q1,2,February,8,21,Tuesday,Off-Peak Season (Nov-Mar)
+20170222,2017-02-22,2017,Q1,2,February,8,22,Wednesday,Off-Peak Season (Nov-Mar)
+20170223,2017-02-23,2017,Q1,2,February,8,23,Thursday,Off-Peak Season (Nov-Mar)
+20170224,2017-02-24,2017,Q1,2,February,8,24,Friday,Off-Peak Season (Nov-Mar)
+20170225,2017-02-25,2017,Q1,2,February,8,25,Saturday,Off-Peak Season (Nov-Mar)
+20170226,2017-02-26,2017,Q1,2,February,9,26,Sunday,Off-Peak Season (Nov-Mar)
+20170227,2017-02-27,2017,Q1,2,February,9,27,Monday,Off-Peak Season (Nov-Mar)
+20170228,2017-02-28,2017,Q1,2,February,9,28,Tuesday,Off-Peak Season (Nov-Mar)
+20170301,2017-03-01,2017,Q1,3,March,9,1,Wednesday,Off-Peak Season (Nov-Mar)
+20170302,2017-03-02,2017,Q1,3,March,9,2,Thursday,Off-Peak Season (Nov-Mar)
+20170303,2017-03-03,2017,Q1,3,March,9,3,Friday,Off-Peak Season (Nov-Mar)
+20170304,2017-03-04,2017,Q1,3,March,9,4,Saturday,Off-Peak Season (Nov-Mar)
+20170305,2017-03-05,2017,Q1,3,March,10,5,Sunday,Off-Peak Season (Nov-Mar)
+20170306,2017-03-06,2017,Q1,3,March,10,6,Monday,Off-Peak Season (Nov-Mar)
+20170307,2017-03-07,2017,Q1,3,March,10,7,Tuesday,Off-Peak Season (Nov-Mar)
+20170308,2017-03-08,2017,Q1,3,March,10,8,Wednesday,Off-Peak Season (Nov-Mar)
+20170309,2017-03-09,2017,Q1,3,March,10,9,Thursday,Off-Peak Season (Nov-Mar)
+20170310,2017-03-10,2017,Q1,3,March,10,10,Friday,Off-Peak Season (Nov-Mar)
+20170311,2017-03-11,2017,Q1,3,March,10,11,Saturday,Off-Peak Season (Nov-Mar)
+20170312,2017-03-12,2017,Q1,3,March,11,12,Sunday,Off-Peak Season (Nov-Mar)
+20170313,2017-03-13,2017,Q1,3,March,11,13,Monday,Off-Peak Season (Nov-Mar)
+20170314,2017-03-14,2017,Q1,3,March,11,14,Tuesday,Off-Peak Season (Nov-Mar)
+20170315,2017-03-15,2017,Q1,3,March,11,15,Wednesday,Off-Peak Season (Nov-Mar)
+20170316,2017-03-16,2017,Q1,3,March,11,16,Thursday,Off-Peak Season (Nov-Mar)
+20170317,2017-03-17,2017,Q1,3,March,11,17,Friday,Off-Peak Season (Nov-Mar)
+20170318,2017-03-18,2017,Q1,3,March,11,18,Saturday,Off-Peak Season (Nov-Mar)
+20170319,2017-03-19,2017,Q1,3,March,12,19,Sunday,Off-Peak Season (Nov-Mar)
+20170320,2017-03-20,2017,Q1,3,March,12,20,Monday,Off-Peak Season (Nov-Mar)
+20170321,2017-03-21,2017,Q1,3,March,12,21,Tuesday,Off-Peak Season (Nov-Mar)
+20170322,2017-03-22,2017,Q1,3,March,12,22,Wednesday,Off-Peak Season (Nov-Mar)
+20170323,2017-03-23,2017,Q1,3,March,12,23,Thursday,Off-Peak Season (Nov-Mar)
+20170324,2017-03-24,2017,Q1,3,March,12,24,Friday,Off-Peak Season (Nov-Mar)
+20170325,2017-03-25,2017,Q1,3,March,12,25,Saturday,Off-Peak Season (Nov-Mar)
+20170326,2017-03-26,2017,Q1,3,March,13,26,Sunday,Off-Peak Season (Nov-Mar)
+20170327,2017-03-27,2017,Q1,3,March,13,27,Monday,Off-Peak Season (Nov-Mar)
+20170328,2017-03-28,2017,Q1,3,March,13,28,Tuesday,Off-Peak Season (Nov-Mar)
+20170329,2017-03-29,2017,Q1,3,March,13,29,Wednesday,Off-Peak Season (Nov-Mar)
+20170330,2017-03-30,2017,Q1,3,March,13,30,Thursday,Off-Peak Season (Nov-Mar)
+20170331,2017-03-31,2017,Q1,3,March,13,31,Friday,Off-Peak Season (Nov-Mar)
+20170401,2017-04-01,2017,Q2,4,April,13,1,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170402,2017-04-02,2017,Q2,4,April,14,2,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170403,2017-04-03,2017,Q2,4,April,14,3,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170404,2017-04-04,2017,Q2,4,April,14,4,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170405,2017-04-05,2017,Q2,4,April,14,5,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170406,2017-04-06,2017,Q2,4,April,14,6,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170407,2017-04-07,2017,Q2,4,April,14,7,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170408,2017-04-08,2017,Q2,4,April,14,8,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170409,2017-04-09,2017,Q2,4,April,15,9,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170410,2017-04-10,2017,Q2,4,April,15,10,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170411,2017-04-11,2017,Q2,4,April,15,11,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170412,2017-04-12,2017,Q2,4,April,15,12,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170413,2017-04-13,2017,Q2,4,April,15,13,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170414,2017-04-14,2017,Q2,4,April,15,14,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170415,2017-04-15,2017,Q2,4,April,15,15,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170416,2017-04-16,2017,Q2,4,April,16,16,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170417,2017-04-17,2017,Q2,4,April,16,17,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170418,2017-04-18,2017,Q2,4,April,16,18,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170419,2017-04-19,2017,Q2,4,April,16,19,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170420,2017-04-20,2017,Q2,4,April,16,20,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170421,2017-04-21,2017,Q2,4,April,16,21,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170422,2017-04-22,2017,Q2,4,April,16,22,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170423,2017-04-23,2017,Q2,4,April,17,23,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170424,2017-04-24,2017,Q2,4,April,17,24,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170425,2017-04-25,2017,Q2,4,April,17,25,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170426,2017-04-26,2017,Q2,4,April,17,26,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170427,2017-04-27,2017,Q2,4,April,17,27,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170428,2017-04-28,2017,Q2,4,April,17,28,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170429,2017-04-29,2017,Q2,4,April,17,29,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170430,2017-04-30,2017,Q2,4,April,18,30,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170501,2017-05-01,2017,Q2,5,May,18,1,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170502,2017-05-02,2017,Q2,5,May,18,2,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170503,2017-05-03,2017,Q2,5,May,18,3,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170504,2017-05-04,2017,Q2,5,May,18,4,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170505,2017-05-05,2017,Q2,5,May,18,5,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170506,2017-05-06,2017,Q2,5,May,18,6,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170507,2017-05-07,2017,Q2,5,May,19,7,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170508,2017-05-08,2017,Q2,5,May,19,8,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170509,2017-05-09,2017,Q2,5,May,19,9,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170510,2017-05-10,2017,Q2,5,May,19,10,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170511,2017-05-11,2017,Q2,5,May,19,11,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170512,2017-05-12,2017,Q2,5,May,19,12,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170513,2017-05-13,2017,Q2,5,May,19,13,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170514,2017-05-14,2017,Q2,5,May,20,14,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170515,2017-05-15,2017,Q2,5,May,20,15,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170516,2017-05-16,2017,Q2,5,May,20,16,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170517,2017-05-17,2017,Q2,5,May,20,17,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170518,2017-05-18,2017,Q2,5,May,20,18,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170519,2017-05-19,2017,Q2,5,May,20,19,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170520,2017-05-20,2017,Q2,5,May,20,20,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170521,2017-05-21,2017,Q2,5,May,21,21,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170522,2017-05-22,2017,Q2,5,May,21,22,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170523,2017-05-23,2017,Q2,5,May,21,23,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170524,2017-05-24,2017,Q2,5,May,21,24,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170525,2017-05-25,2017,Q2,5,May,21,25,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170526,2017-05-26,2017,Q2,5,May,21,26,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170527,2017-05-27,2017,Q2,5,May,21,27,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170528,2017-05-28,2017,Q2,5,May,22,28,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170529,2017-05-29,2017,Q2,5,May,22,29,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170530,2017-05-30,2017,Q2,5,May,22,30,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170531,2017-05-31,2017,Q2,5,May,22,31,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170601,2017-06-01,2017,Q2,6,June,22,1,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170602,2017-06-02,2017,Q2,6,June,22,2,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170603,2017-06-03,2017,Q2,6,June,22,3,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170604,2017-06-04,2017,Q2,6,June,23,4,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170605,2017-06-05,2017,Q2,6,June,23,5,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170606,2017-06-06,2017,Q2,6,June,23,6,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170607,2017-06-07,2017,Q2,6,June,23,7,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170608,2017-06-08,2017,Q2,6,June,23,8,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170609,2017-06-09,2017,Q2,6,June,23,9,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170610,2017-06-10,2017,Q2,6,June,23,10,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170611,2017-06-11,2017,Q2,6,June,24,11,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170612,2017-06-12,2017,Q2,6,June,24,12,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170613,2017-06-13,2017,Q2,6,June,24,13,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170614,2017-06-14,2017,Q2,6,June,24,14,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170615,2017-06-15,2017,Q2,6,June,24,15,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170616,2017-06-16,2017,Q2,6,June,24,16,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170617,2017-06-17,2017,Q2,6,June,24,17,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170618,2017-06-18,2017,Q2,6,June,25,18,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170619,2017-06-19,2017,Q2,6,June,25,19,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170620,2017-06-20,2017,Q2,6,June,25,20,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170621,2017-06-21,2017,Q2,6,June,25,21,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170622,2017-06-22,2017,Q2,6,June,25,22,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170623,2017-06-23,2017,Q2,6,June,25,23,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170624,2017-06-24,2017,Q2,6,June,25,24,Saturday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170625,2017-06-25,2017,Q2,6,June,26,25,Sunday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170626,2017-06-26,2017,Q2,6,June,26,26,Monday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170627,2017-06-27,2017,Q2,6,June,26,27,Tuesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170628,2017-06-28,2017,Q2,6,June,26,28,Wednesday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170629,2017-06-29,2017,Q2,6,June,26,29,Thursday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170630,2017-06-30,2017,Q2,6,June,26,30,Friday,"Shoulder Season (Apr-Jun, Sep-Oct)"
+20170701,2017-07-01,2017,Q3,7,July,26,1,Saturday,Peak Season (Jul-Aug)
+20170702,2017-07-02,2017,Q3,7,July,27,2,Sunday,Peak Season (Jul-Aug)
+20170703,2017-07-03,2017,Q3,7,July,27,3,Monday,Peak Season (Jul-Aug)
+20170704,2017-07-04,2017,Q3,7,July,27,4,Tuesday,Peak Season (Jul-Aug)
+20170705,2017-07-05,2017,Q3,7,July,27,5,Wednesday,Peak Season (Jul-Aug)
+20170706,2017-07-06,2017,Q3,7,July,27,6,Thursday,Peak Season (Jul-Aug)
+20170707,2017-07-07,2017,Q3,7,July,27,7,Friday,Peak Season (Jul-Aug)
+20170708,2017-07-08,2017,Q3,7,July,27,8,Saturday,Peak Season (Jul-Aug)
+20170709,2017-07-09,2017,Q3,7,July,28,9,Sunday,Peak Season (Jul-Aug)
+20170710,2017-07-10,2017,Q3,7,July,28,10,Monday,Peak Season (Jul-Aug)
+20170711,2017-07-11,2017,Q3,7,July,28,11,Tuesday,Peak Season (Jul-Aug)
+20170712,2017-07-12,2017,Q3,7,July,28,12,Wednesday,Peak Season (Jul-Aug)
+20170713,2017-07-13,2017,Q3,7,July,28,13,Thursday,Peak Season (Jul-Aug)
+20170714,2017-07-14,2017,Q3,7,July,28,14,Friday,Peak Season (Jul-Aug)
+20170715,2017-07-15,2017,Q3,7,July,28,15,Saturday,Peak Season (Jul-Aug)
+20170716,2017-07-16,2017,Q3,7,July,29,16,Sunday,Peak Season (Jul-Aug)
+20170717,2017-07-17,2017,Q3,7,July,29,17,Monday,Peak Season (Jul-Aug)
+20170718,2017-07-18,2017,Q3,7,July,29,18,Tuesday,Peak Season (Jul-Aug)
+20170719,2017-07-19,2017,Q3,7,July,29,19,Wednesday,Peak Season (Jul-Aug)
+20170720,2017-07-20,2017,Q3,7,July,29,20,Thursday,Peak Season (Jul-Aug)
+20170721,2017-07-21,2017,Q3,7,July,29,21,Friday,Peak Season (Jul-Aug)
+20170722,2017-07-22,2017,Q3,7,July,29,22,Saturday,Peak Season (Jul-Aug)
+20170723,2017-07-23,2017,Q3,7,July,30,23,Sunday,Peak Season (Jul-Aug)
+20170724,2017-07-24,2017,Q3,7,July,30,24,Monday,Peak Season (Jul-Aug)
+20170725,2017-07-25,2017,Q3,7,July,30,25,Tuesday,Peak Season (Jul-Aug)
+20170726,2017-07-26,2017,Q3,7,July,30,26,Wednesday,Peak Season (Jul-Aug)
+20170727,2017-07-27,2017,Q3,7,July,30,27,Thursday,Peak Season (Jul-Aug)
+20170728,2017-07-28,2017,Q3,7,July,30,28,Friday,Peak Season (Jul-Aug)
+20170729,2017-07-29,2017,Q3,7,July,30,29,Saturday,Peak Season (Jul-Aug)
+20170730,2017-07-30,2017,Q3,7,July,31,30,Sunday,Peak Season (Jul-Aug)
+20170731,2017-07-31,2017,Q3,7,July,31,31,Monday,Peak Season (Jul-Aug)
+20170801,2017-08-01,2017,Q3,8,August,31,1,Tuesday,Peak Season (Jul-Aug)
+20170802,2017-08-02,2017,Q3,8,August,31,2,Wednesday,Peak Season (Jul-Aug)
+20170803,2017-08-03,2017,Q3,8,August,31,3,Thursday,Peak Season (Jul-Aug)
+20170804,2017-08-04,2017,Q3,8,August,31,4,Friday,Peak Season (Jul-Aug)
+20170805,2017-08-05,2017,Q3,8,August,31,5,Saturday,Peak Season (Jul-Aug)
+20170806,2017-08-06,2017,Q3,8,August,32,6,Sunday,Peak Season (Jul-Aug)
+20170807,2017-08-07,2017,Q3,8,August,32,7,Monday,Peak Season (Jul-Aug)
+20170808,2017-08-08,2017,Q3,8,August,32,8,Tuesday,Peak Season (Jul-Aug)
+20170809,2017-08-09,2017,Q3,8,August,32,9,Wednesday,Peak Season (Jul-Aug)
+20170810,2017-08-10,2017,Q3,8,August,32,10,Thursday,Peak Season (Jul-Aug)
+20170811,2017-08-11,2017,Q3,8,August,32,11,Friday,Peak Season (Jul-Aug)
+20170812,2017-08-12,2017,Q3,8,August,32,12,Saturday,Peak Season (Jul-Aug)
+20170813,2017-08-13,2017,Q3,8,August,33,13,Sunday,Peak Season (Jul-Aug)
+20170814,2017-08-14,2017,Q3,8,August,33,14,Monday,Peak Season (Jul-Aug)
+20170815,2017-08-15,2017,Q3,8,August,33,15,Tuesday,Peak Season (Jul-Aug)
+20170816,2017-08-16,2017,Q3,8,August,33,16,Wednesday,Peak Season (Jul-Aug)
+20170817,2017-08-17,2017,Q3,8,August,33,17,Thursday,Peak Season (Jul-Aug)
+20170818,2017-08-18,2017,Q3,8,August,33,18,Friday,Peak Season (Jul-Aug)
+20170819,2017-08-19,2017,Q3,8,August,33,19,Saturday,Peak Season (Jul-Aug)
+20170820,2017-08-20,2017,Q3,8,August,34,20,Sunday,Peak Season (Jul-Aug)
+20170821,2017-08-21,2017,Q3,8,August,34,21,Monday,Peak Season (Jul-Aug)
+20170822,2017-08-22,2017,Q3,8,August,34,22,Tuesday,Peak Season (Jul-Aug)
+20170823,2017-08-23,2017,Q3,8,August,34,23,Wednesday,Peak Season (Jul-Aug)
+20170824,2017-08-24,2017,Q3,8,August,34,24,Thursday,Peak Season (Jul-Aug)
+20170825,2017-08-25,2017,Q3,8,August,34,25,Friday,Peak Season (Jul-Aug)
+20170826,2017-08-26,2017,Q3,8,August,34,26,Saturday,Peak Season (Jul-Aug)
+20170827,2017-08-27,2017,Q3,8,August,35,27,Sunday,Peak Season (Jul-Aug)
+20170828,2017-08-28,2017,Q3,8,August,35,28,Monday,Peak Season (Jul-Aug)
+20170829,2017-08-29,2017,Q3,8,August,35,29,Tuesday,Peak Season (Jul-Aug)
+20170830,2017-08-30,2017,Q3,8,August,35,30,Wednesday,Peak Season (Jul-Aug)
+20170831,2017-08-31,2017,Q3,8,August,35,31,Thursday,Peak Season (Jul-Aug)
