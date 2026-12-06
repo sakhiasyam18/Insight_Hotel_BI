@@ -15,7 +15,7 @@ Seluruh aset proyek—mulai dari **dataset mentah & bersih, skrip analisis & ETL
 
 | Berkas | Format | Keterangan |
 | :--- | :---: | :--- |
-| **[Laporan Business Intelegence_Kelompok 1.pdf](Laporan%20Business%20Intelegence_Kelompok%201.pdf)** | PDF (20 Hal.) | Laporan Proyek Akhir lengkap (Cover, BAB 1–5, gambar UI resolusi tinggi, & Lampiran) siap baca/unduh. |
+| **[Laporan Business Intelegence_Kelompok 1.pdf](Laporan%20Business%20Intelegence_Kelompok%201.pdf)** | PDF (19 Hal.) | Laporan Proyek Akhir lengkap (Cover, BAB 1–5, gambar UI resolusi tinggi, & Lampiran) format formal *Times New Roman* 12 pt siap baca/unduh. |
 | **[Laporan Business Intelegence_Kelompok 1.docx](Laporan%20Business%20Intelegence_Kelompok%201.docx)** | Word (`.docx`) | Berkas Microsoft Word sumber yang sudah terisi penuh (BAB 1.1–5.2 + Lampiran). |
 | **[docs/LAPORAN_WORD_BAB_1_2_SAMPAI_5_2.md](docs/LAPORAN_WORD_BAB_1_2_SAMPAI_5_2.md)** | Markdown | Naskah referensi BAB 1.2–5.2 untuk pratinjau langsung di GitHub. |
 | **[docs/lampiran/Lampiran_A_Audit_Kualitas_Data.csv](docs/lampiran/Lampiran_A_Audit_Kualitas_Data.csv)** | CSV | Rekapitulasi audit kualitas data (`119.390` raw → `87.396` baris fakta). |
@@ -37,7 +37,7 @@ Pastikan di komputer sudah terpasang:
 ### Langkah 2 — Unduh Repositori ke Komputer Lokal
 **Opsi A — Menggunakan Git (`git clone`):**
 ```bash
-git clone https://github.com/<username>/Insight_Hotel_BI.git
+git clone https://github.com/sakhiasyam18/Insight_Hotel_BI.git
 cd Insight_Hotel_BI
 ```
 
@@ -223,11 +223,12 @@ Insight_Hotel_BI/
 **Program Studi S1 Teknik Informatika — Departemen Teknik Elektro dan Informatika**  
 **Fakultas Teknik — Universitas Negeri Malang**
 
+- **Asyam Sakhi Maulana** (`240535600363`)
 - **Afra Naila Dhiya** (`240535607896`)
-- **Asyam Sakhi Maulana** (`2405356...`)
-- **Christian Lionel Daun Darma** (`2405356...`)
+- **Christian Lionel Daun Darma** (`240535604624`)
 
-**Dosen Pembimbing:** Muhammad Iqbal Akbar, S.ST., M.MT.
+**Dosen Pembimbing:** Muhammad Iqbal Akbar, S.ST., M.MT.  
+**Repositori GitHub:** [https://github.com/sakhiasyam18/Insight_Hotel_BI](https://github.com/sakhiasyam18/Insight_Hotel_BI)
 
 ### Referensi Dataset
 - Antonio, N., de Almeida, A., & Nunes, L. (2019). *Hotel booking demand datasets*. Data in Brief, 22, 41–49.
