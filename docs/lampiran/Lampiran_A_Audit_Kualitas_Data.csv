@@ -1,0 +1,5 @@
+Tahap,Jumlah_Baris,Jumlah_Kolom,Catatan
+Data Mentah (hotel_bookings.csv),119390,32,"Terdapat 31.994 duplikat, 1 ADR negatif (-6.38), missing company/agent/country/children"
+Deduplikasi,87396,32,31.994 baris duplikat identik dihapus (26.80%)
+Cleaning & Validasi Akhir (hotel_bookings_eda.csv),87396,33,"0 missing values, ADR negatif -> NaN, 3 ADR > $500 ditandai adr_extreme_flag"
+Fact Table Star Schema (fact_hotel_bookings.csv),87396,28,Terhubung 100% FK integrity ke 6 tabel dimensi

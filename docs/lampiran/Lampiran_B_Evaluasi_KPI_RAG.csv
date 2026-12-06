@@ -1,0 +1,19 @@
+Scope,KPI,Formula,Green_Threshold,Amber_Threshold,Red_Threshold,Nilai_Aktual,Status_RAG
+All Hotels,Cancellation Rate,(SUM(is_canceled) / COUNT(booking_key)) × 100%,< 20.0%,20.0% – 30.0%,> 30.0%,27.49%,AMBER
+All Hotels,Booking Realization Rate,(COUNT(reservation_status = 'Check-Out') / COUNT(booking_key)) × 100%,>= 80.0%,70.0% – 79.9%,< 70.0%,72.51%,AMBER
+All Hotels,Repeat Guest Rate,(SUM(is_repeated_guest) / COUNT(booking_key)) × 100%,>= 8.0%,4.0% – 7.99%,< 4.0%,3.91%,RED
+All Hotels,Realized ADR,AVG(adr) WHERE reservation_status = 'Check-Out' AND adr >= 0,>= $110.00,$90.00 – $109.99,< $90.00,$103.01,AMBER
+All Hotels,Revenue Capture Ratio,(SUM(realized_revenue) / SUM(gross_revenue)) × 100%,>= 80.0%,70.0% – 79.9%,< 70.0%,66.68%,RED
+All Hotels,No-Show Rate,(COUNT(reservation_status = 'No-Show') / COUNT(booking_key)) × 100%,< 1.0%,1.0% – 2.0%,> 2.0%,1.16%,AMBER
+City Hotel,Cancellation Rate,(SUM(is_canceled) / COUNT(booking_key)) × 100%,< 20.0%,20.0% – 30.0%,> 30.0%,30.04%,RED
+City Hotel,Booking Realization Rate,(COUNT(reservation_status = 'Check-Out') / COUNT(booking_key)) × 100%,>= 80.0%,70.0% – 79.9%,< 70.0%,69.96%,RED
+City Hotel,Repeat Guest Rate,(SUM(is_repeated_guest) / COUNT(booking_key)) × 100%,>= 8.0%,4.0% – 7.99%,< 4.0%,3.20%,RED
+City Hotel,Realized ADR,AVG(adr) WHERE reservation_status = 'Check-Out' AND adr >= 0,>= $110.00,$90.00 – $109.99,< $90.00,$109.08,AMBER
+City Hotel,Revenue Capture Ratio,(SUM(realized_revenue) / SUM(gross_revenue)) × 100%,>= 80.0%,70.0% – 79.9%,< 70.0%,64.77%,RED
+City Hotel,No-Show Rate,(COUNT(reservation_status = 'No-Show') / COUNT(booking_key)) × 100%,< 1.0%,1.0% – 2.0%,> 2.0%,1.40%,AMBER
+Resort Hotel,Cancellation Rate,(SUM(is_canceled) / COUNT(booking_key)) × 100%,< 20.0%,20.0% – 30.0%,> 30.0%,23.48%,AMBER
+Resort Hotel,Booking Realization Rate,(COUNT(reservation_status = 'Check-Out') / COUNT(booking_key)) × 100%,>= 80.0%,70.0% – 79.9%,< 70.0%,76.52%,AMBER
+Resort Hotel,Repeat Guest Rate,(SUM(is_repeated_guest) / COUNT(booking_key)) × 100%,>= 8.0%,4.0% – 7.99%,< 4.0%,5.03%,AMBER
+Resort Hotel,Realized ADR,AVG(adr) WHERE reservation_status = 'Check-Out' AND adr >= 0,>= $110.00,$90.00 – $109.99,< $90.00,$94.24,AMBER
+Resort Hotel,Revenue Capture Ratio,(SUM(realized_revenue) / SUM(gross_revenue)) × 100%,>= 80.0%,70.0% – 79.9%,< 70.0%,68.96%,RED
+Resort Hotel,No-Show Rate,(COUNT(reservation_status = 'No-Show') / COUNT(booking_key)) × 100%,< 1.0%,1.0% – 2.0%,> 2.0%,0.78%,GREEN

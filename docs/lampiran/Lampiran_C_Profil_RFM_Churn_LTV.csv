@@ -1,0 +1,313 @@
+profile_id,RFM_Segment,total_bookings,completed_stays,canceled_bookings,pre_arrival_churn_rate,repeat_rate,non_retention_churn_rate,recency_days,R_score,F_score,M_score,RFM_score,aov,realized_revenue,lost_revenue,realized_ltv_per_stay,expected_net_ltv_per_booking
+PRT | Online TA | Transient,High-Value At-Risk,9873,5465,4408,44.65,3.6,96.4,0,5,5,5,15,326.36,1783555.79,2341222.39,338.53,187.39
+FRA | Online TA | Transient,High-Value At-Risk,5479,3868,1611,29.4,0.2,99.8,0,5,5,5,15,424.27,1641063.24,809398.29,425.12,300.12
+GBR | Online TA | Transient,High-Value At-Risk,5418,3571,1847,34.09,0.33,99.67,0,5,5,5,15,404.52,1444552.07,925298.45,405.87,267.51
+PRT | Direct | Transient,Champions,5072,4108,964,19.01,10.65,89.35,0,5,5,5,15,339.72,1395584.65,472681.23,380.2,307.94
+ESP | Online TA | Transient,High-Value At-Risk,4587,2850,1737,37.87,0.5,99.5,0,5,5,5,15,413.77,1179239.41,890420.24,415.85,258.38
+DEU | Online TA | Transient,High-Value At-Risk,3308,2316,992,29.99,0.27,99.73,0,5,5,5,15,394.19,912936.29,465130.48,395.26,276.73
+GBR | Offline TA/TO | Contract,Champions,1211,1210,1,0.08,0.99,99.01,0,5,5,5,15,689.51,834302.1,674.25,696.41,695.83
+GBR | Offline TA/TO | Transient,Champions,1464,1461,3,0.2,0.68,99.32,0,5,5,5,15,455.31,665207.22,993.7,458.44,457.5
+IRL | Online TA | Transient,High-Value At-Risk,1792,1203,589,32.87,0.73,99.27,0,5,5,5,15,499.09,600411.09,320460.99,502.74,337.5
+PRT | Offline TA/TO | Transient,High-Value At-Risk,2971,1619,1352,45.51,4.81,95.19,0,5,5,5,15,331.42,536562.11,553274.98,348.17,189.73
+ITA | Online TA | Transient,High-Value At-Risk,2168,1140,1028,47.42,0.37,99.63,0,5,5,5,15,405.04,461747.63,451810.63,406.54,213.77
+BEL | Online TA | Transient,High-Value At-Risk,1334,961,373,27.96,0.3,99.7,2,4,5,5,14,424.7,408136.45,183240.55,425.98,306.87
+FRA | Offline TA/TO | Transient,Champions,1204,1201,3,0.25,0.42,99.58,8,4,5,5,14,325.66,391121.61,854.01,327.02,326.21
+NLD | Online TA | Transient,High-Value At-Risk,1314,984,330,25.11,0.3,99.7,0,5,5,5,15,381.81,375697.51,145451.31,382.97,286.79
+ESP | Direct | Transient,Champions,932,851,81,8.69,2.25,97.75,0,5,5,5,15,428.27,364461.21,47723.25,438.15,400.07
+FRA | Direct | Transient,Champions,869,788,81,9.32,1.84,98.16,4,4,5,5,14,418.56,329822.34,42081.25,426.41,386.66
+CHE | Online TA | Transient,High-Value At-Risk,1109,760,349,31.47,0.09,99.91,1,5,5,5,15,416.06,316208.45,201990.65,416.44,285.39
+DEU | Offline TA/TO | Transient,Champions,815,814,1,0.12,0.12,99.88,0,5,5,5,15,380.79,309966.99,124.0,381.26,380.79
+BRA | Online TA | Transient,High-Value At-Risk,1526,835,691,45.28,0.13,99.87,0,5,5,5,15,365.45,305148.43,332535.03,365.93,200.23
+GBR | Direct | Transient,Champions,714,636,78,10.92,3.5,96.5,0,5,5,5,15,449.49,285873.98,39408.91,465.8,414.91
+USA | Online TA | Transient,High-Value At-Risk,1277,870,407,31.87,0.55,99.45,0,5,5,5,15,299.18,260283.8,178508.6,300.83,204.95
+GBR | Groups | Transient-Party,Champions,798,790,8,1.0,1.0,99.0,5,4,5,5,14,293.48,231852.97,2817.76,296.46,293.48
+PRT | Corporate | Transient,Champions,2592,2258,334,12.89,47.49,52.51,0,5,5,5,15,101.01,228078.83,79805.88,192.37,167.58
+PRT | Offline TA/TO | Transient-Party,High-Value At-Risk,1366,884,482,35.29,1.83,98.17,4,4,5,5,14,232.95,205928.87,134083.52,237.29,153.56
+IRL | Direct | Transient,Champions,404,355,49,12.13,2.48,97.52,0,5,5,5,15,552.68,196200.09,28327.71,566.7,497.97
+SWE | Online TA | Transient,High-Value At-Risk,566,400,166,29.33,0.35,99.65,0,5,5,5,15,471.85,188741.8,84377.91,473.53,334.65
+IRL | Offline TA/TO | Transient,Champions,384,384,0,0.0,0.78,99.22,1,5,5,5,15,470.28,180589.42,0.0,473.99,473.99
+AUT | Online TA | Transient,High-Value At-Risk,572,416,156,27.27,0.17,99.83,0,5,5,5,15,418.19,173965.03,74013.22,418.92,304.67
+ESP | Offline TA/TO | Transient,Champions,613,611,2,0.33,0.49,99.51,1,5,5,5,15,281.56,172034.01,439.0,282.95,282.02
+PRT | Groups | Transient-Party,High-Value At-Risk,1509,827,682,45.2,2.25,97.75,2,5,5,5,15,205.35,169821.35,160517.73,210.08,115.13
+CN | Online TA | Transient,High-Value At-Risk,633,432,201,31.75,0.32,99.68,0,5,5,5,15,379.1,163771.48,94927.28,380.3,259.54
+PRT | Online TA | Transient-Party,Champions,600,503,97,16.17,3.67,96.33,3,4,5,5,14,323.48,162712.01,35609.41,335.8,281.51
+POL | Online TA | Transient,High-Value At-Risk,478,326,152,31.8,0.21,99.79,4,4,5,5,14,404.52,131872.35,86455.54,405.36,276.46
+DEU | Direct | Transient,Champions,338,305,33,9.76,0.89,99.11,0,5,5,5,15,414.86,126533.15,17116.71,418.58,377.71
+NOR | Online TA | Transient,High-Value At-Risk,367,232,135,36.78,0.0,100.0,2,5,5,5,15,504.2,116975.41,86541.21,504.2,318.73
+ESP | Online TA | Transient-Party,Champions,288,264,24,8.33,0.0,100.0,0,5,5,5,15,423.01,111675.74,12109.88,423.01,387.76
+RUS | Online TA | Transient,High-Value At-Risk,419,213,206,49.16,0.24,99.76,0,5,5,5,15,523.89,111589.06,126819.96,525.15,266.96
+GBR | Online TA | Transient-Party,Loyal High-Value,329,296,33,10.03,0.61,99.39,12,3,5,5,13,376.13,111334.72,15098.69,378.43,340.47
+PRT | Direct | Transient-Party,Champions,343,265,78,22.74,7.58,92.42,0,5,5,5,15,409.81,108598.82,30720.02,443.42,342.58
+USA | Direct | Transient,Champions,313,273,40,12.78,2.88,97.12,1,5,5,5,15,381.31,104098.46,18543.26,392.6,342.43
+ROU | Online TA | Transient,High-Value At-Risk,306,194,112,36.6,0.0,100.0,2,5,5,5,15,515.09,99926.95,73738.96,515.09,326.56
+FIN | Online TA | Transient,Champions,297,240,57,19.19,0.34,99.66,8,4,5,5,14,411.36,98725.49,27042.53,412.75,333.53
+FRA | Offline TA/TO | Transient-Party,Champions,343,342,1,0.29,0.0,100.0,11,4,5,5,14,278.81,95353.39,285.0,278.81,278.0
+BEL | Direct | Transient,Champions,237,214,23,9.7,2.11,97.89,3,4,5,5,14,438.15,93764.4,9921.73,447.59,404.16
+FRA | Online TA | Transient-Party,Loyal High-Value,248,232,16,6.45,0.0,100.0,12,3,5,5,13,391.19,90755.3,4910.73,391.19,365.95
+CHE | Direct | Transient,Champions,177,150,27,15.25,1.13,98.87,3,4,4,5,13,571.4,85710.03,17165.56,577.93,489.77
+DNK | Online TA | Transient,High-Value At-Risk,264,177,87,32.95,0.0,100.0,0,5,5,5,15,483.11,85511.16,50242.85,483.11,323.91
+PRT | Online TA | Contract,High-Value At-Risk,580,268,312,53.79,2.07,97.93,284,1,5,5,11,301.45,80788.46,116779.07,307.82,142.23
+DEU | Offline TA/TO | Transient-Party,Champions,315,315,0,0.0,0.0,100.0,6,4,5,5,14,254.48,80160.44,0.0,254.48,254.48
+CN | Offline TA/TO | Transient,Champions,203,202,1,0.49,0.0,100.0,1,5,5,5,15,370.94,74929.72,364.0,370.94,369.11
+BEL | Offline TA/TO | Transient,Champions,163,162,1,0.61,0.61,99.39,1,5,5,5,15,461.03,74686.68,81.0,463.87,461.03
+CHN | Online TA | Transient,High-Value At-Risk,659,279,380,57.66,0.76,99.24,1,5,5,5,15,265.06,73952.97,147195.46,267.09,113.08
+ITA | Direct | Transient,Champions,184,170,14,7.61,3.8,96.2,0,5,5,5,15,421.39,71635.63,9363.92,438.05,404.72
+PRT | Corporate | Transient-Party,Loyal High-Value,606,468,138,22.77,19.31,80.69,51,2,5,5,12,145.91,68283.87,25430.37,180.82,139.64
+DEU | Online TA | Transient-Party,Champions,193,167,26,13.47,0.0,100.0,5,4,5,5,14,376.57,62886.73,7643.49,376.57,325.84
+BRA | Direct | Transient,Champions,167,142,25,14.97,4.79,95.21,1,5,4,5,14,396.59,56315.27,12666.69,416.54,354.18
+IRL | Offline TA/TO | Contract,Champions,94,94,0,0.0,0.0,100.0,10,4,4,5,13,596.68,56088.16,0.0,596.68,596.68
+AUS | Online TA | Transient,High-Value At-Risk,255,168,87,34.12,0.39,99.61,7,4,5,5,14,333.33,55998.94,32764.46,334.64,220.47
+NLD | Direct | Transient,Champions,169,155,14,8.28,4.73,95.27,2,5,5,5,15,337.89,52372.28,6244.22,354.68,325.29
+NLD | Offline TA/TO | Transient,Champions,123,121,2,1.63,0.0,100.0,0,5,4,5,14,418.27,50610.65,756.16,418.27,411.47
+ISR | Online TA | Transient,High-Value At-Risk,278,150,128,46.04,0.36,99.64,4,4,5,5,14,334.41,50161.2,53568.57,335.62,181.09
+ITA | Offline TA/TO | Transient-Party,Champions,210,192,18,8.57,0.95,99.05,4,4,5,5,14,254.87,48935.99,4573.65,257.33,235.27
+FRA | Online TA | Contract,Loyal High-Value,144,144,0,0.0,0.0,100.0,390,1,4,5,10,336.79,48497.32,0.0,336.79,336.79
+ESP | Groups | Transient-Party,Champions,276,274,2,0.72,0.0,100.0,7,4,5,4,13,175.66,48132.17,288.0,175.66,174.39
+LUX | Online TA | Transient,High-Value At-Risk,193,95,98,50.78,1.04,98.96,0,5,4,4,13,498.46,47353.43,56595.32,503.68,247.92
+GBR | Offline TA/TO | Transient-Party,Champions,123,122,1,0.81,0.81,99.19,9,4,4,4,12,376.46,45927.99,406.0,379.54,376.46
+Unknown | Direct | Transient,Loyal High-Value,146,133,13,8.9,1.37,98.63,140,1,4,4,9,341.44,45411.64,5247.16,346.18,315.36
+DEU | Groups | Transient-Party,Champions,181,181,0,0.0,0.0,100.0,6,4,5,4,13,242.98,43978.67,0.0,242.98,242.98
+FRA | Groups | Transient-Party,Loyal High-Value,198,194,4,2.02,0.0,100.0,29,3,5,4,12,221.68,43006.11,750.0,221.68,217.2
+ITA | Groups | Transient-Party,Loyal High-Value,117,117,0,0.0,1.71,98.29,133,1,4,4,9,363.64,42545.55,0.0,369.96,369.96
+ROU | Offline TA/TO | Transient,Champions,62,62,0,0.0,0.0,100.0,3,4,4,4,12,681.18,42233.04,0.0,681.18,681.18
+BEL | Online TA | Transient-Party,Loyal High-Value,120,110,10,8.33,0.0,100.0,33,3,4,4,11,383.4,42173.81,2833.16,383.4,351.45
+ESP | Online TA | Contract,Loyal High-Value,117,117,0,0.0,0.0,100.0,609,1,4,4,9,354.72,41501.77,0.0,354.72,354.72
+PRT | Offline TA/TO | Contract,High-Value At-Risk,232,77,155,66.81,2.59,97.41,2,5,4,4,13,507.88,39107.02,112493.05,521.37,173.04
+MAR | Online TA | Transient,High-Value At-Risk,168,77,91,54.17,0.0,100.0,6,4,4,4,12,495.69,38168.18,69676.5,495.69,227.19
+POL | Offline TA/TO | Transient,Loyal High-Value,73,73,0,0.0,1.37,98.63,24,3,4,4,11,519.59,37929.89,0.0,526.8,526.8
+IRL | Online TA | Transient-Party,Champions,106,83,23,21.7,0.94,99.06,8,4,4,4,12,451.55,37478.93,11973.0,455.85,356.94
+HUN | Online TA | Transient,High-Value At-Risk,148,86,62,41.89,0.0,100.0,11,4,4,4,12,432.5,37195.03,29628.29,432.5,251.32
+IRL | Direct | Transient-Party,Champions,51,49,2,3.92,1.96,98.04,1,5,4,4,13,751.91,36843.6,1472.99,766.95,736.87
+CHE | Online TA | Transient-Party,Champions,72,66,6,8.33,0.0,100.0,4,4,4,4,12,537.76,35491.94,5723.37,537.76,492.94
+JPN | Online TA | Transient,Champions,128,104,24,18.75,0.78,99.22,0,5,4,4,13,340.67,35430.13,7843.27,343.36,278.98
+CHE | Offline TA/TO | Transient,Loyal High-Value,111,109,2,1.8,0.0,100.0,30,3,4,4,11,318.42,34707.59,441.0,318.42,312.68
+ITA | Offline TA/TO | Transient,Champions,103,102,1,0.97,0.97,99.03,2,4,4,4,12,334.4,34109.21,347.2,337.68,334.4
+ESP | Offline TA/TO | Transient-Party,Champions,120,119,1,0.83,0.83,99.17,10,4,4,4,12,283.88,33781.29,252.0,286.26,283.88
+IRL | Groups | Transient-Party,Loyal High-Value,100,95,5,5.0,0.0,100.0,78,2,4,4,10,352.27,33466.05,1374.8,352.27,334.66
+CN | Direct | Transient,Champions,107,85,22,20.56,2.8,97.2,1,5,4,4,13,391.65,33290.51,12193.04,402.95,320.1
+NLD | Online TA | Transient-Party,Loyal High-Value,107,105,2,1.87,1.87,98.13,19,3,4,4,11,315.55,33132.95,346.5,321.56,315.55
+FRA | Direct | Transient-Party,Loyal High-Value,70,68,2,2.86,2.86,97.14,14,3,4,4,11,473.2,32177.37,592.1,487.11,473.2
+ARG | Online TA | Transient,High-Value At-Risk,138,89,49,35.51,0.0,100.0,15,3,4,4,11,341.6,30402.06,22472.35,341.6,220.3
+AUT | Offline TA/TO | Transient,Champions,98,98,0,0.0,0.0,100.0,1,5,4,4,13,298.21,29224.58,0.0,298.21,298.21
+ITA | Online TA | Transient-Party,Champions,115,103,12,10.43,0.87,99.13,4,4,4,4,12,281.36,28980.22,3242.66,283.83,254.21
+CN | Groups | Transient-Party,Loyal High-Value,65,65,0,0.0,0.0,100.0,61,2,4,4,10,437.69,28449.94,0.0,437.69,437.69
+SWE | Groups | Transient-Party,Loyal High-Value,59,59,0,0.0,0.0,100.0,109,1,4,4,9,478.46,28228.92,0.0,478.46,478.46
+AGO | Direct | Transient,High-Value At-Risk,116,72,44,37.93,11.21,88.79,7,4,4,4,12,373.97,26925.86,71045.47,421.17,261.42
+POL | Direct | Transient,Champions,69,61,8,11.59,2.9,97.1,0,5,4,4,13,433.69,26454.98,5792.41,446.63,394.85
+AUT | Groups | Transient-Party,Loyal High-Value,86,86,0,0.0,0.0,100.0,49,2,4,4,10,303.03,26060.22,0.0,303.03,303.03
+AGO | Online TA | Transient,At-Risk (High Cancel),193,46,147,76.17,2.59,97.41,6,4,3,4,11,550.53,25324.42,192785.35,565.17,134.7
+IND | Online TA | Transient,High-Value At-Risk,107,75,32,29.91,0.0,100.0,22,3,4,4,11,326.48,24486.03,18335.04,326.48,228.84
+GBR | Direct | Transient-Party,Loyal High-Value,75,70,5,6.67,5.33,94.67,19,3,4,4,11,345.49,24184.6,3913.46,364.96,340.63
+ESP | Direct | Transient-Party,Loyal High-Value,56,55,1,1.79,0.0,100.0,22,3,4,4,11,425.21,23386.54,95.0,425.21,417.62
+DEU | Online TA | Contract,Loyal High-Value,65,65,0,0.0,0.0,100.0,364,1,4,4,9,351.7,22860.36,0.0,351.7,351.7
+DNK | Direct | Transient,Core / Steady,38,36,2,5.26,2.63,97.37,14,3,3,4,10,616.81,22205.15,1192.0,633.48,600.14
+DEU | Offline TA/TO | Contract,Core / Steady,27,27,0,0.0,0.0,100.0,121,1,3,4,8,796.02,21492.58,0.0,796.02,796.02
+GBR | Online TA | Contract,Loyal High-Value,60,60,0,0.0,0.0,100.0,403,1,4,4,9,357.04,21422.15,0.0,357.04,357.04
+BRA | Online TA | Transient-Party,Champions,74,65,9,12.16,2.7,97.3,6,4,4,4,12,327.38,21279.84,3423.56,336.48,295.55
+GBR | Offline TA/TO | Group,Recent Promising,33,33,0,0.0,15.15,84.85,1,5,3,4,12,641.86,21181.38,0.0,756.48,756.48
+CZE | Online TA | Transient,High-Value At-Risk,87,55,32,36.78,0.0,100.0,10,4,4,4,12,378.21,20801.3,15278.76,378.21,239.1
+SWE | Direct | Transient,Loyal High-Value,65,56,9,13.85,6.15,93.85,18,3,4,4,11,370.11,20726.14,5037.36,394.38,339.77
+TUR | Online TA | Transient,High-Value At-Risk,156,61,95,60.9,0.0,100.0,0,5,4,4,13,337.28,20574.31,44273.54,337.28,131.89
+NOR | Direct | Transient,Core / Steady,46,41,5,10.87,4.35,95.65,22,3,3,4,10,476.95,19554.78,3479.52,498.63,444.43
+Unknown | Online TA | Transient,Loyal High-Value,66,66,0,0.0,0.0,100.0,140,1,4,4,9,280.81,18533.39,0.0,280.81,280.81
+PRT | Aviation | Transient,High-Value At-Risk,90,57,33,36.67,32.22,67.78,23,3,4,4,11,306.43,17466.66,11700.0,452.11,286.34
+BRA | Offline TA/TO | Transient,Loyal High-Value,62,62,0,0.0,0.0,100.0,27,3,4,4,11,278.56,17270.77,0.0,278.56,278.56
+BEL | Online TA | Contract,Core / Steady,47,47,0,0.0,0.0,100.0,376,1,3,4,8,366.14,17208.76,0.0,366.14,366.14
+FIN | Direct | Transient,Core / Steady,51,48,3,5.88,1.96,98.04,32,3,3,4,10,357.08,17139.63,1804.9,364.22,342.79
+USA | Offline TA/TO | Transient,Champions,67,63,4,5.97,0.0,100.0,2,5,4,4,13,266.78,16807.42,1563.6,266.78,250.86
+NOR | Offline TA/TO | Transient,Core / Steady,25,25,0,0.0,0.0,100.0,62,2,3,4,9,670.35,16758.86,0.0,670.35,670.35
+BRA | Offline TA/TO | Transient-Party,Loyal High-Value,58,58,0,0.0,0.0,100.0,245,1,4,4,9,286.28,16604.44,0.0,286.28,286.28
+POL | Offline TA/TO | Contract,Recent Promising,18,18,0,0.0,0.0,100.0,7,4,2,4,10,914.46,16460.34,0.0,914.46,914.46
+USA | Groups | Transient-Party,Champions,57,57,0,0.0,0.0,100.0,4,4,4,4,12,288.04,16418.19,0.0,288.04,288.04
+ITA | Online TA | Contract,Core / Steady,40,40,0,0.0,0.0,100.0,549,1,3,4,8,404.83,16193.3,0.0,404.83,404.83
+IRL | Offline TA/TO | Transient-Party,Core / Steady,46,46,0,0.0,0.0,100.0,36,3,3,4,10,349.66,16084.49,0.0,349.66,349.66
+BEL | Groups | Transient-Party,Loyal High-Value,59,59,0,0.0,1.69,98.31,96,2,4,4,10,272.21,16060.39,0.0,276.9,276.9
+HRV | Online TA | Transient,At-Risk (High Cancel),61,38,23,37.7,0.0,100.0,4,4,3,4,11,421.25,16007.37,13155.12,421.25,262.42
+FRA | Corporate | Transient,Champions,99,94,5,5.05,38.38,61.62,1,5,4,4,13,170.27,16005.75,695.0,276.35,262.39
+AUT | Direct | Transient,Recent Promising,45,43,2,4.44,0.0,100.0,4,4,3,3,10,369.37,15882.78,686.0,369.37,352.95
+EST | Online TA | Transient,At-Risk (High Cancel),53,35,18,33.96,0.0,100.0,38,2,3,3,8,448.37,15692.88,11870.64,448.37,296.09
+IRN | Online TA | Transient,Core / Steady,50,36,14,28.0,0.0,100.0,15,3,3,3,9,423.88,15259.64,9975.24,423.88,305.19
+NLD | Groups | Transient-Party,Loyal High-Value,63,62,1,1.59,1.59,98.41,113,1,4,3,8,245.72,15234.9,141.0,249.69,245.72
+NLD | Online TA | Contract,Hibernating / Low-Yield,39,39,0,0.0,0.0,100.0,627,1,3,3,7,387.07,15095.58,0.0,387.07,387.07
+ROU | Direct | Transient,Core / Steady,31,25,6,19.35,0.0,100.0,18,3,3,3,9,603.11,15077.72,3158.93,603.11,486.38
+GRC | Online TA | Transient,At-Risk (High Cancel),61,31,30,49.18,0.0,100.0,0,5,3,3,11,485.61,15054.06,14085.07,485.61,246.79
+BGR | Online TA | Transient,Recent Promising,46,37,9,19.57,0.0,100.0,4,4,3,3,10,405.83,15015.59,4431.06,405.83,326.43
+SWE | Offline TA/TO | Transient,Core / Steady,41,41,0,0.0,4.88,95.12,14,3,3,3,9,363.48,14902.59,0.0,382.12,382.12
+GBR | Corporate | Transient-Party,Loyal High-Value,67,67,0,0.0,1.49,98.51,85,2,4,3,9,222.32,14895.26,0.0,225.69,225.69
+ESP | Offline TA/TO | Contract,Hibernating / Low-Yield,40,40,0,0.0,2.5,97.5,566,1,3,3,7,371.53,14861.09,0.0,381.05,381.05
+CN | Offline TA/TO | Transient-Party,Core / Steady,37,37,0,0.0,0.0,100.0,25,3,3,3,9,396.5,14670.65,0.0,396.5,396.5
+RUS | Direct | Transient,Core / Steady,38,30,8,21.05,5.26,94.74,19,3,3,3,9,488.74,14662.17,7758.9,515.89,407.28
+USA | Offline TA/TO | Transient-Party,Recent Promising,41,41,0,0.0,0.0,100.0,8,4,3,3,10,351.37,14406.01,0.0,351.37,351.37
+ESP | Corporate | Transient,Loyal High-Value,97,95,2,2.06,26.8,73.2,22,3,4,3,10,148.03,14062.87,205.0,202.24,198.07
+LUX | Direct | Transient,Core / Steady,25,23,2,8.0,0.0,100.0,12,3,3,3,9,607.44,13971.17,475.2,607.44,558.85
+JPN | Direct | Transient,Recent Promising,21,21,0,0.0,4.76,95.24,1,5,2,3,10,658.86,13836.0,0.0,691.8,691.8
+DZA | Online TA | Transient,At-Risk (High Cancel),51,31,20,39.22,0.0,100.0,13,3,3,3,9,445.98,13825.36,14889.63,445.98,271.09
+NOR | Online TA | Transient-Party,Core / Steady,38,33,5,13.16,0.0,100.0,30,3,3,3,9,412.58,13614.99,2899.8,412.58,358.29
+PRT | Groups | Transient,At-Risk (High Cancel),672,101,571,84.97,0.6,99.4,12,4,4,3,11,133.04,13436.89,135080.61,133.84,20.12
+AUT | Online TA | Transient-Party,Core / Steady,40,30,10,25.0,0.0,100.0,50,2,3,3,8,436.02,13080.57,5278.17,436.02,327.01
+LTU | Online TA | Transient,Recent Promising,38,32,6,15.79,0.0,100.0,9,4,3,3,10,406.72,13014.94,2274.1,406.72,342.5
+PRT | Direct | Group,Loyal High-Value,72,55,17,23.61,36.11,63.89,12,3,4,3,10,235.64,12959.96,2353.6,368.82,281.74
+AUT | Corporate | Transient-Party,Hibernating / Low-Yield,33,33,0,0.0,0.0,100.0,150,1,3,3,7,381.84,12600.6,0.0,381.84,381.84
+POL | Online TA | Transient-Party,Core / Steady,29,27,2,6.9,0.0,100.0,37,2,3,3,8,464.48,12540.83,970.88,464.48,432.44
+MEX | Online TA | Transient,Recent Promising,48,39,9,18.75,0.0,100.0,4,4,3,3,10,320.64,12505.1,3186.69,320.64,260.52
+NLD | Offline TA/TO | Contract,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,383,1,2,3,6,732.03,12444.45,0.0,732.03,732.03
+DEU | Groups | Contract,Hibernating / Low-Yield,18,18,0,0.0,0.0,100.0,136,1,2,3,6,669.5,12051.01,0.0,669.5,669.5
+USA | Online TA | Transient-Party,Core / Steady,51,43,8,15.69,0.0,100.0,36,3,3,3,9,277.05,11913.14,2283.48,277.05,233.59
+CHN | Online TA | Transient-Party,Core / Steady,54,46,8,14.81,0.0,100.0,28,3,3,3,9,258.64,11897.62,3314.4,258.64,220.33
+NZL | Online TA | Transient,Core / Steady,42,38,4,9.52,0.0,100.0,14,3,3,3,9,307.44,11682.76,1199.02,307.44,278.16
+SWE | Online TA | Transient-Party,Recent Promising,32,30,2,6.25,0.0,100.0,0,5,3,3,11,374.22,11226.47,1138.51,374.22,350.83
+KOR | Online TA | Transient,At-Risk (High Cancel),93,50,43,46.24,1.08,98.92,18,3,4,3,10,222.14,11106.95,12866.54,224.55,120.73
+GBR | Groups | Transient,Core / Steady,51,44,7,13.73,1.96,98.04,83,2,3,3,8,251.87,11082.46,4238.05,256.91,221.65
+FRA | Corporate | Transient-Party,Loyal High-Value,55,49,6,10.91,0.0,100.0,65,2,4,3,9,224.32,10991.6,890.0,224.32,199.85
+BEL | Direct | Transient-Party,Core / Steady,31,31,0,0.0,0.0,100.0,16,3,3,3,9,354.36,10985.14,0.0,354.36,354.36
+DEU | Direct | Transient-Party,Core / Steady,35,34,1,2.86,5.71,94.29,79,2,3,3,8,321.4,10927.51,283.5,340.88,331.14
+CN | Online TA | Transient-Party,Core / Steady,23,23,0,0.0,0.0,100.0,26,3,3,3,9,474.56,10914.9,0.0,474.56,474.56
+DNK | Online TA | Transient-Party,Core / Steady,22,20,2,9.09,0.0,100.0,21,3,2,3,8,539.25,10785.0,519.75,539.25,490.23
+AUS | Direct | Transient,Recent Promising,40,36,4,10.0,0.0,100.0,11,4,3,3,10,298.4,10742.33,1224.9,298.4,268.56
+NLD | Offline TA/TO | Transient-Party,Recent Promising,32,31,1,3.12,0.0,100.0,11,4,3,3,10,345.9,10722.86,218.0,345.9,335.09
+ITA | Direct | Transient-Party,Hibernating / Low-Yield,33,32,1,3.03,21.21,78.79,112,1,3,3,7,335.02,10720.5,323.0,425.21,412.33
+ISR | Groups | Transient-Party,Loyal High-Value,59,59,0,0.0,0.0,100.0,69,2,4,3,9,176.48,10412.56,0.0,176.48,176.48
+CHN | Direct | Transient,Recent Promising,48,44,4,8.33,6.25,93.75,4,4,3,3,10,236.44,10403.15,1303.39,252.2,231.18
+FRA | Offline TA/TO | Contract,Core / Steady,30,30,0,0.0,0.0,100.0,34,3,3,3,9,344.67,10340.12,0.0,344.67,344.67
+FRA | Offline TA/TO | Group,Recent Promising,40,40,0,0.0,0.0,100.0,6,4,3,3,10,253.84,10153.51,0.0,253.84,253.84
+HUN | Online TA | Transient-Party,Core / Steady,13,13,0,0.0,0.0,100.0,15,3,2,3,8,778.34,10118.4,0.0,778.34,778.34
+PRT | Offline TA/TO | Group,Loyal High-Value,77,54,23,29.87,46.75,53.25,0,5,4,3,12,186.44,10067.54,7254.4,350.14,245.55
+Unknown | Corporate | Transient,Loyal High-Value,171,158,13,7.6,0.58,99.42,136,1,5,3,9,62.9,9938.1,1233.0,63.27,58.46
+LTU | Offline TA/TO | Transient,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,247,1,2,3,6,550.79,9363.38,0.0,550.79,550.79
+EST | Offline TA/TO | Transient,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,87,2,2,3,7,659.81,9237.4,0.0,659.81,659.81
+SWE | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,33,33,0,0.0,0.0,100.0,245,1,3,3,7,275.14,9079.73,0.0,275.14,275.14
+MAR | Direct | Transient,At-Risk (High Cancel),29,20,9,31.03,3.45,96.55,24,3,2,3,8,452.69,9053.7,5099.99,468.85,323.35
+ZAF | Online TA | Transient,At-Risk (High Cancel),54,28,26,48.15,0.0,100.0,0,5,3,3,11,309.11,8654.96,8364.39,309.11,160.28
+SVK | Online TA | Transient,Recent Promising,34,24,10,29.41,0.0,100.0,3,4,3,3,10,356.88,8565.15,5991.86,356.88,251.92
+SRB | Online TA | Transient,Hibernating / Low-Yield,21,18,3,14.29,0.0,100.0,38,2,2,3,7,461.47,8306.47,1426.47,461.47,395.55
+ITA | Aviation | Transient,Hibernating / Low-Yield,20,19,1,5.0,30.0,70.0,59,2,2,3,7,435.98,8283.7,330.0,622.83,591.69
+UKR | Online TA | Transient,At-Risk (High Cancel),43,23,20,46.51,0.0,100.0,31,3,3,3,9,357.51,8222.83,12465.73,357.51,191.23
+ROU | Offline TA/TO | Transient-Party,Recent Promising,20,20,0,0.0,0.0,100.0,2,5,2,3,10,401.75,8034.91,0.0,401.75,401.75
+MOZ | Online TA | Transient,At-Risk (High Cancel),32,16,16,50.0,0.0,100.0,3,4,2,3,9,501.5,8023.97,12470.51,501.5,250.75
+CHL | Online TA | Transient,At-Risk (High Cancel),39,23,16,41.03,0.0,100.0,5,4,2,3,9,340.72,7836.48,7054.44,340.72,200.94
+AUS | Groups | Transient-Party,Recent Promising,21,21,0,0.0,0.0,100.0,5,4,2,3,9,365.19,7669.07,0.0,365.19,365.19
+TWN | Online TA | Transient,Hibernating / Low-Yield,32,19,13,40.62,0.0,100.0,32,3,2,2,7,401.22,7623.2,4569.05,401.22,238.22
+RUS | Offline TA/TO | Transient,Hibernating / Low-Yield,20,20,0,0.0,0.0,100.0,37,2,2,2,6,374.01,7480.11,0.0,374.01,374.01
+GRC | Aviation | Transient,Hibernating / Low-Yield,12,12,0,0.0,16.67,83.33,78,2,1,2,5,604.5,7254.0,0.0,725.4,725.4
+ISR | Direct | Transient,Core / Steady,23,19,4,17.39,0.0,100.0,6,4,2,2,8,381.06,7240.14,2297.39,381.06,314.79
+ISL | Online TA | Transient,Hibernating / Low-Yield,15,11,4,26.67,6.67,93.33,30,3,1,2,6,656.95,7226.49,2119.4,703.88,516.18
+AUS | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,18,18,0,0.0,0.0,100.0,19,3,2,2,7,394.33,7098.01,0.0,394.33,394.33
+BEL | Offline TA/TO | Transient-Party,Core / Steady,24,24,0,0.0,0.0,100.0,10,4,3,2,9,294.48,7067.53,0.0,294.48,294.48
+LVA | Online TA | Transient,Hibernating / Low-Yield,29,22,7,24.14,0.0,100.0,17,3,2,2,7,320.19,7044.18,5133.29,320.19,242.9
+URY | Online TA | Transient,Hibernating / Low-Yield,23,14,9,39.13,0.0,100.0,15,3,2,2,7,495.84,6941.83,4562.71,495.84,301.82
+FRA | Aviation | Transient,Hibernating / Low-Yield,10,10,0,0.0,10.0,90.0,69,2,1,2,5,693.1,6931.0,0.0,770.11,770.11
+POL | Online TA | Contract,Hibernating / Low-Yield,18,18,0,0.0,0.0,100.0,636,1,2,2,5,379.04,6822.72,0.0,379.04,379.04
+NLD | Direct | Transient-Party,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,27,3,2,2,7,485.99,6803.9,0.0,485.99,485.99
+SVN | Online TA | Transient,Hibernating / Low-Yield,25,18,7,28.0,0.0,100.0,65,2,2,2,6,376.8,6782.46,5430.94,376.8,271.3
+BEL | Aviation | Transient,Hibernating / Low-Yield,19,18,1,5.26,26.32,73.68,70,2,2,2,6,375.5,6759.0,395.0,509.61,482.79
+FIN | Offline TA/TO | Transient,Hibernating / Low-Yield,23,23,0,0.0,0.0,100.0,53,2,3,2,7,292.99,6738.88,0.0,292.99,292.99
+SWE | Online TA | Contract,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,524,1,2,2,5,390.81,6643.82,0.0,390.81,390.81
+AUT | Offline TA/TO | Transient-Party,Core / Steady,27,27,0,0.0,0.0,100.0,6,4,3,2,9,245.53,6629.32,0.0,245.53,245.53
+DNK | Offline TA/TO | Transient,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,28,3,2,2,7,473.48,6628.68,0.0,473.48,473.48
+ITA | Corporate | Transient,Hibernating / Low-Yield,23,23,0,0.0,0.0,100.0,121,1,3,2,6,277.55,6383.74,0.0,277.55,277.55
+POL | Groups | Transient-Party,Hibernating / Low-Yield,30,30,0,0.0,0.0,100.0,109,1,3,2,6,208.23,6247.0,0.0,208.23,208.23
+COL | Online TA | Transient,At-Risk (High Cancel),47,24,23,48.94,0.0,100.0,9,4,3,2,9,260.05,6241.24,8041.74,260.05,132.79
+CHE | Direct | Transient-Party,Hibernating / Low-Yield,18,18,0,0.0,0.0,100.0,47,2,2,2,6,344.2,6195.59,0.0,344.2,344.2
+ESP | Groups | Transient,Hibernating / Low-Yield,39,31,8,20.51,2.56,97.44,189,1,3,2,6,198.1,6141.0,1994.4,203.31,161.61
+RUS | Online TA | Contract,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,609,1,2,2,5,346.44,5889.48,0.0,346.44,346.44
+ESP | Corporate | Transient-Party,Hibernating / Low-Yield,40,40,0,0.0,10.0,90.0,65,2,3,2,7,146.18,5847.4,0.0,162.43,162.43
+CHE | Groups | Transient-Party,Hibernating / Low-Yield,16,16,0,0.0,0.0,100.0,235,1,2,2,5,365.06,5841.0,0.0,365.06,365.06
+PRT | Online TA | Group,Core / Steady,61,54,7,11.48,59.02,40.98,12,4,4,2,10,103.15,5569.86,2724.63,251.68,222.79
+CYP | Groups | Transient-Party,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,225,1,1,2,4,556.76,5567.65,0.0,556.76,556.76
+CHE | Online TA | Contract,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,524,1,2,2,5,327.33,5564.69,0.0,327.33,327.33
+GBR | Corporate | Transient,Hibernating / Low-Yield,26,26,0,0.0,3.85,96.15,39,2,3,2,7,211.04,5487.0,0.0,219.48,219.48
+ITA | Corporate | Transient-Party,Hibernating / Low-Yield,24,24,0,0.0,4.17,95.83,68,2,3,2,7,222.36,5336.76,0.0,232.03,232.03
+BRA | Groups | Transient-Party,Hibernating / Low-Yield,25,25,0,0.0,0.0,100.0,109,1,3,2,6,212.1,5302.44,0.0,212.1,212.1
+Unknown | Offline TA/TO | Transient,Hibernating / Low-Yield,26,23,3,11.54,0.0,100.0,123,1,3,2,6,229.77,5284.67,435.0,229.77,203.26
+ARG | Offline TA/TO | Transient,Hibernating / Low-Yield,12,12,0,0.0,0.0,100.0,27,3,1,2,6,437.71,5252.49,0.0,437.71,437.71
+EGY | Online TA | Transient,Hibernating / Low-Yield,21,11,10,47.62,0.0,100.0,20,3,1,2,6,468.36,5151.98,6361.86,468.36,245.33
+USA | Online TA | Contract,Hibernating / Low-Yield,16,16,0,0.0,0.0,100.0,609,1,2,2,5,321.48,5143.61,0.0,321.48,321.48
+HUN | Direct | Transient,Hibernating / Low-Yield,14,11,3,21.43,0.0,100.0,32,3,1,2,6,460.89,5069.78,1973.7,460.89,362.13
+POL | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,16,16,0,0.0,0.0,100.0,134,1,2,2,5,313.87,5021.9,0.0,313.87,313.87
+LBN | Online TA | Transient,Core / Steady,20,13,7,35.0,0.0,100.0,3,4,2,2,8,385.03,5005.33,3378.08,385.03,250.27
+CHE | Offline TA/TO | Transient-Party,Core / Steady,19,19,0,0.0,0.0,100.0,6,4,2,2,8,257.95,4901.11,0.0,257.95,257.95
+DEU | Corporate | Transient-Party,Hibernating / Low-Yield,26,26,0,0.0,0.0,100.0,65,2,3,2,7,188.49,4900.79,0.0,188.49,188.49
+BRA | Online TA | Contract,Hibernating / Low-Yield,12,12,0,0.0,0.0,100.0,613,1,1,2,4,407.1,4885.26,0.0,407.1,407.1
+GBR | Online TA | Group,Hibernating / Low-Yield,21,21,0,0.0,28.57,71.43,51,2,2,2,6,230.98,4850.55,0.0,323.37,323.37
+RUS | Online TA | Transient-Party,Hibernating / Low-Yield,19,13,6,31.58,0.0,100.0,33,3,2,2,7,371.64,4831.28,936.88,371.64,254.28
+BRA | Direct | Transient-Party,Hibernating / Low-Yield,19,17,2,10.53,0.0,100.0,38,2,2,2,6,281.01,4777.15,1004.08,281.01,251.43
+SRB | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,22,22,0,0.0,0.0,100.0,433,1,2,2,5,215.0,4730.0,0.0,215.0,215.0
+ARG | Direct | Transient-Party,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,39,2,1,2,5,465.34,4653.45,0.0,465.34,465.34
+USA | Corporate | Transient,Hibernating / Low-Yield,14,14,0,0.0,7.14,92.86,172,1,2,2,5,324.02,4536.28,0.0,348.94,348.94
+LUX | Offline TA/TO | Transient,Hibernating / Low-Yield,16,15,1,6.25,6.25,93.75,78,2,2,2,6,301.77,4526.5,99.0,321.88,301.77
+FIN | Online TA | Transient-Party,Hibernating / Low-Yield,14,12,2,14.29,0.0,100.0,62,2,1,2,5,361.02,4332.28,818.15,361.02,309.45
+SGP | Online TA | Transient,Hibernating / Low-Yield,22,12,10,45.45,0.0,100.0,66,2,1,2,5,356.92,4283.08,2903.31,356.92,194.69
+THA | Online TA | Transient,Hibernating / Low-Yield,31,16,15,48.39,0.0,100.0,17,3,2,2,7,263.33,4213.32,8919.48,263.33,135.91
+KOR | Direct | Transient,Hibernating / Low-Yield,11,11,0,0.0,0.0,100.0,11,4,1,2,7,378.16,4159.78,0.0,378.16,378.16
+BEL | Corporate | Transient-Party,Hibernating / Low-Yield,18,17,1,5.56,0.0,100.0,65,2,2,2,6,242.94,4130.0,0.0,242.94,229.44
+TUR | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,14,14,0,0.0,28.57,71.43,221,1,2,2,5,293.36,4107.0,0.0,410.7,410.7
+PHL | Online TA | Transient,Hibernating / Low-Yield,25,10,15,60.0,0.0,100.0,24,3,1,2,6,406.48,4064.79,6260.5,406.48,162.59
+ROU | Online TA | Transient-Party,Hibernating / Low-Yield,15,15,0,0.0,0.0,100.0,111,1,2,2,5,265.79,3986.9,0.0,265.79,265.79
+CYP | Online TA | Transient,Hibernating / Low-Yield,22,13,9,40.91,0.0,100.0,11,4,1,2,7,305.56,3972.3,2910.15,305.56,180.56
+IRL | Groups | Transient,Hibernating / Low-Yield,11,11,0,0.0,0.0,100.0,115,1,1,2,4,356.96,3926.6,0.0,356.96,356.96
+ISR | Online TA | Transient-Party,Hibernating / Low-Yield,16,15,1,6.25,0.0,100.0,29,3,2,2,7,261.31,3919.7,85.5,261.31,244.98
+MOZ | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,13,13,0,0.0,0.0,100.0,110,1,2,2,5,298.22,3876.9,0.0,298.22,298.22
+DEU | Groups | Transient,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,99,2,2,2,6,223.32,3796.5,0.0,223.32,223.32
+RUS | Groups | Transient-Party,Hibernating / Low-Yield,17,17,0,0.0,0.0,100.0,114,1,2,1,4,216.29,3676.99,0.0,216.29,216.29
+FRA | Groups | Transient,Hibernating / Low-Yield,26,22,4,15.38,0.0,100.0,174,1,2,1,4,167.0,3674.0,662.8,167.0,141.31
+KWT | Online TA | Transient,Hibernating / Low-Yield,15,9,6,40.0,0.0,100.0,0,5,1,1,7,399.31,3593.82,3233.0,399.31,239.59
+RUS | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,12,12,0,0.0,0.0,100.0,107,1,1,1,3,297.75,3573.0,0.0,297.75,297.75
+HRV | Direct | Transient,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,41,2,1,1,4,355.62,3556.15,0.0,355.62,355.62
+CHL | Online TA | Transient-Party,Hibernating / Low-Yield,11,11,0,0.0,0.0,100.0,189,1,1,1,3,320.41,3524.48,0.0,320.41,320.41
+KAZ | Online TA | Transient,Hibernating / Low-Yield,14,9,5,35.71,0.0,100.0,51,2,1,1,4,391.34,3522.1,4214.4,391.34,251.58
+ARG | Online TA | Transient-Party,Hibernating / Low-Yield,10,9,1,10.0,0.0,100.0,89,2,1,1,4,388.89,3500.0,270.0,388.89,350.0
+GRC | Direct | Transient,Hibernating / Low-Yield,12,11,1,8.33,8.33,91.67,145,1,1,1,3,312.5,3437.49,237.6,340.91,312.5
+ARG | Direct | Transient,Hibernating / Low-Yield,16,15,1,6.25,0.0,100.0,39,2,2,1,5,225.84,3387.54,522.99,225.84,211.72
+NOR | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,13,13,0,0.0,0.0,100.0,10,4,2,1,7,260.27,3383.47,0.0,260.27,260.27
+PRT | Groups | Contract,Hibernating / Low-Yield,41,3,38,92.68,2.44,97.56,144,1,1,1,3,1120.0,3360.0,5547.0,1148.0,84.0
+BRA | Corporate | Transient-Party,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,169,1,2,1,4,235.21,3293.0,0.0,235.21,235.21
+TUN | Online TA | Transient,Hibernating / Low-Yield,27,11,16,59.26,0.0,100.0,60,2,1,1,4,295.14,3246.53,8872.13,295.14,120.24
+CRI | Online TA | Transient,Hibernating / Low-Yield,14,13,1,7.14,0.0,100.0,84,2,1,1,4,249.02,3237.24,380.7,249.02,231.23
+AUS | Offline TA/TO | Transient,Hibernating / Low-Yield,16,16,0,0.0,0.0,100.0,47,2,2,1,5,201.24,3219.76,0.0,201.24,201.24
+DNK | Groups | Transient-Party,Hibernating / Low-Yield,13,13,0,0.0,0.0,100.0,113,1,1,1,3,244.46,3178.0,0.0,244.46,244.46
+AUT | Online TA | Contract,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,424,1,1,1,3,314.42,3144.19,0.0,314.42,314.42
+USA | Corporate | Transient-Party,Hibernating / Low-Yield,13,13,0,0.0,7.69,92.31,68,2,2,1,5,241.4,3138.24,0.0,261.52,261.52
+PER | Online TA | Transient,Hibernating / Low-Yield,15,10,5,33.33,6.67,93.33,76,2,1,1,4,310.7,3106.96,2179.46,332.89,221.93
+BLR | Online TA | Transient,Hibernating / Low-Yield,13,6,7,53.85,0.0,100.0,0,5,1,1,7,505.01,3030.08,4591.6,505.01,233.08
+NGA | Online TA | Transient,Hibernating / Low-Yield,20,7,13,65.0,0.0,100.0,54,2,1,1,4,423.06,2961.4,7007.67,423.06,148.07
+ECU | Online TA | Transient,Hibernating / Low-Yield,12,9,3,25.0,0.0,100.0,16,3,1,1,5,326.08,2934.7,1499.0,326.08,244.56
+SAU | Online TA | Transient,Hibernating / Low-Yield,38,9,29,76.32,0.0,100.0,0,5,1,1,7,323.14,2908.3,23644.77,323.14,76.53
+FRA | Online TA | Group,Hibernating / Low-Yield,11,11,0,0.0,27.27,72.73,59,2,1,1,4,262.55,2888.04,0.0,361.0,361.0
+DEU | Online TA | Group,Hibernating / Low-Yield,12,12,0,0.0,16.67,83.33,50,2,1,1,4,236.85,2842.24,0.0,284.22,284.22
+GEO | Online TA | Transient,Hibernating / Low-Yield,16,2,14,87.5,0.0,100.0,24,3,1,1,5,1378.19,2756.38,11676.22,1378.19,172.27
+MYS | Online TA | Transient,Hibernating / Low-Yield,13,10,3,23.08,0.0,100.0,19,3,1,1,5,274.42,2744.18,718.0,274.42,211.09
+BRA | Online TA | Group,Hibernating / Low-Yield,11,11,0,0.0,0.0,100.0,52,2,1,1,4,248.68,2735.43,0.0,248.68,248.68
+AUT | Aviation | Transient,Hibernating / Low-Yield,15,13,2,13.33,40.0,60.0,52,2,1,1,4,210.38,2735.0,95.0,350.64,303.89
+POL | Corporate | Transient-Party,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,66,2,2,1,5,183.8,2573.13,0.0,183.8,183.8
+TUR | Groups | Transient-Party,Hibernating / Low-Yield,11,11,0,0.0,0.0,100.0,114,1,1,1,3,232.76,2560.32,0.0,232.76,232.76
+CZE | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,296,1,1,1,3,250.6,2506.0,0.0,250.6,250.6
+CHN | Groups | Transient-Party,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,110,1,2,1,4,178.36,2497.0,0.0,178.36,178.36
+DEU | Corporate | Transient,Hibernating / Low-Yield,13,13,0,0.0,0.0,100.0,2,4,1,1,6,184.69,2401.0,0.0,184.69,184.69
+SWE | Corporate | Transient-Party,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,66,2,1,1,4,228.2,2282.0,0.0,228.2,228.2
+PRT | Complementary | Transient,Core / Steady,607,525,82,13.51,34.27,65.73,0,5,5,1,11,4.28,2245.0,269.99,6.51,5.63
+GBR | Direct | Group,Hibernating / Low-Yield,12,11,1,8.33,41.67,58.33,157,1,1,1,3,203.39,2237.31,3039.96,348.67,319.62
+RUS | Corporate | Transient-Party,Hibernating / Low-Yield,11,9,2,18.18,0.0,100.0,134,1,1,1,3,245.56,2210.0,186.0,245.56,200.91
+PRT | Corporate | Contract,Hibernating / Low-Yield,18,14,4,22.22,0.0,100.0,659,1,2,1,4,156.3,2188.2,703.0,156.3,121.57
+IND | Direct | Transient,Hibernating / Low-Yield,11,9,2,18.18,0.0,100.0,103,2,1,1,4,242.32,2180.85,813.85,242.32,198.26
+PRT | Corporate | Group,Hibernating / Low-Yield,23,18,5,21.74,43.48,56.52,15,3,2,1,6,116.46,2096.2,1267.0,206.04,161.25
+CHN | Offline TA/TO | Transient,Hibernating / Low-Yield,14,14,0,0.0,0.0,100.0,172,1,2,1,4,140.5,1967.06,0.0,140.5,140.5
+ECU | Direct | Transient,Hibernating / Low-Yield,10,6,4,40.0,0.0,100.0,13,3,1,1,5,324.42,1946.49,3295.0,324.42,194.65
+CPV | Online TA | Transient,Hibernating / Low-Yield,17,5,12,70.59,0.0,100.0,94,2,1,1,4,381.64,1908.2,11761.48,381.64,112.25
+VEN | Online TA | Transient,Hibernating / Low-Yield,15,7,8,53.33,0.0,100.0,52,2,1,1,4,272.5,1907.49,3481.1,272.5,127.17
+ZAF | Direct | Transient,Hibernating / Low-Yield,11,8,3,27.27,9.09,90.91,113,1,1,1,3,237.71,1901.67,1206.0,261.48,190.17
+JOR | Online TA | Transient,Hibernating / Low-Yield,11,8,3,27.27,0.0,100.0,54,2,1,1,4,235.97,1887.76,892.8,235.97,171.61
+AZE | Online TA | Transient,Hibernating / Low-Yield,13,5,8,61.54,0.0,100.0,13,3,1,1,5,366.19,1830.93,4236.58,366.19,140.84
+DNK | Offline TA/TO | Transient-Party,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,58,2,1,1,4,161.18,1611.81,0.0,161.18,161.18
+IDN | Online TA | Transient,Hibernating / Low-Yield,18,5,13,72.22,0.0,100.0,1,5,1,1,7,318.97,1594.85,4039.5,318.97,88.6
+PRT | Direct | Contract,Hibernating / Low-Yield,13,11,2,15.38,0.0,100.0,692,1,1,1,3,140.55,1546.0,250.0,140.55,118.92
+ESP | Offline TA/TO | Group,Hibernating / Low-Yield,10,10,0,0.0,30.0,70.0,93,2,1,1,4,152.02,1520.2,0.0,217.17,217.17
+MLT | Online TA | Transient,Hibernating / Low-Yield,10,5,5,50.0,0.0,100.0,106,2,1,1,4,280.62,1403.1,2463.14,280.62,140.31
+GIB | Online TA | Transient,Hibernating / Low-Yield,12,1,11,91.67,0.0,100.0,2,4,1,1,6,1326.5,1326.5,6302.22,1326.5,110.54
+ARE | Online TA | Transient,Hibernating / Low-Yield,43,4,39,90.7,0.0,100.0,34,3,1,1,5,247.5,989.99,24849.76,247.5,23.02
+PRT | Complementary | Transient-Party,Hibernating / Low-Yield,19,16,3,15.79,42.11,57.89,110,1,2,1,4,49.25,788.0,0.0,85.07,71.64
+GBR | Complementary | Transient,Hibernating / Low-Yield,15,15,0,0.0,26.67,73.33,49,2,2,1,5,51.17,767.55,0.0,69.78,69.78
+PAK | Online TA | Transient,Hibernating / Low-Yield,10,2,8,80.0,0.0,100.0,82,2,1,1,4,364.0,728.0,4947.38,364.0,72.8
+IRN | Direct | Transient,Hibernating / Low-Yield,11,3,8,72.73,0.0,100.0,4,4,1,1,6,166.37,499.1,9003.95,166.37,45.37
+Unknown | Corporate | Transient-Party,Hibernating / Low-Yield,10,10,0,0.0,0.0,100.0,211,1,1,1,3,47.2,472.0,0.0,47.2,47.2
+QAT | Online TA | Transient,Hibernating / Low-Yield,12,2,10,83.33,0.0,100.0,27,3,1,1,5,135.0,270.0,7413.91,135.0,22.5
+HKG | Online TA | Transient,Hibernating / Low-Yield,23,2,21,91.3,0.0,100.0,44,2,1,1,4,103.5,207.0,7221.0,103.5,9.0
